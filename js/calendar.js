@@ -1399,7 +1399,8 @@ if (gads[d]?.lieldienas === undefined) {
 		<p>' + officium[liturgiskaislaiks][psn][nd][i].lasijumstext + '</p>';
 		document.querySelector('#atbildeReference' +i).innerHTML = '\
 		<span class="sarkans">' +officium[liturgiskaislaiks][psn][nd][i].atbildesReference + '</span>';
-		document.querySelector('#responsorijs' + i).innerHTML = '<p>\
+		document.querySelector('#responsorijs' + i).innerHTML = 
+			officium[liturgiskaislaiks][psn][nd][i].responsorijs ?? '<p>\
 			<span class="redbold">℣. </span>' + officium[liturgiskaislaiks][psn][nd][i].vers1 + '<br>\
 			<span class="redbold">℟. </span>' + officium[liturgiskaislaiks][psn][nd][i].resp + '<br>\
 			<span class="redbold">℣. </span>' + officium[liturgiskaislaiks][psn][nd][i].vers2 + '<br>\

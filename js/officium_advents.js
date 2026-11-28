@@ -343,9 +343,15 @@ officium.advents = {
 				"lasijumsNos": "",
 				"lasijumstext": "<p class='paragr'></p>",
 				"atbildesReference":"sal. Ps 49, 3; 80, 2; 24, 7.9",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"responsorijs": "<p>\
+					<span class='redbold'>℟. </span>Sākotnējais responsorijs.<br>\
+					<span class='redbold'>℣. </span>Pirmais pants.<br>\
+					<span class='redbold'>℟. </span>Pirmā atbilde.<br>\
+					<span class='redbold'>℣. </span>Otrais pants.<br>\
+					<span class='redbold'>℟. </span>Otrā atbilde.<br>\
+					<span class='redbold'>℣. </span>Trešais pants.<br>\
+					<span class='redbold'>℟. </span>Trešā atbilde.<br>\
+					<span class='redbold'>℟. </span>Sākotnējais responsorijs.</p>"
 			}
 		},
 		1:{
