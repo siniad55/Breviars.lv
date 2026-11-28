@@ -26,6 +26,7 @@
     "parastais",
     "festum",
     "officium",
+	"officium_advents",
     "advents",
     "ziemassvetki",
     "gavenis",

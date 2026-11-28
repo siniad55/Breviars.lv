@@ -2,9 +2,11 @@
 	var himnaOfficiumDiena_1_0lat = '<p class="psalms1">Dies ætásque céteris<br>octáva splendet sánctior<br>in te quam, Iesu, cónsecras,<br>primítiæ surgéntium.</p><p class="psalms2">Tu tibi nostras ánimas<br>nunc primo conresúscita;<br>tibi consúrgant córpora<br>secúnda morte líbera.</p><p class="psalms1">Tibíque mox in núbibus,<br>Christe, ferámur óbviam<br>tecum victúri pérpetim:<br>tu vita, resurréctio.</p><p class="psalms2">Cuius vidéntes fáciem,<br>configurémur glóriæ;<br>te cognoscámus sicut es,<br>lux vera et suávitas.</p><p class="psalms1">Regnum, cum Patri tráditos,<br>plenos septéno chrísmate,<br>in temet nos lætíficas,<br>consúmmet sancta Trínitas. Amen.</p>';
 	var himnaOfficiumDiena_1_0 = '<p class="psalms1">Par visām dienām svētākā<br>mums visiem diena astotā,<br>jo, Jēzu, Tu to svētīji<br>ar savu augšāmcelšanos.</p><p class="psalms2">Tev lūdzam pirmās augšāmcel<br>ar sevi mūsu dvēseles,<br>lai miesas augšāmceltos Tev<br>no otrās nāves svabadas.</p><p class="psalms1">Drīz steigsimies uz debesīm,<br>lai pievienotos, Kristu, Tev,<br>ar Tevi kopā uzvarēt –<br>Tu dzīve, augšāmcelšanās.</p><p class="psalms2">Tad Tevi vaigā skatīsim<br>mēs pārveidoti godībā,<br>kāds esi Tevi pazīsim –<br>Tu gaisma, laime patiesā.</p><p class="psalms1">Ar Tēvu dosi valstību<br>mums, Svētā Gara svaidītiem,<br>pats mūs Tu iepriecināsi,<br>lai, Trīsvienība, notiek tā. Āmen.</p>';
 	var himnaOfficiumNakts_1_0 = '<p class="psalms1">Primo diérum ómnium,<br>quo mundus exstat cónditus<br>et quo resúrgens cónditor<br>nos, morte victa, líberat.</p><p class="psalms2">Pulsis procul torpóribus,<br>surgámus omnes ócius,<br>et nocte quærámus pium,<br>sicut Prophétam nóvimus.</p><p class="psalms1">Nostras preces ut áudiat<br>suámque dextram pórrigat,<br>et hic piátos sórdibus<br>reddat polórum sédibus.</p><p class="psalms2">Ut, quique sacratíssimo<br>huius diéi témpore<br>horis quiétis psállimus,<br>donis beátis múneret.</p><p class="psalms1">Deo Patri sit glória<br>eiúsque soli Fílio<br>cum Spíritu Paráclito,<br>in sempitérna sæcula. Amen.</p>';
-	var himnaOfficiumDiena_1_1 = '<p class="psalms1">Ætérna lux, divínitas,<br>in unitáte Trínitas,<br>te confitémur débiles,<br>te deprecámur súpplices.</p><p class="psalms2">Summum Paréntem crédimus<br>Natúmque Patris únicum,<br>et caritátis vínculum<br>qui iungit illos Spíritum.</p><p class="psalms1">O véritas, o cáritas,<br>o finis et felícitas,<br>speráre fac et crédere,<br>amáre fac et cónsequi.</p><p class="psalms2">Qui finis et exórdium<br>rerúmque fons es ómnium,<br>tu solus es solácium,<br>tu certa spes credéntium.</p><p class="psalms1">Qui cuncta solus éfficis<br>cunctísque solus súfficis,<br>tu sola lux es ómnibus<br>et præmium sperántibus.</p><p class="psalms2">Christum rogámus et Patrem,<br>Christi Patrísque Spíritum;<br>unum potens per ómnia,<br>fove precántes, Trínitas. Amen.</p>';
+	var himnaOfficiumDiena_1_1lat = '<p class="psalms1">Ætérna lux, divínitas,<br>in unitáte Trínitas,<br>te confitémur débiles,<br>te deprecámur súpplices.</p><p class="psalms2">Summum Paréntem crédimus<br>Natúmque Patris únicum,<br>et caritátis vínculum<br>qui iungit illos Spíritum.</p><p class="psalms1">O véritas, o cáritas,<br>o finis et felícitas,<br>speráre fac et crédere,<br>amáre fac et cónsequi.</p><p class="psalms2">Qui finis et exórdium<br>rerúmque fons es ómnium,<br>tu solus es solácium,<br>tu certa spes credéntium.</p><p class="psalms1">Qui cuncta solus éfficis<br>cunctísque solus súfficis,<br>tu sola lux es ómnibus<br>et præmium sperántibus.</p><p class="psalms2">Christum rogámus et Patrem,<br>Christi Patrísque Spíritum;<br>unum potens per ómnia,<br>fove precántes, Trínitas. Amen.</p>';
+	var himnaOfficiumDiena_1_1 = '<p class="psalms1">Dievs, Tu mums Gaisma mūžīgā,<br>kas Trīsvienībā vienota,<br>mēs, vājie, Tevi slavējam<br>un lūdzam, nāc mums palīgā.</p><p class="psalms2">Uz Dievu Tēvu ticam mēs<br>un Viņa Dēlu vienīgo,<br>un Svēto Garu gādīgo,<br>kas mīlestībā vieno Tos.</p><p class="psalms1">Tu mīlestība patiesā<br>un mērķis, laime mūžīgā,<br>uz Tevi ticēt, cerēt mūs<br>un Tevi mīlēt iemāci.</p><p class="psalms2">Tu visam sākums, nobeigums<br>un visu lietu pirmavots,<br>Tu vienīgais spēj mierināt<br>un dāvāt drošu cerību.</p><p class="psalms1">Tu vienīgais, kas radīji<br>it visu un to uzturi,<br>vien Tu spēj visiem gaismu sniegt<br>un ticīgajiem mūžību.</p><p class="psalms2">Nu Tēvu, Dēlu lūdzam mēs<br>un Garu, kas no Viņiem nāk:<br>Viens Trīsvienībā, Varenais,<br>tos stiprini, kas Tevi lūdz. Āmen.</p>';
 	var himnaOfficiumNakts_1_1 = '<p class="psalms1">Somno reféctis ártubus,<br>spreto cubíli, súrgimus:<br>nobis, Pater, canéntibus<br>adésse te depóscimus.</p><p class="psalms2">Te lingua primum cóncinat,<br>te mentis ardor ámbiat,<br>ut áctuum sequéntium<br>tu, sancte, sis exórdium.</p><p class="psalms1">Cedant tenébræ lúmini<br>et nox diúrno síderi,<br>ut culpa, quam nox íntulit,<br>lucis labáscat múnere.</p><p class="psalms2">Precámur ídem súpplices<br>noxas ut omnes ámputes,<br>et ore te canéntium<br>laudéris in perpétuum.</p><p class="psalms1">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
-	var himnaOfficiumDiena_1_2 = '<p class="psalms1">O sacrosáncta Trínitas,<br>quæ cuncta condens órdinas,<br>diem labóri députans<br>noctem quiéti dédicas,</p><p class="psalms2">Te mane, simul véspere,<br>te nocte ac die cánimus;<br>in tua nos tu glória<br>per cuncta serva témpora.</p><p class="psalms1">Nos ádsumus te cérnui<br>en adorántes fámuli;<br>vota precésque súpplicum<br>hymnis adiúnge cælitum.</p><p class="psalms2">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
+	var himnaOfficiumDiena_1_2lat = '<p class="psalms1">O sacrosáncta Trínitas,<br>quæ cuncta condens órdinas,<br>diem labóri députans<br>noctem quiéti dédicas,</p><p class="psalms2">Te mane, simul véspere,<br>te nocte ac die cánimus;<br>in tua nos tu glória<br>per cuncta serva témpora.</p><p class="psalms1">Nos ádsumus te cérnui<br>en adorántes fámuli;<br>vota precésque súpplicum<br>hymnis adiúnge cælitum.</p><p class="psalms2">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
+	var himnaOfficiumDiena_1_2 = '<p class="psalms1">Vissvētā Trīsvienība, Tu<br>it visu labi sakārto:<br>priekš darba diena domāta,<br>bet nakts ir miegam veltīta.</p><p class="psalms2">Mēs Tevi rītā, vakarā,<br>gan dienu, nakti slavējam,<br>lai vienmēr savā godībā<br>Tu uzturētu visus mūs.</p><p class="psalms1">Mēs Tavā priekšā nokrītam<br>uz ceļiem, galvām noliektām,<br>jel mūsu lūgsnas pievieno<br>tām himnām, ko dzied eņģeļi.</p><p class="psalms2">To dāvā mums, vismīļais Tēvs,<br>un Dēls, kas Tēvam līdzvērtīgs,<br>ar Svēto Garu, Aizstāvi,<br>kas kopā valdāt mūžīgi. Āmen.</p>';
 	var himnaOfficiumNakts_1_2 = '<p class="psalms1">Consors patérni lúminis,<br>lux ipse lucis et dies,<br>noctem canéndo rúmpimus:<br>assíste postulántibus.</p><p class="psalms2">Aufer tenébras méntium,<br>fuga catérvas dæmonum,<br>expélle somnoléntiam<br>ne pigritántes óbruat.</p><p class="psalms1">Sic, Christe, nobis ómnibus<br>indúlgeas credéntibus,<br>ut prosit exorántibus<br>quod præcinéntes psállimus.</p><p class="psalms2">Sit, Christe, rex piíssime,<br>tibi Patríque glória<br>cum Spíritu Paráclito,<br>in sempitérna sæcula. Amen.</p>';
 	var himnaOfficiumDiena_1_3 = '<p class="psalms1">Kungs, Visuaugstā Gudrība,<br>lai visi uzgavilē Tev,<br>kas redzi mūsu nodomus<br>un savu spēku dāvā mums.</p><p class="psalms2">Tu krietnos sargā, Labais Gans,<br>un arī meklē zudušos,<br>ved mūs uz leknām ganībām<br>un savam pulkam pievieno,</p><p class="psalms1">lai tiesas dienā briesmīgā<br>mēs pazušanā neietu,<br>bet labvēlīgais spriedums Tavs<br>mums ļautu ieiet mūžībā.</p><p class="psalms2">Tev gods un slava, Pestītāj,<br>kā arī spēks un uzvara,<br>kas valdi pār šo pasauli <br>caur visiem laikiem mūžīgi. Āmen.</p>';
 	var himnaOfficiumNakts_1_3 =  '<p class="psalms1">Rerum creátor óptime<br>rectórque noster, réspice;<br>nos a quiéte nóxia<br>mersos sopóre líbera.</p><p class="psalms2">Te, sancte Christe, póscimus;<br>ignósce tu crimínibus,<br>ad confiténdum súrgimus<br>morásque noctis rúmpimus.</p><p class="psalms1">Mentes manúsque tóllimus,<br>Prophéta sicut nóctibus<br>nobis geréndum præcipit<br>Paulúsque gestis cénsuit.</p><p class="psalms2">Vides malum quod géssimus;<br>occúlta nostra pándimus,<br>preces geméntes fúndimus;<br>dimítte quod peccávimus.</p><p class="psalms1">Sit, Christe, rex piíssime,<br>tibi Patríque glória<br>cum Spíritu Paráclito,<br>in sempitérna sæcula. Amen.</p>';
@@ -15,21 +17,22 @@
 	var himnaOfficiumDiena_1_5 = '<p class="psalms1">Nāc, Kristu, savā gādībā<br>pie dvēselēm, ko atpirki,<br>un pildi tās ar nožēlu,<br>lai dedzīgi skan lūgšana!</p><p class="psalms2">Mēs Tevi lūdzam ticībā,<br>Kungs visužēlsirdīgākais,<br>ak, Jēzu, lūdzam piedod mums,<br>ka rīkojāmies grēcīgi.</p><p class="psalms1">Lai kurp vien ejam sargā mūs<br>kā savus bērnus pieņemtos<br>ar Svētā Krusta karogu,<br>kas Tavas Miesas svētdarīts.</p><p class="psalms2">Tev, Kristu, Ķēniņ svētākais,<br>un Tēvam vienmēr gods lai skan<br>ar Svēto Garu, Aizstāvi,<br>uz visiem laikiem mūžīgi. Āmen.</p>';
 	var himnaOfficiumNakts_1_5 = '<p class="psalms1">Tu, Trinitátis Unitas,<br>orbem poténter qui regis,<br>atténde laudum cántica<br>quæ excubántes psállimus.</p><p class="psalms2">Nam léctulo consúrgimus<br>noctis quiéto témpore,<br>ut flagitémus vúlnerum<br>a te medélam ómnium,</p><p class="psalms1">Quo, fraude quicquid dæmonum<br>in nóctibus delíquimus,<br>abstérgat illud cælitus<br>tuæ potéstas glóriæ.</p><p class="psalms2">Te corde fido quæsumus,<br>reple tuo nos lúmine,<br>per quod diérum círculis<br>nullis ruámus áctibus.</p><p class="psalms1">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
 	var himnaOfficiumDiena_1_6lat = '<p class="psalms1">Auctor perénnis glóriæ,<br>qui septifórmis grátiæ<br>das Spíritum credéntibus,<br>assíste mitis ómnibus.</p><p class="psalms2">Expélle morbos córporum,<br>mentis repélle scándalum,<br>exscínde vires críminum,<br>fuga dolóres córdium.</p><p class="psalms1">Serénas mentes éffice,<br>opus honéstum pérfice,<br>preces orántum áccipe,<br>vitam perénnem tríbue.</p><p class="psalms2">Septem diérum cúrsibus<br>nunc tempus omne dúcitur;<br>octávus ille últimus<br>dies erit iudícii,</p><p class="psalms1">In quo, Redémptor, quæsumus,<br>ne nos in ira árguas,<br>sed a sinístra líbera,<br>ad déxteram nos cólloca,</p><p class="psalms2">Ut, cum preces suscéperis<br>clemens tuárum plébium,<br>reddámus omnes glóriam<br>trino Deo per sæcula. Amen.</p>';
-	var himnaOfficiumDiena_1_6 = '<p class="psalms1">Ak, avots godam mūžīgam,<br>kas palīdzi mums, ticīgiem,<br>ar septiņveida dāvanām<br>ko Svētais Gars lej dvēselēs.</p><p class="psalms2">Dzen projām miesas slimības,<br>kā arī kārdinājumus,<br>liec grēka tieksmēm norimties<br>un sirdīs skumjas iznīdē!</p><p class="psalms1">Nāc, mūs prātus apskaidro<br>un svētī darbu godīgo!<br>Jel mūs lūgsnas uzklausi<br>un dāvā dzīvī mūžīgo!</p><p class="psalms2">Ir laika ritums sadalīts<br>mums ik pa dienām septiņām,<br>bet astotā būs pēdējā –<br>tā diena tiesai lielajai.</p><p class="psalms1">Lai tajā, lūdzam, Pestītāj,<br>mūs Tavas dusmas nesoda,<br>no kreisās puses aizved mūs,<br>pie labās rokas aicini.</p><p class="psalms2">Lai tad, kad ļaužu lūgšanas<br>Tu žēlsirdīgi pieņemsi,<br>mēs Dievam Trīsvienīgajam<br>uz mūžiem slavu dziedātu. Āmen.</p>';
+	var himnaOfficiumDiena_1_6 = '<p class="psalms1">Ak, avots godam mūžīgam,<br>kas palīdzi mums, ticīgiem,<br>ar septiņveida dāvanām,<br>ko Svētais Gars lej dvēselēs.</p><p class="psalms2">Dzen projām miesas slimības,<br>kā arī kārdinājumus,<br>liec grēka tieksmēm norimties<br>un sirdīs skumjas iznīdē!</p><p class="psalms1">Nāc, mūs prātus apskaidro<br>un svētī darbu godīgo!<br>Jel mūs lūgsnas uzklausi<br>un dāvā dzīvī mūžīgo!</p><p class="psalms2">Ir laika ritums sadalīts<br>mums ik pa dienām septiņām,<br>bet astotā būs pēdējā –<br>tā diena tiesai lielajai.</p><p class="psalms1">Lai tajā, lūdzam, Pestītāj,<br>mūs Tavas dusmas nesoda,<br>no kreisās puses aizved mūs,<br>pie labās rokas aicini.</p><p class="psalms2">Lai savu ļaužu lūgšanas,<br>kad žēlsirdīgi pieņemsi,<br>mēs Dievam Trīsvienīgajam<br>uz mūžiem slavu dziedātu. Āmen.</p>';
 	var himnaOfficiumNakts_1_6 = '<p class="psalms1">Summæ Deus cleméntiæ<br>mundíque factor máchinæ,<br>qui trinus almo númine<br>unúsque firmas ómnia,</p><p class="psalms2">Nostros piis cum cánticis<br>fletus benígne súscipe,<br>quo corde puro sórdibus<br>te perfruámur lárgius.</p><p class="psalms1">Lumbos adúre cóngruis<br>tu caritátis ígnibus,<br>accíncti ut adsint pérpetim<br>tuísque prompti advéntibus,</p><p class="psalms2">Ut, quique horas nóctium<br>nunc concinéndo rúmpimus,<br>donis beátæ pátriæ<br>ditémur omnes áffatim.</p><p class="psalms1">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
 	
 	var himnaOfficiumDiena_2_0lat = '<p class="psalms1">Salve dies, diérum glória,<br>dies felix Christi victória,<br>dies digna iugi lætítia,<br>dies prima.</p><p class="psalms2">Lux divína cæcis irrádiat,<br>in qua Christus inférnum spóliat,<br>mortem vincit et reconcíliat<br>summis ima.</p><p class="psalms1">Sempitérni regis senténtia<br>sub peccáto conclúsit ómnia;<br>ut infírmis supérna grátia<br>subveníret,</p><p class="psalms2">Dei virtus et sapiéntia<br>temperávit iram cleméntia,<br>cum iam mundus in præcipítia<br>totus iret.</p><p class="psalms1">Resurréxit liber ab ínferis<br>restaurátor humáni géneris,<br>ovem suam repórtans úmeris<br>ad supérna.</p><p class="psalms2">Angelórum pax fit et hóminum,<br>plenitúdo succréscit órdinum,<br>triumphántem laus decet Dóminum,<br>laus ætérna.</p><p class="psalms1">Harmoníæ cæléstis pátriæ<br>vox concórdet matris Ecclésiæ,<br>«Allelúia» frequéntet hódie<br>plebs fidélis.</p><p class="psalms2">Triumpháto mortis império,<br>triumpháli fruámur gáudio;<br>in terra pax, et iubilátio<br>sit in cælis. Amen.</p>';
-	var himnaOfficiumDiena_2_0 = '<p class="psalms1">Sveika, diena, tu visuaugstākā,<br>Kristus uzvaras diena laimīgā,<br>diena, kas dod mums prieku mūžīgo,<br>diena pirmā.</p><p class="psalms2">Akliem dievišķo gaismu izstaro,<br>Kristus dienā šai elli satrieca,<br>nāvi uzveica, samierināja<br>mūs ar Dievu.</p><p class="psalms1">Ķēniņš Mūžīgais deva Likumu,<br>grēka varai kas visus pakļāva,<br>tad ar gādību savu izglāba<br>grēciniekus.</p><p class="psalms2">Dieva varenais spēks un gudrība<br>dusmas slāpēja savā maigumā<br>brīdī tai, kad jau visa pasaule<br>gāja postā.</p><p class="psalms1">Kristus piecēlās brīvs no pazemes,<br>atjaunoja Viņš visu cilvēci,<br>avis savas uz pleciem aiznesa<br>debess mājās.</p><p class="psalms2">Miers gan enģeļiem un gan cilvēkiem,<br>visa radība kopā vienojas<br>uzvarētāju Kungu slavināt,<br>mūžīgi teikt.</p><p class="psalms1">Māte Baznīca balsi pievieno<br>slavai, atskan kas Debess tēvijā,<br>līksmi skandē lai tagad ticīgie:<br>alleluja.</p><p class="psalms2">Jau ir satriekta nāves valstība,<br>līksmi dziedāsim svinot uzvaru, –<br>miers lai zemei un visas debesis<br>dejo priekā. Āmen.</p>';
+	var himnaOfficiumDiena_2_0 = '<p class="psalms1">Sveika, diena, tu visuaugstākā,<br>Kristus uzvaras diena laimīgā,<br>diena, kas dod mums prieku mūžīgo,<br>diena pirmā.</p><p class="psalms2">Akliem dievišķo gaismu izstaro,<br>Kristus dienā šai elli satrieca,<br>nāvi uzveica, samierināja<br>mūs ar Dievu.</p><p class="psalms1">Ķēniņš Mūžīgais deva Likumu,<br>grēka varai kas visus pakļāva,<br>tad ar gādību savu izglāba<br>grēciniekus.</p><p class="psalms2">Dieva varenais spēks un gudrība<br>dusmas slāpēja savā maigumā<br>brīdī tai, kad jau visa pasaule<br>gāja postā.</p><p class="psalms1">Kristus piecēlās brīvs no pazemes,<br>atjaunoja Viņš visu cilvēci,<br>avis savas uz pleciem aiznesa<br>debess mājās.</p><p class="psalms2">	Ļaudīm eņģeļu miers nu dāvāts tiek,<br>arvien vairāk kļūst svēto debesīs<br>uzvarētāju Kungu slavināt,<br>slavēt mūžam.</p><p class="psalms1">Māte Baznīca balsi pievieno<br>slavai, atskan kas Debess tēvijā,<br>līksmi skandē lai tagad ticīgie:<br>alleluja.</p><p class="psalms2">Jau ir satriekta nāves valstība,<br>līksmi dziedāsim svinot uzvaru, –<br>miers lai zemei un visas debesis<br>dejo priekā. Āmen.</p>';
 	var himnaOfficiumNakts_2_0 = '<p class="psalms1">Médiæ noctis tempus est<br>prophética vox ádmonet<br>dicámus laudes ut Deo<br>Patri semper ac Fílio,</p><p class="psalms2">Sancto quoque Spirítui:<br>perfécta enim Trínitas<br>uniúsque substántiæ<br>laudánda nobis semper est.</p><p class="psalms1">Terrórem tempus hoc habet,<br>quo, cum vastátor ángelus<br>Ægýpto mortem íntulit,<br>delévit primogénita.</p><p class="psalms2">Hæc iustis hora salus est,<br>quos tunc ibídem ángelus<br>ausus puníre non erat,<br>signum formídans sánguinis.</p><p class="psalms1">Ægýptus flebat fórtiter<br>tantórum diro fúnere;<br>solus gaudébat Israel<br>agni protéctus sánguine.</p><p class="psalms2">Nos verus Israel sumus:<br>lætámur in te, Dómine,<br>hostem spernéntes et malum,<br>Christi defénsi sánguine.</p><p class="psalms1">Dignos nos fac, rex óptime,<br>futúri regni glória,<br>ut mereámur láudibus<br>ætérnis te concínere. Amen.</p>';
-	var himnaOfficiumDiena_2_1 = '<p class="psalms1">Vita sanctórum, via, spes salúsque,<br>Christe, largítor probitátis atque<br>cónditor pacis, tibi voce, sensu<br>pángimus hymnum:</p><p class="psalms2">Cuius est virtus manifésta totum<br>quod pii possunt, quod habent, quod ore,<br>corde vel factis cúpiunt, amóris<br>igne flagrántes.</p><p class="psalms1">Témporum pacem, fídei tenórem,<br>lánguidis curam veniámque lapsis,<br>ómnibus præsta páriter beátæ<br>múnera vitæ.</p><p class="psalms2">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
+	var himnaOfficiumDiena_2_1lat = '<p class="psalms1">Vita sanctórum, via, spes salúsque,<br>Christe, largítor probitátis atque<br>cónditor pacis, tibi voce, sensu<br>pángimus hymnum:</p><p class="psalms2">Cuius est virtus manifésta totum<br>quod pii possunt, quod habent, quod ore,<br>corde vel factis cúpiunt, amóris<br>igne flagrántes.</p><p class="psalms1">Témporum pacem, fídei tenórem,<br>lánguidis curam veniámque lapsis,<br>ómnibus præsta páriter beátæ<br>múnera vitæ.</p><p class="psalms2">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
+	var himnaOfficiumDiena_2_1 = '<p class="psalms1">Kristu, Tu svēto cerība un glābiņš,<br>dzīvība, ceļš un tikumības avots,<br>Tev, miera Ķēniņ, dziedam mēs šo himnu<br>degošām sirdīm.</p><p class="psalms2">Parādi visu, ko spēj dievbijīgie,<br>to, kas tiem piemīt, ja tie savos vārdos,<br>nodomos, darbos kvēlā mīlestībā<br>tiecas pēc Tevis.</p><p class="psalms1">Mieru mums dāvā, ticībai dod spēku,<br>dziedini slimos, pakritušos piecel<br>un visiem kopā palīdzi mums sasniegt<br>mūžīgo dzīvi.</p><p class="psalms2">Pestītāj, slava Tev uz mūžu mūžiem,<br>Tēvam Visaugstam arī līdzvērtīga;<br>Svētajam Garam arī gods lai atskan<br>pasaulē visā. Āmen.</p>';
 	var himnaOfficiumNakts_2_1 = '<p class="psalms1">Ipsum nunc nobis tempus est<br>quo voce evangélica<br>ventúrus sponsus créditur,<br>regni cæléstis cónditor.</p><p class="psalms1">Occúrrunt sanctæ vírgines<br>óbviam tunc advéntui,<br>gestántes claras lámpadas,<br>magno lætántes gáudio.</p><p class="psalms2">Stultæ vero quæ rémanent<br>exstínctas habent lámpadas,<br>frustra pulsántes iánuam,<br>clausa iam regni régia.</p><p class="psalms1">Nunc vigilémus sóbrii<br>gestántes mentes spléndidas,<br>ut veniénti Dómino<br>digni currámus óbviam.</p><p class="psalms2">Dignos nos fac, rex óptime,<br>futúri regni glória,<br>ut mereámur láudibus<br>ætérnis te concínere. Amen.</p>';
 	var himnaOfficiumDiena_2_2 = '<p class="psalms1">Pievērs, Kungs, savu dievišķīgo ausi,<br>uzklausi savā žēlsirdībā lūgsnas,<br>ko Tev ar pazemīgu sirdi sūta,<br>ticīgā tauta.</p><p class="psalms2">Uzlūko mūs no sava svētā troņa,<br>esi mums žēlīgs, aizdedz mūsu lāpas,<br>lai izgaismo tās visu mūsu sirdi,<br>padzenot tumsu.</p><p class="psalms1">Žēlīgi atlaid visus mūsu grēkus,<br>nomazgā netīrību, sarauj važas,<br>grēkus mums piedod, izstiep savu roku –<br>kritušos piecel.</p><p class="psalms2">Gods lai ir Dievam, mūžīgajam Tēvam,<br>arī Tev, Dēlam, kas no Tēva dzimis,<br>kopā ar Garu līdzvērtīgi valdi<br>uz visiem laikiem. Āmen.</p>';
 	var himnaOfficiumNakts_2_2 = '<p class="psalms1">Nocte surgéntes vigilémus omnes,<br>semper in psalmis meditémur atque<br>víribus totis Dómino canámus<br>dúlciter hymnos,</p><p class="psalms2">Ut, pio regi páriter canéntes,<br>cum suis sanctis mereámur aulam<br>íngredi cæli, simul et beátam<br>dúcere vitam.</p><p class="psalms1">Præstet hoc nobis Déitas beáta<br>Patris ac Nati, paritérque Sancti<br>Spíritus, cuius résonat per omnem<br>glória mundum. Amen.</p>';
 	var himnaOfficiumDiena_2_3lat = '<p class="psalms1">Christe, lux vera, bónitas et vita,<br>gáudium mundi, píetas imménsa,<br>qui nos a morte vívido salvásti<br>sánguine tuo,</p><p class="psalms1">Insere tuum, pétimus, amórem<br>méntibus nostris, fídei refúnde<br>lumen ætérnum, caritátis auge<br>dilectiónem.</p><p class="psalms2">Procul a nobis pérfidus absístat<br>Satan, a tuis víribus confráctus;<br>Sanctus assístat Spíritus, a tua<br>sede demíssus.</p><p class="psalms1">Glória Deo sit ætérno Patri,<br>sit tibi semper, Genitóris Nate,<br>cum quo per cuncta Spíritus æquális<br>sæcula regnat. Amen.</p>';
-	var himnaOfficiumDiena_2_3 = '<p class="psalms1">Patiesā gaisma, labums, Tu, un dzīve,<br>iepriecinājums, žēlsirdības avots,<br>izglābi mūs no nāves žņaugiem, Kristu,<br>asinīm savām,</p><p class="psalms2">Iestādi, lūdzam, Tavu mīlestību<br>dvēselēs mūsu, vadi ticību uz<br>mūžīgo gaismu, žēlsirdības darbiem<br>dedzību vairo.</p><p class="psalms1">Tālu no mums lai nodevējs ir ļaunais,<br>kas sen jau izdzīts ir no debess galma;<br>lai Svētais Gars, ko Tēvs caur Tevi sūta,<br>mums vienmēr palīdz.</p><p class="psalms2">Gods lai ir Dievam, mūžīgajam Tēvam,<br>arī Tev, Dēlam, kas no Tēva dzimis,<br>kopā ar Garu līdzvērtīgi valdi<br>uz visiem laikiem. Āmen.</p>';
-
+	var himnaOfficiumDiena_2_3 = '<p class="psalms1">Patiesā gaisma, labums, Tu, un dzīve,<br>iepriecinājums, žēlsirdības avots,<br>izglābi mūs no nāves žņaugiem, Kristu,<br>asinīm savām,</p><p class="psalms2">Iestādi, lūdzam, Tavu mīlestību<br>dvēselēs mūsu, ticībai dod atkal<br>mūžīgo gaismu, žēlsirdības darbiem<br>dedzību vairo.</p><p class="psalms1">Tālu no mums lai nodevējs ir ļaunais,<br>kas sen jau izdzīts ir no debess galma;<br>lai Svētais Gars, ko Tēvs caur Tevi sūta,<br>mums vienmēr palīdz.</p><p class="psalms2">Gods lai ir Dievam, mūžīgajam Tēvam,<br>arī Tev, Dēlam, kas no Tēva dzimis,<br>kopā ar Garu līdzvērtīgi valdi<br>uz visiem laikiem. Āmen.</p>';
 	var himnaOfficiumNakts_2_3 = '<p class="psalms1">O sator rerum, reparátor ævi,<br>Christe, rex regum, metuénde censor,<br>tu preces nostras paritérque laudes<br>súscipe clemens.</p><p class="psalms2">Noctis en cursu tibi vota laudum<br>pángimus; præsta tibi sint ut apta,<br>nosque concéntu réfove perénni,<br>lúminis auctor.</p><p class="psalms1">Da dies nobis probitáte faustos<br>mortis ignáram tribuéndo vitam,<br>semper ut nostros tua sit per actus<br>glória perpes.</p><p class="psalms2">Ure cor nostrum, pius ure lumbos<br>igne divíno vigilésque nos fac,<br>semper ardéntes mánibus lucérnas<br>ut teneámus.</p><p class="psalms1">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
-	var himnaOfficiumDiena_2_4 = '<p class="psalms1">Amóris sensus érige<br>ad te, largítor véniæ,<br>ut fias clemens córdibus<br>purgátis inde sórdibus.</p><p class="psalms2">Extérni huc advénimus<br>et éxsules ingémimus;<br>tu portus es et pátria,<br>ad vitæ duc nos átria.</p><p class="psalms1">Felix quæ sitit cáritas<br>te fontem vitæ, o Véritas;<br>beáti valde óculi<br>te speculántis pópuli.</p><p class="psalms2">Grandis est tibi glória<br>tuæ laudis memória,<br>quam sine fine célebrant<br>qui cor ab imis élevant.</p><p class="psalms1">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
+	var himnaOfficiumDiena_2_4lat = '<p class="psalms1">Amóris sensus érige<br>ad te, largítor véniæ,<br>ut fias clemens córdibus<br>purgátis inde sórdibus.</p><p class="psalms2">Extérni huc advénimus<br>et éxsules ingémimus;<br>tu portus es et pátria,<br>ad vitæ duc nos átria.</p><p class="psalms1">Felix quæ sitit cáritas<br>te fontem vitæ, o Véritas;<br>beáti valde óculi<br>te speculántis pópuli.</p><p class="psalms2">Grandis est tibi glória<br>tuæ laudis memória,<br>quam sine fine célebrant<br>qui cor ab imis élevant.</p><p class="psalms1">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
+	var himnaOfficiumDiena_2_4 = '<p class="psalms1">Ak, žēlsirdības dāvātāj,<br>pie sevis mūsu sirdis cel,<br>lai šķīstītas no zemiskā<br>tās kļūtu patīkamas Tev.</p><p class="psalms2">Mēs svešinieki esam šeit,<br>kā izraidītie sērojam,<br>Tu – mūsu mērķis, Tēvzeme,<br>ved mūs uz dzīvi mūžīgo!</p><p class="psalms1">Tas laimīgs, kas ir izslāpis<br>pēc Tevis, Mīla patiesā;<br>un svētlaimīgas acis tās,<br>kas Tevi vaigā uzlūko.</p><p class="psalms2">Ir liela Tava godība<br>un Tavas slavas piemiņa,<br>to nemitīgi cildina<br>tie, kas uz augšu sirdis ceļ.</p><p class="psalms1">To dāvā mums, vismīļais Tēvs,<br>un Dēls, kas Tēvam līdzvērtīgs,<br>ar Svēto Garu, Aizstāvi,<br>kas kopā valdāt mūžīgi. Āmen.</p>';
 	var himnaOfficiumNakts_2_4 = '<p class="psalms1">Ales diéi núntius<br>lucem propínquam præcinit;<br>nos excitátor méntium<br>iam Christus ad vitam vocat.</p><p class="psalms2">«Auférte – clamat – léctulos<br>ægros, sopóros, désides;<br>castíque, recti ac sóbrii<br>vigiláte; iam sum próximus».</p><p class="psalms1">Ut, cum corúscis flátibus<br>auróra cælum spárserit,<br>omnes labóre exércitos<br>confírmet ad spem lúminis.</p><p class="psalms2">Iesum ciámus vócibus<br>flentes, precántes, sóbrii;<br>inténta supplicátio<br>dormíre cor mundum vetat.</p><p class="psalms1">Tu, Christe, somnum dísice,<br>tu rumpe noctis víncula,<br>tu solve peccátum vetus<br>novúmque lumen íngere.</p><p class="psalms2">Sit, Christe, rex piíssime,<br>tibi Patríque glória<br>cum Spíritu Paráclito,<br>in sempitérna sæcula. Amen.</p>';
 	var himnaOfficiumDiena_2_5lat = '<p class="psalms1">Adésto, rerum cónditor,<br>patérnæ lucis glória,<br>cuius amóta grátia<br>nostra pavéscunt péctora,</p><p class="psalms2">Tuóque plena Spíritu,<br>secum Deum gestántia,<br>nil rapiéntis pérfidi<br>diris patéscant fráudibus,</p><p class="psalms1">Ut inter actus sæculi,<br>vitæ quos usus éxigit,<br>omni caréntes crímine<br>tuis vivámus légibus.</p><p class="psalms2">Sit, Christe, rex piíssime,<br>tibi Patríque glória<br>cum Spíritu Paráclito,<br>in sempitérna sæcula. Amen.</p>';
 	var himnaOfficiumDiena_2_5 = '<p class="psalms1">Nāc, visu lietu Veidotāj<br>un Tēva gaismas godība,<br>bez Tavas svētās gādības<br>kļūst mūsu sirdis satrauktas,</p><p class="psalms2">bet Tava Gara pārpilnas<br>un pilnas Dieva klātbūtnes,<br>tās apmānīt ar viltībām<br>vairs nespēs ļaunais nodevējs,</p><p class="psalms1">lai visās dienas nodarbēs,<br>kas dzīvei nepieciešamas,<br>ikviena grēka vairoties,<br>mēs Tavās pēdās staigātu.</p><p class="psalms2">Tev, Kristu, Ķēniņ svētākais,<br>un Tēvam vienmēr gods lai skan<br>ar Svēto Garu, Aizstāvi,<br>uz visiem laikiem mūžīgi. Āmen.</p>';
@@ -89,6 +92,17 @@
 // 3.okt. sargeņģeļi
 	var himnaOfficiumSagrengeliLat = '<p class="psalms1">Ætérne rerum cónditor,<br>qui mare, solum, æthera<br>gubérnas, iustus rédditor<br>cunctis secúndum ópera,</p><p class="psalms2">Supérbum qui iam spíritum<br>eiúsque cunctos cómplices<br>condémnans in intéritum,<br>veros firmásti súpplices,</p><p class="psalms1">Precámur te fidéntius,<br>hos defensóres dírige,<br>nobis per quos propítius<br>salútis dona pórrige.</p><p class="psalms2">Nos consolándo vísitent,<br>purgent, inflámment, dóceant,<br>ad bona semper íncitent,<br>vim dæmonum coérceant.</p><p class="psalms1">O angelórum glória,<br>secúro gressu pérgere<br>fac horum nos custódia,<br>ut te possímus cérnere.</p><p class="psalms2">Sint, angelórum Dómine,<br>honóris tibi cántica,<br>qui miro præbes órdine<br>illis nobísque cælica. Amen.</p>';
 	var himnaOfficiumSagrengeli = '<p class="psalms1">Ak, Radītāj, Dievs mūžīgais,<br>pār jūru, zemi, debesīm<br>Tu valdot, visiem taisnīgi<br>pēc viņu darbiem atalgo,</p><p class="psalms2">kas esi garu lepnīgoar visiem viņa līdzbiedriemjau pazušanai nolēmis,bet pazemīgos atstājis,</p><p class="psalms1">ar paļāvību lūdzam mēs:jel sargenģeļus atsūti,lai palīdz viņi nosargātmums pestīšanas dāvanas.</p><p class="psalms2">Mūs mierinot lai apmeklē,lai šķīstī, iededz, pamāca,uz labām lietām mudina,no ļaunā varas pasargā.</p><p class="psalms1">Tu, enģeļiem, Dievs, godība,ļauj droši mums uz priekšu ietar sargenģeļu gādību,lai varam Tevi redzēt mēs.</p><p class="psalms2">Tev, Kungs, pār visiem eņģeļiem,lai goda dziesmas vienmēr skan,Tu brīnišķīgā veidā mūspie viņiem ved uz debesīm. Āmen.</p>';
+// 1.nov. Visi Svētie
+	var himnaOfficiumVisiSvetie = '<p class="psalms1">Christe, cælórum habitátor alme,<br>vita sanctórum, via, spes salúsque,<br>hóstiam clemens, tibi quam litámus,<br>súscipe laudis.</p><p class="psalms2">Omnium semper chorus angelórum<br>in polo temet benedícit alto,<br>atque te sancti simul univérsi<br>láudibus ornant.</p><p class="psalms1">Vírginis sanctæ méritis Maríæ<br>atque cunctórum páriter piórum,<br>cóntine pœnam, pie, quam merémur<br>daque medélam.</p><p class="psalms2">Hic tuam præsta celebráre laudem,<br>ut tibi fidi valeámus illam<br>prósequi in cælis Tríadi canéntes<br>iúgiter hymnos. Amen.</p>';
+// 2.nov. Visi ticīgie mirušie
+	var himnaOfficiumVisiMirusie = '<p class="psalms1">Tu, Dievs, pirms laika esošais<br>un visa dzīvā pirmavots,<br>mūs, grēciniekus, uzlūko,<br>kas nāves varai pakļauti.</p><p class="psalms2">Tēvs, cilvēkam tik grēcīgam<br>Tu iznīcību noteici,<br>lai, pīšļi kad par pīšļiem top,<br>tie šādi Tevi pārlūgt var.</p><p class="psalms1">Ar Tavu gribu tomēr, Tēvs,<br>ir dzīvīb’s dvesmai jāiztur –<br>to atstāj Tu uz mūžību<br>kā vienmēr dzīvu atvasi.</p><p class="psalms2">Tas mierinājums, cerība:<br>pie Tevis, Kungs, mums atgriezties.<br>Mūs tad pie Tevis Kristus cels –<br>Viņš pirmais augšāmcēlušais.</p><p class="psalms1">Šos Tavus kalpus mirušos<br>Tu dzīvīb’s valsti baudīt ved.<br>Tiem Kristus devis ticību,<br>tos Svētais Gars ir svaidījis.</p><p class="psalms2">Šo zemi kad mēs atstāsim,<br>ved, lūdzam, savā valstībā,<br>lai visiem mums Tu dāvātu<br>ne galu, bet gan sākumu. Āmen.</p>';
+// 8.nov. Svētnīcu iesvētīšana	
+	var himnaOfficiumSvetnica = '<p class="psalms1">Christe, cunctórum dominátor alme,<br>plebs tibi supplex résonet in aula,<br>ánnuo cuius rédeunt colénda<br>témpore festa.</p><p class="psalms2">Hic locus nempe vocitátur aula<br>regis imménsi nitidíque cæli<br>porta, quæ vitæ pátriam peténtes<br>áccipit omnes.</p><p class="psalms1">Hæc tuam plebem sacra cogit ædes,<br>hæc sacraméntis pia ditat usque,<br>cælicis escis alit in perénnis<br>múnera vitæ.</p><p class="psalms2">Quæsumus ergo, Deus, ut seréno<br>ádnuas vultu fámulos gubérnans,<br>qui tui summo célebrant amóre<br>gáudia templi.</p><p class="psalms1">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
+//21.nov. Marijas prezentācija templī
+	var himnaOfficiumMarijasPrezentacija = '<p class="psalms1">Esi sveicināta, žēlsirdības Māte,<br>cerības Māte un piedošanas Māte,<br>Dieva Māte un žēlastības Māte,<br>svēta prieka pilnā Māte.<br>(Ak, Marija.)</p><p class="psalms2">Ieleja, kas zied tikumu lilijām,<br>viscaur plūstoša augstākās svētlaimes pilnībā,<br>svētā Māte, ar savu aizbildniecību<br>noliecies pār mūsu postu.<br>(Ak, Marija.)</p><p class="psalms1">Tevi radīja mūžīgais Tēvs,<br>Tevi apēnoja Viendzimušais Dēls,<br>Tevi piepildīja Svētā Gara spēks:<br>Viņiem gods no sirds dziļumiem.<br>(Ak, Marija.) Āmen.</p>';
+//Kristus Karalis
+	var himnaOfficiumKristusKaralis = '<p class="psalms1">Ak, Jēzu, Ķēniņ brīnišķais<br>un uzvarētāj cildenais,<br>Tu saldums neizteicamais<br>un visu ilgas karstākās;</p><p class="psalms2">Tu debespulku Karalis,<br>kas guvis lielo uzvaru,<br>Kungs, žēlastību dāvātājs<br>un debess galma godība;</p><p class="psalms1">un debess koris, Jēzu, Tev<br>bez mitas slavas dziesmas dzied:<br>“Viņš ienes prieku pasaulē,<br>ar Tēvu samierina mūs.</p><p class="psalms2">Ar tādu mieru valda Viņš,<br>kas pārspēj visus jutekļus.<br>prāts vienmēr pēc tā ilgojas<br>un, saņēmis, to baudīt steidz.”</p><p class="psalms1">Mēs arī Jēzu godāsim<br>ar slavas dziesmām, lūgšanām,<br>lai ļauj Viņš reiz mums debesīs,<br>ar Viņu kopā priecāties.</p><p class="psalms2">No Jaunavas Tu piedzimis,<br>mums mīlestību atnesis,<br>Tev, Jēzu, lai bez apstājas<br>skan slavas dziesmas debesīs. Āmen.</p>';
+
 }
 {// Himnas apustuļiem
 	var himnaLSApustuliemLat = '<p class="psalms1">O sempitérnæ cúriæ<br>regis supremi príncipes,<br>quos ipse Iesus édocens<br>donávit orbi Apóstolos,</p><p class="psalms2">Supérna vos Ierúsalem,<br>lucérna cuius Agnus est,<br>gemmas micántes póssidet,<br>præclára vos fundámina.</p><p class="psalms1">Vos et celébrat grátulans<br>nunc sponsa Christi Ecclésia,<br>quam sermo vester éxciit,<br>quam consecrástis sánguine.</p><p class="psalms2">Cadéntibus cum sæculis<br>iudex Redémptor séderit,<br>qua laude vos sedébitis,<br>senátus altæ glóriæ!</p><p class="psalms1">Nos ergo vestra iúgiter<br>prex adiuvándo róboret,<br>fudístis ut quæ sémina<br>in grana cæli flóreant.</p><p class="psalms2">Ætérna Christo glória,<br>qui fecit esse núntios<br>vos Patris, atque Spíritus<br>replévit almo númine. Amen.</p>';
@@ -97,7 +111,7 @@
 //29.jūn Sv. Pēteris & Pāvils
 	var himnaLSPeterisPavils = '<p class="psalms1">Felix per omnes festum mundi cárdines<br>apostolórum præpóllet alácriter,<br>Petri beáti, Pauli sacratíssimi,<br>quos Christus almo consecrávit sánguine,<br>ecclesiárum deputávit príncipes.</p><p class="psalms2">Hi sunt olívæ duæ coram Dómino<br>et candelábra luce radiántia,<br>præclára cæli duo luminária;<br>fórtia solvunt peccatórum víncula<br>portásque cæli réserant fidélibus.</p><p class="psalms1">Glória Patri per imménsa sǽcula,<br>sit tibi, Nate, decus et impérium,<br>honor, potéstas Sanctóque Spirítui;<br>sit Trinitáti salus indivídua<br>per infiníta sæculórum sǽcula. Amen.</p>';
 }
-{ // himnas Ganiem
+{// himnas Ganiem
 var lsSakums = '<p class="psalms1">Christe, pastórum caput atque princeps,<br>géstiens huius celebráre festum,<br>débitas sacro pia turba psallit<br>cármine laudes,</p>';
 var lsPavestam = '<p class="psalms2">Quas oves Petro déderas, ovíle<br>orbis ut totus fíeret sacrátum,<br>hic tuo nutu pósitus suprémo<br>cúlmine rexit.</p>';
 var lsBiskapam = '<p class="psalms2">Strénuum bello púgilem supérni<br>chrísmatis pleno tuus unxit intus<br>Spíritus dono, posuítque sanctam<br>páscere gentem.</p>';
@@ -109,23 +123,24 @@ var lsGaniemPriesterim = lsSakums + lsPriesterim + lsBeigas;
 
 var lsGaniemVairakiem = '<p class="psalms1">Dum sacerdótum célebrant fidéles<br>festa sollémni veneránda cultu,<br>in tuas laudes honor hic redúndat,<br>summe Sacérdos.</p><p class="psalms2">Cuius ex dono potuére patres<br>sémitas lucis pópulos docére,<br>móribus sanctis régere atque verbo<br>páscere vitæ.</p><p class="psalms1">Sed nec advérsis póterant movéri<br>a tuæ certo fídei tenóre,<br>quos futurórum rata præmiórum<br>spes animábat.</p><p class="psalms2">Unde post vitæ frágilis labóres<br>rite decúrsos, pátrias adépti<br>cælitus sedes, sólida beáti<br>pace fruúntur.</p><p class="psalms1">Glóriæ summum decus atque laudis,<br>rex, tibi, regum, Déitas perénnis,<br>quicquid est rerum célebret per omne<br>tempus et ævum. Amen.</p>';
 }
-
 {// Mocekļiem
 // (Beáta), Hic (Hæc)
-	var himnaLSmodeklimVir =  '<p class="psalms1">Beáte martyr, próspera<br>diem triumphálem tuum,<br>quo sánguinis merces tibi<br>coróna vincénti datur.</p><p class="psalms2">Hic te ex tenébris sæculi,<br>tortóre victo et iúdice,<br>evéxit ad cælum dies<br>Christóque ovántem réddidit.</p><p class="psalms1">Nunc angelórum párticeps<br>collúces insígni stola,<br>quam testis indomábilis<br>rivis cruóris láveras.</p><p class="psalms2">Adésto nunc et óbsecra,<br>placátus ut Christus suis<br>inclínet aurem prósperam,<br>noxas nec omnes ímputet.</p><p class="psalms1">Paulísper huc illábere<br>Christi favórem déferens,<br>sensus graváti ut séntiant<br>levámen indulgéntiæ.</p><p class="psalms2">Honor Patri cum Fílio<br>et Spíritu Paráclito,<br>qui te coróna pérpeti<br>cingunt in aula glóriæ. Amen.</p>';
-	var himnaLSmodeklimSiev = '<p class="psalms1">Beáta martyr, próspera<br>diem triumphálem tuum,<br>quo sánguinis merces tibi<br>coróna vincénti datur.</p><p class="psalms2">Hæc te ex tenébris sæculi,<br>tortóre victo et iúdice,<br>evéxit ad cælum dies<br>Christóque ovántem réddidit.</p><p class="psalms1">Nunc angelórum párticeps<br>collúces insígni stola,<br>quam testis indomábilis<br>rivis cruóris láveras.</p><p class="psalms2">Adésto nunc et óbsecra,<br>placátus ut Christus suis<br>inclínet aurem prósperam,<br>noxas nec omnes ímputet.</p><p class="psalms1">Paulísper huc illábere<br>Christi favórem déferens,<br>sensus graváti ut séntiant<br>levámen indulgéntiæ.</p><p class="psalms2">Honor Patri cum Fílio<br>et Spíritu Paráclito,<br>qui te coróna pérpeti<br>cingunt in aula glóriæ. Amen.</p>';
+	var himnaLSmodeklimVirLat =  '<p class="psalms1">Beáte martyr, próspera<br>diem triumphálem tuum,<br>quo sánguinis merces tibi<br>coróna vincénti datur.</p><p class="psalms2">Hic te ex tenébris sæculi,<br>tortóre victo et iúdice,<br>evéxit ad cælum dies<br>Christóque ovántem réddidit.</p><p class="psalms1">Nunc angelórum párticeps<br>collúces insígni stola,<br>quam testis indomábilis<br>rivis cruóris láveras.</p><p class="psalms2">Adésto nunc et óbsecra,<br>placátus ut Christus suis<br>inclínet aurem prósperam,<br>noxas nec omnes ímputet.</p><p class="psalms1">Paulísper huc illábere<br>Christi favórem déferens,<br>sensus graváti ut séntiant<br>levámen indulgéntiæ.</p><p class="psalms2">Honor Patri cum Fílio<br>et Spíritu Paráclito,<br>qui te coróna pérpeti<br>cingunt in aula glóriæ. Amen.</p>';
+	var himnaLSmodeklimSievLat = '<p class="psalms1">Beáta martyr, próspera<br>diem triumphálem tuum,<br>quo sánguinis merces tibi<br>coróna vincénti datur.</p><p class="psalms2">Hæc te ex tenébris sæculi,<br>tortóre victo et iúdice,<br>evéxit ad cælum dies<br>Christóque ovántem réddidit.</p><p class="psalms1">Nunc angelórum párticeps<br>collúces insígni stola,<br>quam testis indomábilis<br>rivis cruóris láveras.</p><p class="psalms2">Adésto nunc et óbsecra,<br>placátus ut Christus suis<br>inclínet aurem prósperam,<br>noxas nec omnes ímputet.</p><p class="psalms1">Paulísper huc illábere<br>Christi favórem déferens,<br>sensus graváti ut séntiant<br>levámen indulgéntiæ.</p><p class="psalms2">Honor Patri cum Fílio<br>et Spíritu Paráclito,<br>qui te coróna pérpeti<br>cingunt in aula glóriæ. Amen.</p>';
+	var officiumMoceklim = '<br>nu tavu dienu svinam mēs,<br>kad goda kroni saņēmi<br>par asinīm, ko izlēji.</p><p class="psalms2">Ir mocības jau uzveiktas,<br>pie Kristus līksmo debesīs,<br>vairs nedraud ļaunā pasaule<br>un netaisnīgais tiesnesis.</p><p class="psalms1">Ar eņģeļiem nu kopā tu<br>ar greznu tērpu rotājies,<br>kas mazgāts tavās asinīs<br>par Kristu sniedzot liecību.</p><p class="psalms2">Mēs lūdzam, nāc mums palīgā,<br>pie Dieva par mums aizbilsti,<br>lai pieņem mūsu lūgšanas<br>un netiesā par grēkiem mūs.</p><p class="psalms1">Kā Kristus sūtnis nāc pie mums,<br>nest žēlastību cilvēkiem<br>un sirdis, grēka nospiestās,<br>ar piedošanu atvieglo.</p><p class="psalms2">Lai Tēvam, Dēlam slava skan<br>un Garam, mūsu Aizstāvim,<br>kas galvā kroni mūžīgo<br>tev debess galmā uzlicis. Āmen.</p>';
+	var himnaLSmodeklimVir =  '<p class="psalms1">Ak, svētais Kristus mocekli' + officiumMoceklim;
+	var himnaLSmodeklimSiev = '<p class="psalms1">Ak, svētā Kristus mocekle' + officiumMoceklim;
+
 var himnaLSmodeklimJaunavai;
 	// vairākiemmocekļiem
 	var himnaLSmocekliem =  '<p class="psalms1">Rex glorióse mártyrum,<br>coróna confiténtium,<br>qui respuéntes térrea<br>perdúcis ad cæléstia,</p><p class="psalms2">Aurem benígnam prótinus<br>appóne nostris vócibus;<br>tropæa sacra pángimus,<br>ignósce quod delíquimus.</p><p class="psalms1">Tu vincis in martýribus<br>parcéndo confessóribus;<br>tu vince nostra crímina<br>donándo indulgéntiam.</p><p class="psalms2">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
 
 }
-{//Vīriem/Sievām
+{// Vīriem/Sievām
 	var officiumHimnaSievieteiLat = '<p class="psalms1">Hæ féminæ laudábiles<br>et honorátæ méritis,<br>ut sanctis pollent móribus,<br>triúmphant sic cum ángelis.</p><p class="psalms2">Ex corde devotíssimo<br>in fletu orántes Dóminum,<br>vigíliis, ieiúniis<br>hærébant istæ assíduis.</p><p class="psalms1">Spernéntes mundi glóriam<br>ac mente semper íntegra,<br>perféctam post iustítiam<br>migrárunt super sídera.</p><p class="psalms2">Quæ sanctitátis áctibus<br>sua ditárunt límina,<br>lætántur nunc perpétuis<br>cæléstis ædis prǽmiis.</p><p class="psalms1">Laus uni ac trino Dómino,<br>qui nos eárum précibus,<br>perácto vitæ término,<br>coniúngat cæli cívibus. Amen.</p>';
-	var officiumHimnaSievietei = '<p class="psalms1">Šī slavējamā sieviete<br>par nopelniem tiek godāta,<br>nu svētās dzīves tiumfu<br>ar eņģeļiem svin debesīs.</p><p class="psalms2">Ar dievbijīgu dvēseli<br>caur gavēņiem un asarām,<br>ar nemitīgām lūgšanām<br>pie Dieva cieši turējās.vNo tukšas slavas vairījās,<br>gan vārdos, darbos svēta tā,<br>pēc savas dzīves izcilās<br>ir Tēva mājās pieņemta.</p><p class="psalms2">Ar svētiem darbiem bagātu<br>tā savu namu darīja,<br>nu debesīs tā līksmojas<br>par bagātībām mūžīgām.</p><p class="psalms1">Lai slava Dievam vienīgam,<br>kas valda Trijās Personās,<br>šai svētai par mums aizbilstot<br>mēs ceram nokļūt debesīs. Āmen.</p>';
+	var officiumHimnaSievietei = '<p class="psalms1">Šī slavējamā sieviete<br>par nopelniem tiek godāta,<br>nu svētās dzīves tiumfu<br>ar eņģeļiem svin debesīs.</p><p class="psalms2">Ar dievbijīgu dvēseli<br>caur gavēņiem un asarām,<br>ar nemitīgām lūgšanām<br>pie Dieva cieši turējās.</p><p class="psalms1">No tukšas slavas vairījās,<br>gan vārdos, darbos svēta tā,<br>pēc savas dzīves izcilās<br>ir Tēva mājās pieņemta.</p><p class="psalms2">Ar svētiem darbiem bagātu<br>tā savu namu darīja,<br>nu debesīs tā līksmojas<br>par bagātībām mūžīgām.</p><p class="psalms1">Lai slava Dievam vienīgam,<br>kas valda Trijās Personās,<br>šai svētai par mums aizbilstot<br>mēs ceram nokļūt debesīs. Āmen.</p>';
 	
 	var officiumHimnaJaunavai = '<p class="psalms1">Dulci deprómat cármine<br>devóta plebs sollémnia,<br>dum in cælórum cúlmine<br>hæc virgo micat glória.</p><p class="psalms2">Virgo, quæ Christi láudibus<br>vacávit iam viríliter,<br>sanctórum nunc agmínibus<br>coniúngitur felíciter.</p><p class="psalms1">Vicit per pudicítiam<br>infírmæ carnis vítium;<br>sprevit mundi blandítiam<br>Christi sequens vestígium.</p><p class="psalms2">Per hanc nos, Christe, dírige<br>servans a cunctis hóstibus;<br>culpárum lapsus córrige<br>nos ímbuens virtútibus.</p><p class="psalms1">Iesu, tibi sit glória,<br>qui natus es de Vírgine,<br>cum Patre et almo Spíritu,<br>in sempitérna sæcula. Amen.</p>';
-
-
 }
 // Svētdienās pirms lūgšanas Himna Tevi, Dievs, mēs slavējam
 
@@ -361,7 +376,7 @@ var doktoriem = {
 }
 
 var mocekliem = {
-	"himna": himnaLSmocekliem,
+	"himna": himnaLSmocekliem,//vairākiem
 	"himnaVir": himnaLSmodeklimVir,
 	"himnaSv": himnaLSmodeklimSiev,
 	"ant1": "Visi jūs ienīdīs mana vārda dēļ, bet kas izturēs līdz galam, tas būs izpestīts.",
@@ -394,13 +409,45 @@ var mocekliem = {
 	}
 }
 
+var svetnica = {
+	"himna": himnaOfficiumSvetnica,
+	"ant1": "Jūs vārti, paceliet savas palodas, un topiet augstākas, jūs, mūžsenās durvis.",
+	"ps1": "psalms24",
+	"ant2": "Cik mīļi ir Tavi mājokļi, debespulku Kungs!",	
+	"ps2": "psalms84",
+	"ant3": "Cildenas lietas stāsta par tevi, Dieva pilsēta!",
+	"ps3": "psalms87",
+	"atb1": "Tavas svētnīcas priekšā es pielūgšu Tevi.",
+	"atb2": "Un slavēšu Tavu vārdu, Kungs.",
+	1:{
+		"lasijumstitle": "No svētā apustuļa Pētera pirmās vēstules",
+		"lasijumaRef": "2, 1-17",
+		"lasijumsNos": "Jūs tiekat būvēti kā dzīvi akmeņi",
+		"lasijumstext": "<p class='paragr'>Tādēļ atmetiet visu ļaunprātību un jebkādu viltību, izlikšanos, skaudību un visādu mēlnesību, kā nupat piedzimuši bērni alkstiet pēc tīra garīga piena, lai, to baudot, jūs kļūtu pieauguši pestīšanai – ja vien jūs esat baudījuši, cik Kungs ir labs. Pie viņa kā pie dzīvā akmens, kas cilvēku atmests, bet Dieva izredzēts un dārgs, nākdami, arī jūs paši kā dzīvi akmeņi tiekat uzcelti par garīgu namu, lai jūs būtu par svētu priesterību Dievam un pienestu garīgus, Dievam tīkamus upurus caur Jēzu Kristu. Tādēļ Raksti saka: redzi, es lieku Sionā stūrakmeni, izredzētu un dārgu, un ikviens, kas uz to tic, netiks apkaunots nekad.</p><p class='paragr'>Jums, ticīgajiem, tas ir gods, bet neticīgajiem – akmens, ko nama cēlāji ir atmetuši. Šis akmens ir kļuvis par stūrakmeni un arī par klupšanas akmeni, un piedauzības klinti. Tie, kas netic vārdam, klūp pār šo akmeni, tas viņiem arī lemts.</p><p class='paragr'>Bet jūs esat izredzēta cilts, ķēnišķa priesteru saime, svēta tauta, tā īpašums, kas jūs no tumsas ir aicinājis savā brīnumainajā gaismā, lai jūs sludinātu viņa izcilos darbus – jūs, kas reiz nebijāt Dieva tauta, bet tagad esat Dieva tauta, jūs, kas nebijāt apžēloti, tagad esat kļuvuši apžēloti.</p><p class='paragr'>Mīļotie, es jūs kā ienācējus un svešiniekus šajā pasaulē aicinu atturēties no miesas iekārēm, kas visas karo pret dvēseli. Esiet krietni, dzīvojot starp pagāniem, lai par tām lietām, kurās tie nosoda jūs kā ļaundarus, tie, vērodami jūsu labos darbus, slavē Dievu piemeklēšanas dienā.</p><p class='paragr'>Pakļaujieties Kunga dēļ ikvienai cilvēku vidū iedibinātai varai, vai tas būtu ķēniņš, kas ir pār visiem, vai valdītāji, kas caur viņu sūtīti, lai tie ļaundarus sodītu un tos, kas labu darījuši, uzslavētu! Jo tāda ir Dieva griba, ka tie, kas labu dara, apklusina nesaprātīgu ļaužu nezināšanu. Būdami brīvi, neizmantojiet savu brīvību kā ļaunuma aizsegu, bet esiet kā Dieva kalpi.</p><p class='paragr'>Godājiet visus, mīliet ticības brāļus, bīstieties Dieva, godiniet ķēniņu.</p>",
+		"atbildesReference":"sal. Tob 13, 16; Atkl 21, 19-21",
+		"vers1": "Visi tavi mūri būs no dārgakmeņiem.",
+		"resp": "Arī Jeruzalemes torņi tiks celti no dārgakmeņiem.",
+		"vers2": "Jeruzalemes vārti tiks izrotāti ar safīru un smaragdiem, un visi tās mūri visapkārt būs no dārgakmeņiem."
+	},
+	2:{
+		"lasijumstitle": "",
+		"lasijumaRef": "" + ai(),
+		"lasijumsNos": "",
+		"lasijumstext": "<p class='paragr'></p>",
+		"atbildesReference":"",
+		"vers1": "",
+		"resp": "",
+		"vers2": ""
+	}
+}
+
 var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svētdienās un svinībās Te Deum
 /* Struktūra </p><p class='paragr'> <span class='Lieldienas'>, alleluja</span>
 			23:{
 				"himna": ,
 				"ant1": "",
 				"ps1": "psalms2",
-				"ant2": "",	
+				"ant2": "",
 				"ps2": "psalms19",
 				"ant3": "",
 				"ps3": "psalms45",
@@ -577,7 +624,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				"ps1": "psalms136I",
 				"ant2": "No Ēģiptes Viņš izveda Izraēli, ar varenu roku un izstieptu delmu.",	
 				"ps2": "psalms136IIa",
-				"ant3": "Pateicieties debesu Dievam, Viņš mūs atbrīvoja no mūsu ienaidniekiem.",
+				"ant3": "Slavējiet debesu Dievam, Viņš mūs atbrīvoja no mūsu ienaidniekiem.",
 				"ps3": "psalms136IIIa",
 				"atb1": "Kungs, parādi man savus ceļus.",
 				"atb2": "Un iemāci man staigāt Tavas takas."
@@ -677,7 +724,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				"atb2": "Vairāk nekā medus manai mutei."
 			},
 			2:{ // otrdiena
-				"ant1": "Kungs, mans sauciens, lai nonāk pie Tevis; neapslēp no manis savu vaigu.",
+				"ant1": "Kungs, mans sauciens lai nonāk pie Tevis; neapslēp no manis savu vaigu.",
 				"ps1": "psalms102I",
 				"ant2": "Ņem vērā, Kungs, trūcīgo ļaužu lūgšanu.",	
 				"ps2": "psalms102II",
@@ -5381,29 +5428,29 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 			},
 			6:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Gudrības grāmatas",
+					"lasijumaRef": "11, 20b – 12, 2.11b-19 " + ai(),
+					"lasijumsNos": "Par Dieva žēlsirdību un pacietību",
+					"lasijumstext": "<p class='paragr'>Tu visu esi sakārtojis pēc mēra, skaita un svara. Jo Tev vienmēr ir vara parādīt savu lielo spēku, un kas gan spētu pretoties Tavas rokas varenībai? Visa pasaule Tavā priekšā ir kā puteklītis uz svariem, kā rīta rasas lāse, kas nokrīt zemē. Taču Tu esi žēlsirdīgs pret visiem, jo Tu visu spēj; Tu neņem vērā cilvēku grēkus, lai viņi varētu atgriezties. Jo Tu mīli visu, kas pastāv, un neienīsti neko no tā, ko esi radījis; ja Tu kaut ko ienīstu, Tu to nebūtu radījis. Kā gan kaut kas varētu pastāvēt, ja Tu to nevēlētos? Un kā varētu saglabāties tas, ko Tu nebūtu aicinājis esamībā? Bet Tu saudzē visus, jo visi pieder Tev, Kungs, kas mīli visu dzīvo.</p><p class='paragr'>Jo Tavs neiznīcīgais Gars ir visā. Tādēļ Tu pamazām pārmāci tos, kas maldās, atgādini viņiem viņu grēkus un pamāci, lai viņi atmet ļaunumu un tic Tev, Kungs. Ne jau bailēs no kāda Tu piedevi viņu grēkus. Jo kurš gan varētu Tev jautāt: “Ko Tu esi darījis?” Kurš spētu nostāties pret Tavu spriedumu? Kurš Tev pārmestu, ja ietu bojā tautas, ko Tu pats esi radījis? Un kurš gan varētu strīdēties ar Tevi, aizstāvēdams netaisnus cilvēkus? Jo nav cita Dieva kā vien Tu, kas rūpējas par visiem, un nav neviena, kam Tev būtu jāpierāda, ka neesi spriedis netaisnīgi. Ne ķēniņš, ne tirāns nespēj stāties Tavā priekšā, lai iebilstu par tiem, kurus Tu esi pazudinājis.</p><p class='paragr'>Bet Tu esi taisnīgs un visu kārto taisnīgi. Notiesāt to, kas nav pelnījis sodu, Tu uzskati par savai varenībai svešu. Jo Tavs spēks ir taisnīguma pamats, un tas, ka Tu esi visu Kungs, liek Tev visus saudzēt. Tu parādi savu varenību, kad ļaudis netic Tavam visvarenajam spēkam, un atmasko to pārdrošību, kuri Tevi nepazīst. Bet Tu, kam pieder viss spēks, tiesā ar žēlsirdību un valdi pār mums ar lielu iecietību, jo Tavā varā ir rīkoties, kad vien Tu vēlies. Ar šādiem darbiem Tu esi mācījis savu tautu, ka taisnīgajam jābūt arī cilvēkmīlošam, un saviem bērniem esi devis drošu cerību, jo Tu dod iespēju nožēlot grēkus.</p>",
+					"atbildesReference":"sal. Gudr 11, 23-24.26; Sīr 36, 1",
+					"vers1": "Tu esi žēlsirdīgs pret visiem, Kungs, un neienīsti neko no tā, ko esi radījis. Tu neņem vērā cilvēku grēkus, lai viņi varētu atgriezties, un viņus saudzē.",
+					"resp": "Kungs, kas mīli visu dzīvo.",
+					"vers2": "Apžēlojies par mums, uzlūko mūs un parādi mums savas žēlsirdības gaismu."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētās Katrīnas no Sjēnas, jaunavas, dialoga “Par Dieva apredzību”",
+					"lasijumaRef": "(Cap. 134, ed. latina, Ingolstadii 1583, ff° 215v-216)" + ai(),
+					"lasijumsNos": "Cik labs un maigs ir Tavs Gars, Kungs, kas mājo visā radībā!",
+					"lasijumstext": "<p class='paragr'>Mūžīgais Tēvs savas žēlsirdības neizsakāmajā labestībā pievērsa skatienu šai dvēselei un sāka runāt šādi:</p><p class='paragr'>„Mana vismīļākā meita, Es esmu stingri nolēmis apžēloties par pasauli un visādā veidā gādāt par cilvēkiem. Taču cilvēks savā nezināšanā uzskata par nāvi to, ko Es viņam dodu dzīvībai, un tā kļūst nežēlīgs pats pret sevi. Bet Es nemitīgi par viņu gādāju. Tādēļ vēlos, lai tu zinātu: viss, ko Es cilvēkam dodu, nāk no manas augstākās apredzības.</p><p class='paragr'>Kad Es savā apredzībā radīju cilvēku, Es uzlūkoju pats sevi, un mani sajūsmināja mana radījuma skaistums, jo savā lielajā apredzībā man labpatika radīt viņu pēc sava attēla un līdzības. Tādēļ Es viņam devu atmiņu, lai viņš sevī glabātu manas labdarības, jo vēlējos, lai viņš būtu līdzdalīgs manā, mūžīgā Tēva, varenībā.</p><p class='paragr'>Turklāt Es viņam devu prātu, lai mana Dēla gudrībā viņš iepazītu un izprastu manu gribu, jo Es esmu visu žēlastību devējs un dāvātājs, kas tās sniedz ar kvēlu tēvišķu mīlestību. Es viņam devu arī gribu mīlēt, lai, būdams līdzdalīgs Svētā Gara maigumā, viņš spētu mīlēt to, ko viņa prāts ir iepazinis un sapratis.</p><p class='paragr'>To visu paveica mana mīlestības pilnā apredzība, lai cilvēks spētu mani iepazīt un ar vislielāko prieku baudīt, mūžīgi mani skatīdams. Un, kā Es tev jau agrāk esmu teicis, jūsu pirmtēva Ādama nepaklausības dēļ debesis bija slēgtas, un no šīs nepaklausības pēc tam viss ļaunums izplatījās pa visu pasauli.</p><p class='paragr'>Tādēļ, lai atbrīvotu cilvēku no nāves, ko bija izraisījusi šī nepaklausība, Es savā lielajā apredzībā žēlsirdīgi par jums parūpējos, dodams jums savu viendzimušo Dēlu, lai Viņš jūs izglābtu no jūsu posta. Es Viņam uzliku pilnīgas paklausības pienākumu, lai cilvēce tiktu atbrīvota no indes, kas jūsu pirmtēva nepaklausības dēļ bija izplatījusies pasaulē. Tādēļ Viņš, mīlestības pārņemts un patiesi paklausīgs, bez vilcināšanās devās pretī apkaunojošajai nāvei pie vissvētā krusta un ar savu vissvēto nāvi dāvāja jums dzīvību ne cilvēciskā, bet dievišķā spēkā.</p>",
+					"atbildesReference":"Ps 17 (16), 8.7",
+					"vers1": "Kā acuraugu sargā mani, Kungs.",
+					"resp": "Paslēp mani Tavu spārnu ēnā.",
+					"vers2": "Parādi brīnumaini savu žēlsirdību, Tu, kas atpestī tos, kas paļaujas uz Tavu labo roku."
 				}
 			}
 		},
-		31: {
-			0:{
+		31: {//nav 0, 1
+			0:{//nav
 				1 : {
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -5425,7 +5472,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"vers2": ""
 				}
 			},
-			1:{
+			1:{//nav
 				1 : {
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -5449,139 +5496,139 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 			},
 			2:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Makabiešu pirmās grāmatas",
+					"lasijumaRef": "2, 1.15-28.42-50.65-70",
+					"lasijumsNos": "Matatija sacelšanās un nāve",
+					"lasijumstext": "<p class='paragr'>Tajās dienās cēlās Matatijs, Jāņa, Simeona dēla, dēls, priesteris no Joariba pēcnācējiem, un pārcēlās no Jeruzālemes uz Modeīnu.</p><p class='paragr'>Tad ķēniņa ļaudis, kas tautai uzspieda atkrišanu, nāca uz Modeīnas pilsētu, lai pienestu upurus. Daudzi no Israēla tiem pievienojās, sanāca kopā arī Matatijs un viņa dēli. Un ķēniņa ļaudis vērsās pie Matatija, sacīdami: “Tu esi vadonis, cienījams un liels šajā pilsētā, ko atbalsta dēli un brāļi, nāc tagad un izpildi ķēniņa pavēli, kā to ir darījuši visi cittautieši un Jūdas vīri, un tie, kas atlikušies Jeruzālemē, un tad būsiet tu un tavi dēli par ķēniņa draugiem, jūs tiksiet pagodināti ar sudrabu un zeltu un dažādām citām dāvanām.” Matatijs tiem skaļā balsī atbildēja: “Ja visas tautas, kas šajā valstī pakļaujas ķēniņa namam, klausīdamas ķēniņam, atkāpušās no savu tēvu ticības un izvēlējušās paklausīt viņa baušļiem, tad nu tomēr mēs – es un mani dēli un mani brāļi – staigāsim savu tēvu derībā! Pasarg' Dievs no tā, ka mēs pamestu viņa bauslību un taisnās tiesas! Mēs nepaklausīsim šim ķēniņa vārdam un nenovirzīsimies no savas ticības ne pa labi, ne pa kreisi.” Un, kad viņš beidza runāt šos vārdus, nāca kāds jūdu vīrs, lai pēc ķēniņa pavēles visu acu priekšā upurētu uz Modeīnas pilsētas ziedokļa. To redzēdams, Matatijs iekvēlojās dedzībā, viņa sirds karsa taisnās dusmās, un viņš pieskrēja klāt pie šī vīra un nokāva to pie ziedokļa. Un ķēniņa vīru, kas viņu mudināja pienest kaujamo upuri, viņš tajā pašā brīdī nogalināja un nopostīja ziedokli. Tā viņš iekvēlojās dedzībā tāpat kā Pinhāss pret Zambriju, Saloma dēlu. Tad Matatijs sauca skaļā balsī pa visu pilsētu: “Ikviens, kas deg bauslības dēļ un pastāv derībā, lai seko man!” Un viņš bēga kalnos, pats un viņa dēli, un atstāja visu, kas tam bija, pilsētā.</p><p class='paragr'>Tad tiem pievienojās hasīdi, israēlieši, kas bija vareni spēkā, ikviens no tiem bija uzticīgi nodevies bauslībai. Un visi, kas bija izbēguši no briesmām, pievienojās viņiem un viņus atbalstīja. Tā tie izveidoja karaspēku un kāva grēciniekus savās dusmās un ļaundarus savā dedzībā; kas no tiem palika dzīvi, tie aizbēga pie cittautiešiem, lai glābtos. Bet Matatijs un viņa draugi devās visapkārt un nopostīja pagānu ziedokļus. Un viņi ar varu spieda apgraizīt visus neapgraizītos puisēnus, ko vien atrada Israēla robežās, tie sāka vajāšanu pret tiem, kas bija lepnībā paaugstinājušies, un viņu roku darbs labi sekmējās. Tā viņi izglāba bauslību no pagānu un ķēniņu rokām un nedeva bezdievjiem augstu celt galvu.</p><p class='paragr'>Kad Matatijam pienāca laiks mirt, viņš sacīja saviem dēliem: “Tagad visapkārt pieaugusi lepnība un bāršanās un ir iestājies posta un dusmu kvēles laiks. Tādēļ tagad, mani bērni, esiet dedzīgi bauslības dēļ un nododiet savu dzīvību par mūsu tēvu derību.</p><p class='paragr'>Un, redzi, Simons, jūsu brālis, es zinu, ka viņš ir vīrs, kas bagāts padomā, viņam klausiet turpmākās dienas, viņš būs jums par tēvu. Un Jūda Makabejs, varens spēkā kopš jaunām dienām, viņš būs jums par karaspēka vadītāju un karos tautas karu. Sapulciniet ap sevi visus bauslības pildītājus un atriebieties par savu tautu, atmaksājiet tautām, ko tās pelnījušas, un turiet bauslības pavēles.”</p><p class='paragr'>Tad viņš tos svētīja un tika piepulcināts saviem tēviem. Matatijs nomira simt četrdesmit sestajā mūža gadā un tika apglabāts savu tēvu kapos Modeīnā, un viss Israēls viņu apraudāja gaužām vaimanām.</p>",
+					"atbildesReference":"1 Mak 2, 51.64",
+					"vers1": "Pieminiet darbus, ko darīja tēvi iepriekšējās paaudzēs.",
+					"resp": "Un jūs iegūsiet varenu godību un mūžīgu vārdu.",
+					"vers2": "Mani bērni, esiet kā vīri un stiprinieties bauslībā, jo tajā jūs tiksiet pagodināti."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Vatikāna II koncila pastorālās konstitūcijas par Baznīcu mūsdienu pasaulē “Gaudium et spes”",
+					"lasijumaRef": "(Nr. 88-90)",
+					"lasijumsNos": "Par kristiešu lomu miera veidošanā",
+					"lasijumstext": "<p class='paragr'>Kristiešiem labprāt un no visas sirds jāiesaistās tādas starptautiskās kārtības veidošanā, kurā patiešām tiktu ievērota likumīga brīvība un valdītu brālīga sadraudzība ar visiem, kas jo īpaši svarīgi tāpēc, ka lielākā daļa pasaules vēl joprojām cieš tik lielu trūkumu, ka pats Kristus nabagu personā skaļi sauc pēc savu mācekļu mīlestības. Nedrīkst pieļaut, ka cilvēki ieļaunojas, redzot to, ka dažas valstis, kur lielākā iedzīvotāju daļa nes godpilno kristieša vārdu, dzīvo pārpilnībā, kamēr citu valstu iedzīvotājiem trūkst paša nepieciešamākā un tie cieš no bada, slimībām un dažādām nelaimēm. Tieši nabadzības gars un tuvākmīlestība ir Kristus Baznīcas gods un liecība.</p><p class='paragr'>Tāpēc jāizsaka atzinība un jāsniedz atbalsts tiem kristiešiem, īpaši jauniešiem, kas brīvprātīgi un pašaizliedzīgi palīdz citiem cilvēkiem un tautām. Visa Dieva tauta, uzklausot savu bīskapu vārdus un sekojot viņu piemēram, ir aicināta atbilstoši savām iespējām mazināt mūsu laikmeta postu, turklāt pēc senas Baznīcas tradīcijas dodot ne vien no tā, kas paliek pāri, bet arī daloties ar to, kas vajadzīgs pašu iztikai.</p><p class='paragr'>Lai gan palīdzībai paredzēto līdzekļu vākšana un sadale nedrīkst būt stingri unificēta, tomēr tā jāveic organizēti kā diecēzes, tā arī valsts un visas pasaules mērogā. Tur, kur tas ir lietderīgi, katoļiem šajā jomā jāsadarbojas ar citiem brāļiem kristiešiem. Tuvākmīlestības gars ne vien nav pretrunā sociālās un karitatīvās darbības plānošanai un koordinēšanai, bet pat to pieprasa. Tāpēc tiem, kas vēlas sevi veltīt tam, lai kalpotu jaunattīstības valstīm, ir nepieciešama atbilstoša sagatavotība, saņemot apmācību attiecīgās mācību iestādēs.</p><p class='paragr'>Tāpēc Baznīcai noteikti ir jābūt klātesošai tautu kopienā, lai atbalstītu un rosinātu sadarbību starp cilvēkiem gan ar savu sabiedrisko institūciju starpniecību, gan ar vispusīgu un patiesu visu kristiešu sadarbību, kuru iedvesmo vienīgi vēlēšanās kalpot visiem cilvēkiem.</p><p class='paragr'>Lai šo mērķi sekmīgāk īstenotu, pašiem ticīgajiem, apzinoties savu cilvēka un kristieša atbildību, jācenšas, sākot jau ar vidi, kurā tie dzīvo, modināt vēlmi līdzdarboties arī starptautiskajā kopībā. Šajā ziņā īpaša uzmanība jāveltī jaunatnes reliģiskajai un pilsoniskajai audzināšanai.</p><p class='paragr'>Lai katoļi pilnvērtīgi izpildītu savus pienākumus starptautiskajā kopienā, vēlams, lai tie aktīvi un pozitīvi sadarbotos gan ar saviem šķirtajiem brāļiem, kuri kopā ar viņiem apliecina evaņģēlisko mīlestību, gan ar visiem cilvēkiem, kas ilgojas pēc patiesa miera.</p>",
+					"atbildesReference":"sal. Hab 3, 3 (Vulg); Lev 26, 1b.9",
+					"vers1": "Redzi, Es nāku no dienvidiem.",
+					"resp": "Es, Kungs, jūsu Dievs, lai jums atnestu mieru.",
+					"vers2": "Es par jums rūpēšos un darīšu jūs auglīgus, vairošu jūs un slēgšu ar jums savu derību."
 				}
 			},
 			3:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Makabiešu pirmās grāmatas",
+					"lasijumaRef": "3, 1-26",
+					"lasijumsNos": "Par Jūdu Makabeju",
+					"lasijumstext": "<p class='paragr'>Tajās dienās, Matatija vietā stājās viņa dēls Jūda, saukts Makabejs. Tam palīdzēja visi viņa brāļi un visi, kas bija pieķērušies viņa tēvam un aizrautīgi cīnījušies Israēlā. Tā viņš vairoja savas tautas godu, viņš apvilka krūšu bruņas kā varenais un apjozās ar saviem cīņas ieročiem, un veda karus, ar savu zobenu sargādams nometni. Savos darbos tas līdzīgs lauvam, kā jauns lauva, kas pēc laupījuma rēc. Viņš atrada bauslības pārkāpējus un vajāja tos, ar uguni izdeldēja tos, kas postīja viņa tautu. Bauslības pārkāpēji izbailēs no viņa rāvās atpakaļ un visi ļauna darītāji iztrūkās; tā glābšana sekmējās ar viņa roku. Viņš darīja dzīvi rūgtu daudziem ķēniņiem un iepriecināja Jēkabu ar saviem darbiem; mūžam slavēta ir viņa piemiņa! Viņš pārstaigāja Jūdejas pilsētas un izdeldēja bezdievjus no tās; viņš novērsa dusmību no Israēla, un viņa vārds bija slavens līdz pat zemes galam, un viņš sapulcināja tos, kam jau bija nospriesta bojāeja.</p><p class='paragr'>Bet Apollonijs sapulcināja cittautiešus un arī lielu karaspēku no Samarijas, lai karotu pret Israēlu. Kad Jūda to uzzināja, viņš izgāja tam pretī, sakāva viņa karaspēku un viņu pašu nokāva, daudzi no tiem krita kaujas laukā savainoti, bet pāri palikušie bēga. Un Jūda ieguva no viņiem kara laupījumu, viņš ņēma Apollonija zobenu un allaž lietoja to cīņā. Kad Sīrijas karaspēka pavēlnieks Sērons dzirdēja, ka Jūda ir sapulcinājis ap sevi pulkus un ticīgos ļaudis, kas ar to kopā dodas karā, viņš sacīja: “Es darīšu slavenu savu vārdu un iemantošu sev godu ķēniņa valstī – es karošu ar Jūdu un viņa sekotājiem, kas nicina ķēniņa pavēli.” Viņam pievienojās un devās līdzi varens pulks bezdievju, lai palīdzētu viņam atriebties Israēla dēliem. Viņš tuvojās Bēt-Horonas nogāzei, un viņam pretī izgāja Jūda ar pavisam nedaudziem. Kad tie ieraudzīja karapulku, kas nāca viņiem pretī, tie sacīja Jūdam: “Kā gan mēs, būdami tik mazā skaitā, lai spētu cīnīties ar tik lielu un varenu pulku? Turklāt mēs esam izsalkuši, jo šodien mēs vēl neko neesam ēduši.” Jūda atbildēja: “Viegli var notikt, ka daudzi tiek nodoti nedaudzu rokās, un nav atšķirības debesu priekšā – izglābt ar daudziem vai ar nedaudziem; ne jau no karaspēka lieluma atkarīga uzvara karā, bet gan no debesīm nāk spēks. Tie nāk pret mums ar lielu augstprātību un netaisnību, lai nonāvētu mūs un mūsu sievas, un mūsu bērnus, tie nāk, lai mūs aplaupītu, bet mēs cīnāmies par savu dzīvību un saviem likumiem. Tas būs pats Kungs, kas satrieks tos mūsu vaiga priekšā, bet jūs no tiem nebaidieties.” Tad Jūda, beidzis runāt, spēji metās virsū Sēronam un viņa nometnei, un tie tika satriekti viņa priekšā. Viņš vajāja tos pa Bēt-Horonas nogāzi līdz pat līdzenumam; viņiem krita astoņi simti vīru, bet pārējie aizbēga uz filistiešu zemi. Tā cittautiešus, kas dzīvoja apkārt, pārņēma ārkārtīgas izbailes, un tie sāka baidīties no Jūdas un viņa brāļiem. Bet Jūdas vārda slava nonāca līdz pat ķēniņam, un par viņa kara mākslu runāja cittautieši.</p>",
+					"atbildesReference":"1 Mak 3, 20a.22b.19.21-22a",
+					"vers1": "Tie nāk pret mums ar lielu augstprātību un netaisnību.",
+					"resp": "Bet jūs no tiem nebaidieties.",
+					"vers2": "Ne jau no karaspēka lieluma atkarīga uzvara karā, bet gan no debesīm nāk spēks."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Kirila no Jeruzalemes, bīskapa, “Katehēzēm”",
+					"lasijumaRef": "(Cat. 5, De fide et symbolo, 10-11: PG 33, 518-519)" + ai(),
+					"lasijumsNos": "Ticības spēks pārsniedz cilvēka spēkus",
+					"lasijumstext": "<p class='paragr'>Vārdam “ticība” ir divas nozīmes. Viena veida ticība attiecas uz ticības mācību, kad dvēsele pieņem un atzīst kādu patiesību. Tā nāk par labu dvēselei, kā saka Kungs: “Kas dzird manu balsi un tic Tam, kas mani sūtījis, tam ir mūžīgā dzīvība, un tas nenāk tiesā.” Un vēl: “Kas tic Dēlam, netiek notiesāts, bet ir pārgājis no nāves dzīvībā.”</p><p class='paragr'>Cik liela ir Dieva mīlestība pret cilvēkiem! Daži taisnīgi cilvēki ir kļuvuši Dievam patīkami pēc daudzu gadu pūliņiem. Bet to, ko viņi sasnieguši, ilgstoši darbodamies Dievam par prieku, Jēzus tev dāvā vienā īsā stundā. Jo, ja tu tici, ka Jēzus Kristus ir Kungs un ka Dievs Viņu ir uzmodinājis no mirušajiem, tu tiksi izglābts un Viņš tevi ievedīs paradīzē, tāpat kā tur ieveda laupītāju. Nešaubies, ka tas ir iespējams. Jo, ja Viņš svētajā Golgātas kalnā izglāba laupītāju viņa vienas stundas ticības dēļ, vai tad Viņš neizglābs arī tevi, kas esi ieticējis?</p><p class='paragr'>Otrs ticības veids ir ticība, ko Kristus dāvā īpašā žēlastībā. “Vienam caur Garu tiek dots gudrības vārds, citam – atziņas vārds tajā pašā Garā, citam – ticība tajā pašā Garā, citam – dziedināšanas dāvanas.” Šī ticība, ko Svētais Gars piešķir kā īpašu dāvanu, neaprobežojas tikai ar ticības mācības pieņemšanu, bet spēj paveikt to, kas pārsniedz cilvēka spēkus. Ja kāds, kam ir šāda ticība, sacītu kalnam: “Pārcelies no šejienes uz turieni,” tas pārceltos. Jo, ja cilvēks to saka ticībā, būdams pārliecināts, ka tas notiks, un savā sirdī nešaubās, viņš saņem šo žēlastību.</p><p class='paragr'>Tieši par šādu ticību ir sacīts: “Ja jums būtu ticība kā sinepju graudiņš.” Sinepju graudiņš ir pavisam mazs, taču tajā slēpjas milzīgs spēks. Lai gan tas tiek iesēts nelielā zemes bedrītē, no tā izaug lieli zari, un, kad tas ir izaudzis, putni var tajos ligzdot. Tāpat arī ticība vienā mirklī spēj paveikt lielas lietas dvēselē. Ticības apgaismota, dvēsele iztēlojas Dievu un skata Viņu tik skaidri, cik vien dvēselei tas iespējams. Tā aptver visu zemi un jau pirms šīs pasaules beigām skata tiesu un apsolītās atlīdzības piešķiršanu. Tādēļ lai tev ir ticība, kas ir atkarīga no tevis un vērsta uz Dievu, lai tu no Viņa saņemtu arī to ticību, kas pārsniedz cilvēka spējas.</p>",
+					"atbildesReference":"Gal 2, 16; Rom 3, 25a",
+					"vers1": "Zinādami, ka cilvēks tiek attaisnots nevis Likuma darbu dēļ, bet gan ticībā Jēzum Kristum.",
+					"resp": "Arī mēs ieticējām Jēzum Kristum, lai mēs tiktu attaisnoti ticībā Kristum.",
+					"vers2": "Kuru Dievs ir atdevis kā izpirkumu par tiem, kas tic Viņa Asiņu Upura spēkam."
 				}
 			},
 			4:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Makabiešu pirmās grāmatas",
+					"lasijumaRef": "4, 36-59",
+					"lasijumsNos": "Tempļa attīrīšana un iesvētīšana",
+					"lasijumstext": "<p class='paragr'>Tajās dienās, Jūda un viņa brāļi sacīja: “Redzi, mūsu ienaidnieki ir satriekti, dosimies augšup šķīstīt svētnīcu un to atjaunot.” Tad sanāca kopā viss karaspēks un devās augšup uz Sionas kalnu. Tie ieraudzīja svētnīcu izpostītu, altāri apgānītu, durvis sadedzinātas, pagalmus aizaugušus kā mežu, apaugušus kā kādu kalnu, un priesteru istabas nopostītas. Un tie pārplēsa savas drēbes un šaustīja sevi, un gauži vaimanāja. Tie krita uz sava vaiga, pūta taures un sauca uz debesīm. Tad Jūda izrīkoja vīrus, lai viņi, kamēr svētnīca tiks šķīstīta, karotu ar tiem, kas kalna cietoksnī.</p><p class='paragr'>Viņš iecēla arī dievbijīgus priesterus, kas bija dedzīgi bauslības lietās, un tie šķīstīja svētnīcu un aiznesa sagānītos akmeņus uz nešķīstu vietu. Tie apspriedās, ko darīt ar sadedzināmo upuru altāri, kas bija apgānīts, un tiem ienāca prātā laba doma to noārdīt, lai tas nepaliek tiem par apkaunojumu, jo cittautieši bija to padarījuši nešķīstu; tā tie noārdīja šo altāri un noglabāja akmeņus piemērotā vietā, līdz uzrastos pravietis, kurš varētu pateikt, ko ar tiem darīt. Tad pēc bauslības tie ņēma neapstrādātus akmeņus un uzcēla jaunu altāri – tādu pašu, kāds bija iepriekšējais. Tie iekārtoja arī svētnīcu un Dieva nama iekšpusi, iesvētīja tempļa pagalmus un darināja jaunus svētos rīkus, tie ienesa templī gaismekli, kvēpināšanas altāri un galdu. Tad tie kvēpināja uz kvēpināšanas altāra un iededza eļļas lukturīšus gaismeklī, un tie spīdēja templī. Tie nolika uz galda upurmaizes un uzkāra priekškarus. Tā viņi pabeidza visus darbus, ko darīja. Simt četrdesmit astotā gada devītā mēneša (tas bija kislēva mēnesis) divdesmit piektajā dienā tie cēlās agri no rīta un pēc bauslības pienesa upuri uz jaunā sadedzināmo upuru altāra, ko tie bija uzcēluši. Tajā pašā laikā un tajā pašā dienā, kad reiz cittautieši to bija sagānījuši, tie atjaunoja altāri, dziedādami dziesmas, spēlēdami cītaras, arfas un cimboles. Un visa tauta krita uz sava vaiga un pielūdza un slavēja to, kas debesīs, ka viņš bija devis visam labi izdoties. Tie svinēja altāra atjaunošanu astoņas dienas, pienesa dedzināmos upurus ar prieku un upurēja pestīšanas un pateicības upurus. Tie izgreznoja tempļa priekšpusi ar zelta vainagiem un vairogiem, atjaunoja vārtus un priesteru istabas un ierīkoja tām durvis. Tā tautā cēlās lielas gaviles par to, ka tika novērsts apkaunojums, ko cittautieši bija darījuši.</p><p class='paragr'>Tad Jūda un viņa brāļi, un visa Israēla sapulce nolēma, ka turpmāk šīs altāra atjaunošanas dienas piemiņa gadu no gada būs ar gavilēm un līksmību jāsvin astoņas dienas, sākot ar kislēva mēneša divdesmit piekto dienu.</p>",
+					"atbildesReference":"1 Mak 4, 57a.56a.58a; 2 Mak 10, 38a",
+					"vers1": "Viņi izgreznoja tempļa priekšpusi ar zelta vainagiem un svinēja altāra iesvētīšanas svētkus.",
+					"resp": "Un tautā valdīja lielas gaviles.",
+					"vers2": "Viņi ar slavas dziesmām un pateicības vārdiem slavēja Kungu."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Kirila no Jeruzalemes, bīskapa, “Katehēzēm”",
+					"lasijumaRef": "(Cat. 5, De fide et symbolo, 12-13: PG 33, 519-523)",
+					"lasijumsNos": "Par ticības apliecību",
+					"lasijumstext": "<p class='paragr'>Mācoties un apliecinot ticību, pieņem un sargā tikai to ticību, ko tev tagad nodod Baznīca un ko apstiprina visi Svētie Raksti. Tā kā ne visi spēj lasīt Svētos Rakstus – vieniem trūkst zināšanu, bet citus no to iepazīšanas attur dažādi pienākumi –, mēs esam apkopojuši visu ticības mācību dažos īsos Ticības apliecības pantos, lai dvēsele neietu bojā nezināšanas dēļ.</p><p class='paragr'>Es tev pavēlu šo ticību glabāt kā ceļamaizi visam mūžam un nekad nepieņemt nekādu citu ticību, pat ja mēs paši mainītos un sāktu runāt pretēji tam, ko tagad mācām, vai ja ļaunais eņģelis, pārvērties par gaismas eņģeli, mēģinātu tevi maldināt. Jo “pat ja mēs paši vai eņģelis no debesīm jums sludinātu citu evaņģēliju nekā to, ko tagad esat saņēmuši, lai viņš ir nolādēts.”</p><p class='paragr'>Tādēļ pagaidām, klausoties vienkāršajos Ticības apliecības vārdos, iegaumē tos, bet piemērotā laikā meklē Svētajos Rakstos katra ticības panta pamatojumu. Jo Ticības apliecība nav sastādīta pēc cilvēku patikas, bet gan no visiem Svētajiem Rakstiem ir izraudzītas svarīgākās vietas, kas veido vienotu un pilnīgu ticības mācību. Un, tāpat kā mazajā sinepju graudiņā ir ietverti daudzi zari, tā arī šī Ticības apliecība dažos vārdos sevī ietver visas Vecajā un Jaunajā Derībā atrodamās zināšanas par Dievu.</p><p class='paragr'>Tādēļ, brāļi, esiet uzmanīgi un glabājiet mācību, ko tagad saņemat, un ierakstiet to dziļi savās sirdīs.</p><p class='paragr'>Rūpīgi to sargājiet, lai ienaidnieks jūs neaplaupītu, kad būsiet kļuvuši kūtri un neuzmanīgi, un lai kāds ķeceris nesagrozītu neko no tā, kas jums nodots. Jo ticība ir kā uzticētas naudas noguldīšana glabāšanā, un Dievs no jums prasīs norēķinu par šo noguldījumu. “Es tev pavēlu,” kā saka apustulis, “Dieva priekšā, kas visu dara dzīvu, un Kristus Jēzus priekšā, kas Poncija Pilāta laikā apliecināja labo ticības apliecību,” sargāt šo jums nodoto ticību neaptraipītu līdz mūsu Kunga Jēzus Kristus atnākšanai.</p><p class='paragr'>Tagad tev ir uzticēts dzīvības dārgums, un Kungs savas atnākšanas laikā prasīs atpakaļ to, ko tev uzticējis glabāšanā. Viņa atnākšanu noteiktajā laikā atklās “svētīgais un vienīgais Valdnieks, ķēniņu Ķēniņš un kungu Kungs, kam vienīgajam ir nemirstība un kas mājo nepieejamā gaismā, ko neviens cilvēks nav redzējis un nevar redzēt.” Viņam gods un vara mūžīgi mūžam. Āmen.</p></p>",
+					"atbildesReference":"Ebr 10, 38-39; sal. Hab 2, 4",
+					"vers1": "Mans taisnīgais dzīvos no ticības, bet ja viņš atkāpsies, viņš manai dvēselei nepatiks.",
+					"resp": "Mēs tomēr nepiederam pie atkritējiem, kas iet pazušanā, bet pie ticīgajiem, kas glābj dvēseli.",
+					"vers2": "Redzi, kas netic, tā dvēsele nebūs taisnīga."
 				}
 			},
 			5:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Makabiešu otrās grāmatas",
+					"lasijumaRef": "12, 32-46",
+					"lasijumsNos": "Upuris par mirušajiem",
+					"lasijumstext": "<p class='paragr'>Pēc Vasarsvētkiem viņi sāka karagājienu pret Gorgiju, Idūmejas militāro karavadoni. Viņi devās ceļā ar trīstūkstoš kājniekiem un četrsimt jātniekiem. Kad viņi nonāca viens pret otru, daži jūdi krita. Jātnieks Dositejs, kas bija Bakinora vadītajā pulkā, ļoti spēcīgs vīrs, aizturēja Gorgiju un, saņēmis to aiz apmetņa, veda, stingri turēdams, jo viņš gribēja šo nolādēto vīru saņemt gūstā dzīvu. Tad kāds trāķiešu jātnieks metās viņam virsū un nocirta roku pie pleca, bet Gorgijs aizbēga uz Marisu. Bet tie, kas cīnījās kopā ar Esdrinu, ilgstošā cīņā sāka pagurt. Tad Jūda, piesaukdams Kungu, lūdza būt viņiem par sabiedroto un kara priekšvadoni. Savā tēvu valodā skaļi saukdams un skandēdams slavas dziesmas, viņš negaidīti izrāvās strauji uz priekšu un metās pret tiem, kas bija kopā ar Gorgiju, un piespieda viņus bēgt.</p><p class='paragr'>Tad ar visu karaspēku viņš devās uz Odollamas pilsētu. Tā kā bija pienākusi septītā diena, viņi pēc paražas tur šķīstījās un svinēja sabatu. Nākamajā dienā Jūdas karavīri gāja uzlasīt kritušos un apglabāt tēvu kapos pie viņu tuviniekiem – kā tas viņiem bija parasts. Pie katra kritušā zem hitona viņi atrada Jamnijas elku dieviem veltītas svētlietas, ko jūdiem aizliedz likums. Visiem tūlīt kļuva skaidrs, ka šī iemesla dēļ viņi bija krituši.</p><p class='paragr'>Visi slavēja Kungu, taisnīgo Soģi, kas visu apslēpto dara atklātu. Tad viņi pievērsās lūgšanām un lūdza, lai visa apgrēcība tiktu dzēsta. Bet krietnais Jūda aicināja ļaudis sargāties, lai nekristu grēkā, kad viņi paši savām acīm redzējuši, kas bija noticis kritušo grēka dēļ. Savācis no vīriem divus tūkstošus sudraba drahmu, viņš tās nosūtīja uz Jeruzālemi, lai par grēku tiktu pienests upuris; tā darīdams, viņš rīkojās cēli, tādēļ ka domāja par augšāmcelšanos. Jo, ja viņam nebūtu bijusi cerība uz kritušo augšāmcelšanos, tad lieki un bezjēdzīgi būtu bijis lūgties par kritušajiem. Tātad viņš ņēma vērā, ka tos, kas dievbijīgi aizmieg mūža miegā, sagaida skaists iepriecinājums – tā bija svēta un dievbijīga doma. Tādēļ viņš gādāja apžēlošanas upuri par kritušajiem – lai viņi tiek vaļā no grēka.</p>",
+					"atbildesReference":"sal. 2 Mak 12, 45.46",
+					"vers1": "Kas mirušu dievbijīgi.",
+					"resp": "Tie saņems sagatavoto vislabāko žēlastības dāvanu.",
+					"vers2": "Svēta un derīga ir doma lūgties par mirušajiem, lai viņi tiktu atbrīvoti no grēkiem."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Gregora no Naziansas, bīskapa, “Runām”",
+					"lasijumaRef": "(Or. 7, in laudem Cæsarii fratris, 23-24: PG 35, 786-787)" + ai(),
+					"lasijumsNos": "Svēta ir doma lūgties par mirušajiem",
+					"lasijumstext": "<p class='paragr'>“Kas gan ir cilvēks, ka tu viņu atceries?” Kāds gan ir šis jaunais noslēpums, kas mani apņem? Es esmu reizē mazs un liels, pazemīgs un paaugstināts, mirstīgs un nemirstīgs, no zemes un no debesīm. Man jātiek apbedītam kopā ar Kristu un kopā ar Viņu jāaugšāmceļas, jākļūst par Viņa līdzmantinieku, par Dieva bērnu, pat par pašu Dievu.</p><p class='paragr'>Lūk, ko mums atklāj šis diženais noslēpums! Lūk, kādēļ Dievs mūsu dēļ pieņēma cilvēka dabu un kļuva nabags: lai paceltu kritušo miesu un atjaunotu tajā neiznīcīgo Dieva attēlu, lai radītu cilvēku no jauna un mēs visi kļūtu viens Kristū, jo Viņš katrā no mums pilnībā ir kļuvis par visu, kas Viņš pats ir. Lai vairs nebūtu “ne vīrieša, ne sievietes, ne barbara, ne skita, ne verga, ne brīvā”, jo tās ir tikai miesas pazīmes un atšķirības, bet lai mēs sevī nestu vienīgi Dieva zīmogu, jo esam radīti caur Viņu un Viņam. Lai Viņš mūs tā veidotu un pārveidotu, ka mūs varētu pazīt vienīgi pēc piederības Viņam.</p><p class='paragr'>Kaut mēs kļūtu tādi, kādi ceram būt, pateicoties mūsu dāsnā Dieva lielajai labestībai! Viņš prasa tik maz, bet tik daudz dāvā šajā un nākamajā dzīvē tiem, kas Viņu patiesi mīl. Tādēļ mīlestībā uz Viņu un cerībā visu panesīsim un visu izturēsim, par visu pateiksimies, jo arī tas bieži kļūst par pestīšanas līdzekli. Uzticēsim Viņam savas dvēseles un to dvēseles, kuri, būdami labāk sagatavojušies, ir sasnieguši atdusas vietu pirms mums, lai gan gājuši to pašu ceļu, ko mēs.</p><p class='paragr'>Ak, Kungs un visa Radītāj, un jo īpaši cilvēka Radītāj! Ak, savu ļaužu Dievs, Tēvs un Valdniek! Ak, dzīvības un nāves Kungs! Ak, mūsu dvēseļu Gans un Labdari! Tu visu radi un pārveido īstajā laikā ar savu radošo Vārdu, kā to nosaka tavas gudrības un apredzības neizdibināmie dziļumi. Es lūdzu, pieņem Cezāriju, kurš pirmais no mums ir aizgājis no šīs dzīves.</p><p class='paragr'>Pieņem arī mūs, kad pienāks mūsu laiks, pēc tam kad būsi uzturējis mūsu miesīgo dzīvi tik ilgi, cik tas mums bijis vajadzīgs. Pieņem mūs, kas esam sagatavojušies dievbijīgā bijībā, bet bez satraukuma, kas pēdējā dienā neatkāpjamies un nepretojamies kā tie, kuri pieķērušies miesai un pasaulei un šķiet ar varu tiek izrauti no šīs dzīves. Lai mēs labprāt un ar prieku dodamies pretī svētlaimīgajai un mūžīgajai dzīvei mūsu Kungā Jēzū Kristū, kuram lai ir gods mūžīgi mūžam. Āmen.</p>",
+					"atbildesReference":"",//nav
+					"vers1": "Mēs lūdzam Tevi, Kungs, mūsu Dievs, pieņem mūsu mirušo dvēseles, par kurām Tu esi izlējis savas Asinis.",
+					"resp": "Atceries, ka esam puteklis, un cilvēks ir kā zāle un lauka puķe.",
+					"vers2": "Žēlsirdīgais un žēlīgais, un lēnprātīgais Kungs."
 				}
 			},
 			6:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No Makabiešu pirmās grāmatas",
+					"lasijumaRef": "9, 1-22",
+					"lasijumsNos": "Jūdas nāve kaujā",
+					"lasijumstext": "<p class='paragr'>Kad Dēmētrijs dzirdēja, ka Nikanors un viņa karavīri krituši karā, viņš nolēma Bakhidu un Alkimu otrreiz sūtīt uz Jūdeju un karaspēka labā spārna pulkus viņiem līdzi. Tie devās pa ceļu caur Gilgālu un izvietojās pie Mesalotas, kas atradās Arbelā, ieņēma to un nogalināja daudz cilvēku. Simt piecdesmit otrā gada pirmajā mēnesī tie nostājās pie Jeruzālemes, bet tad cēlās un devās uz Beroju ar divdesmit tūkstošiem kājnieku un diviem tūkstošiem jātnieku. Jūda bija izvietojies Belasā, un trīs tūkstoši izlases vīru bija kopā ar viņu. Kad tie redzēja ienaidnieka karaspēka lielumu, tie ļoti nobijās, un daudzi no karapulka bēga, un atlika ne vairāk kā astoņi simti vīru. Kad Jūda redzēja, ka viņa karaspēks ir izklīdis un pretinieks mācas virsū, viņa sirds pagura, jo viņš redzēja, ka viņam vairs nav atlicis laika, lai to sapulcinātu; un viņš itin kā pamira. Tad viņš sacīja atlikušajiem vīriem: “Celsimies un dosimies pretī mūsu ienaidniekiem, mēs taču vēl varam ar tiem cīnīties.” Bet tie mēģināja viņu atrunāt, sacīdami: “Mēs to nevaram gan, labāk glābsim tagad savu dzīvību, bet vēlāk atgriezīsimies kopā ar saviem brāļiem un tad karosim pret viņiem, jo mūsu ir maz.” Tad Jūda sacīja: “Rīkoties šādi – bēgt no viņiem? Tikai ne to! Bet, ja ir pienākusi mūsu stunda, tad arī vīrišķīgi mirsim par mūsu brāļiem; nedosim iemeslu apkaunot mūsu godu.” Tad pretinieku karaspēks pameta nometni un nostājās viņiem pretī, jātnieki sadalījās divās daļās, un karaspēka priekšā izgāja lingotāji un loka šāvēji, un priekšgalā gāja spēcīgākie karavīri; bet Bakhids bija pie labā spārna pulka. Karaspēka ierinda tuvojās no divām pusēm, un abos karaspēkos pūta kara taures. Zeme līgojās no karapulku radītā trokšņa, un kauja turpinājās no rīta līdz vakaram.</p><p class='paragr'>Kad Jūda redzēja, ka Bakhids un spēcīgākie karavīri ir karaspēka labajā pusē, viņam pievienojās drosmīgākie vīri, un tie satrieca labā spārna pulku un vajāja tos līdz pat Azota kalnam. Bet tie, kas bija karaspēka pusē, redzēja, ka labā spārna pulks ir sakauts, un viņi pagriezās, lai sekotu Jūdam un tiem, kas kopā ar viņu. Kauja kļuva nežēlīga, un krita daudz vīru gan vienā, gan otrā pusē; krita arī Jūda, bet atlikušie bēga. Tad Jonatāns un Simons paņēma sava brāļa miesas un apglabāja viņu Modeīnā viņa tēvu kapavietā, un apraudāja viņu. Un viss Israēls vaimanāja par viņu ar gaužām vaimanām un sēroja daudzas dienas, sacīdami: “Kā tad tā, nu kritis varenais, kas glābis Israēlu?!”</p><p class='paragr'>Bet pārējie Jūdas darbi, cīņas un varoņdarbi, ko viņš darījis, un viņa izcilība nav aprakstīta, jo tā visa bija ļoti daudz.</p>",
+					"atbildesReference":"sal. 1 Mak 4, 8b.9a.10a.9",
+					"vers1": "Nebaidieties no savu ienaidnieku uzbrukuma. Atcerieties, kā mūsu tēvi tika izglābti.",
+					"resp": "Arī tagad piesauksim To, kas Debesīs, un mūsu Dievs apžēlosies par mums.",
+					"vers2": "Pieminiet Viņa brīnumus, ko Viņš darīja faraonam un viņa armijai Sarkanajā jūrā."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Ambrozija, bīskapa, traktāta “Par nāves labumu”",
+					"lasijumaRef": "(Cap. 3, 9; 4, 15: CSEL 32, 710.716-717)" + ai(),
+					"lasijumsNos": "Nesīsim sevī Kristus nāvi",
+					"lasijumstext": "<p class='paragr'>Apustulis saka: “Pasaule man ir krustā sista, un es pasaulei.” Lai mēs saprastu, ka jau šajā dzīvē pastāv nāve, turklāt laba nāve, viņš mūs mudina vienmēr savā miesā nest Jēzus nāvi, jo tas, kurš sevī nes Jēzus nāvi, savā miesā nesīs arī Kunga Jēzus dzīvību.</p><p class='paragr'>Tādēļ lai mūsos darbojas nāve, lai darbotos arī dzīvība. Svētīga ir dzīve pēc nāves, tas ir, dzīve pēc uzvaras, kad cīņa ir beigusies, kad miesas likums vairs nespēj pretoties gara likumam un mums vairs nav jācīnās ar nāvei pakļauto miesu, jo arī tajā ir gūta uzvara. Es pat nezinu, vai šādai nāvei nepiemīt lielāks spēks nekā dzīvībai. Mani pārliecina apustuļa vārdi: “Tātad mūsos darbojas nāve, bet jūsos – dzīvība.” Viena cilvēka nāve ir devusi dzīvību tik daudzām tautām! Tādēļ apustulis māca mums jau šajā zemes dzīvē ilgoties pēc šādas nāves, lai mūsu miesā atmirdzētu Kristus nāve – šī svētīgā nāve, kurā mūsu ārējais cilvēks iet bojā, lai iekšējais cilvēks atjaunotos, un mūsu laicīgais mājoklis tiktu nojaukts, lai mums atvērtos debesu mājoklis.</p><p class='paragr'>Tātad nāvei līdzinās tas, kurš atsakās no pieķeršanās savai miesai un atbrīvojas no važām, par kurām Kungs caur Isaju saka: “Sarauj netaisnības važas, atraisi jūga saites, atlaid brīvībā apspiestos un salauz ikvienu jūgu.”</p><p class='paragr'>Tādēļ Kungs pieļāva nāvi, lai grēks tiktu iznīcināts. Bet, lai cilvēka daba līdz ar nāvi neietu bojā, Viņš dāvāja mirušo augšāmcelšanos, lai caur nāvi tiktu iznīcināta grēka vaina, bet caur augšāmcelšanos cilvēka daba varētu pastāvēt mūžīgi.</p><p class='paragr'>Tātad nāve visiem ir pāreja. Un tev pastāvīgi jābūt gatavam šai pārejai: no iznīcības uz neiznīcību, no mirstības uz nemirstību, no nemiera uz mieru. Tādēļ lai vārds nāve tevi nebiedē, bet lai tevi iepriecina svētība, ko nes šī labā pāreja. Jo kas gan ir nāve, ja ne netikumu apbedīšana un tikumu augšāmcelšanās? Tādēļ ir sacīts: “Lai mana dvēsele mirst kopā ar taisnīgo dvēselēm.” Tas nozīmē: lai tā tiek apbedīta kopā ar taisnīgajiem, lai atbrīvotos no saviem netikumiem un ietērptos taisnīgo žēlastībā, kuri savā miesā un dvēselē nes Kristus nāvi.</p>",
+					"atbildesReference":"2 Tim 2, 11-12a; Sīr 1, 29",
+					"vers1": "Tie ir patiesi vārdi: ja mēs līdz ar Viņu esam miruši, mēs līdz ar Viņu arī dzīvosim.",
+					"resp": "Ja mēs izturam, mēs līdz ar Viņu valdīsim.",
+					"vers2": "Pacietīgais izturēs līdz noteiktam laikam, un pēc tam saņems prieka atalgojumu."
 				}
 			}
 		},
-		32: {
+		32: {//nav 1
 			0:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "Pravieša Daniēla grāmatas sākums",
+					"lasijumaRef": "1, 1-21",
+					"lasijumsNos": "Izraēliešu jaunieši saglabā savu ticību Babilonas ķēniņa pilī",
+					"lasijumstext": "<p class='paragr'>Jūdas ķēniņa Jehojākīma trešajā valdīšanas gadā pret Jeruzālemi nāca Bābeles ķēniņš Nebūkadnecars un aplenca to. Kungs atdeva viņam Jūdas ķēniņu Jehojākīmu un arī lielu daļu Dieva nama trauku. Ķēniņš tos nogādāja Šināras zemē, savu dievu namā – traukus viņš novietoja dievu nama mantnīcā.</p><p class='paragr'>Ķēniņš pavēlēja einuhu priekšniekam Ašpenazam atlasīt no Israēla dēliem, no ķēniņu un augstmaņu dzimtas, jaunekļus bez nevienas vainas, izskatīgus, gudrībās izveicīgus, zinīgus un sapratīgus mācībā, spējīgus kalpot ķēniņa pilī – un mācīt tiem kaldiešu rakstus un valodu. Ķēniņš noteica ik dienas dot tiem lieliskus ķēniņa ēdienus un vīnu, ko viņš pats dzer, – trīs gadus lai audzina viņus, un, kad mācību laiks būs beidzies, lai tie stājas ķēniņa priekšā. Starp Jūdas dēliem bija Daniēls, Hananja, Mīšaēls un Azarja. Einuhu priekšnieks tiem deva citus vārdus: Daniēlam – Bēltšacars, Hananjam – Šadrahs, Mīšaēlam – Mēšahs, Azarjam – Abēdnego.</p><p class='paragr'>Bet Daniēls apsvēra savā prātā, kā lai neapgānās ar lieliskajiem ķēniņa ēdieniem un vīnu, ko tas dzer. Viņš runāja ar einuhu priekšnieku par to, kā lai neapgānās. Dievs deva Daniēlam, ka einuhu priekšnieks kļuva laipns un līdzjūtīgs. Einuhu priekšnieks sacīja Daniēlam: “Es bīstos sava kunga, ķēniņa, kas jums noteicis ko ēst un dzert. Ja nu viņš ierauga, ka esat panīkuši, nevis kā citi jūsu vecuma jaunekļi, tad man jūsu dēļ būs ar savu galvu jātbild ķēniņa priekšā!”</p><p class='paragr'>Daniēls nu saka einuhu priekšnieka ieceltajam uzraugam pār Daniēlu, Hananju, Mīšaēlu un Azarju: “Pārbaudi savus kalpus desmit dienas – lai mums dod ēst dārzeņus un dzert ūdeni. Pēc tam lai mūs salīdzina ar citiem jaunekļiem, kas ēd ķēniņa lieliskos ēdienus. Un tad dari ar saviem kalpiem, kā pats redzi.” Viņš tos uzklausīja un pārbaudīja desmit dienas. Pēc desmit dienām viņš redzēja, ka tie izskatās labāk un ir apaļīgāki par jaunekļiem, kas ēduši lieliskos ķēniņa ēdienus. Tad uzraugs nelika tiem ēst lieliskos ēdienus un dzert vīnu, bet deva tiem dārzeņus.</p><p class='paragr'>Šiem četriem jaunekļiem Dievs deva zināšanas, prasmes izzināt visas rakstu lietas un gudrību, kā arī Daniēlam vēl spēju skaidrot visādus redzējumus un sapņus.</p><p class='paragr'>Noteiktā laika beigās, kad ķēniņš lika tos atvest, einuhu priekšnieks tos ieveda pie Nebūkadnecara, un ķēniņš runāja ar tiem. Viņu vidū nebija neviena tāda kā Daniēls, Hananja, Mīšaēls un Azarja. Tādēļ tie palika pie ķēniņa. Ikvienā gudrības sapratnes lietā, par kuru ķēniņš tiem vaicāja, viņš tos atzina desmitreiz pārākus par visiem savas valsts magiem un burvjiem. Daniēls tur palika līdz pat ķēniņa Kīra pirmajam valdīšanas gadam.</p>",
+					"atbildesReference":"sal. Dan 1, 17a.20a; Sīr 16, 7.8b",
+					"vers1": "Kungs viņiem deva visu rakstu un gudrības izpratni un stiprināja viņus ar sava Gara žēlastību.",
+					"resp": "Kungs piepildīja viņu sirdis ar sapratni.",
+					"vers2": "Ikreiz, kad ķēniņš viņiem uzdeva jautājumus, kas prasīja gudrību un zināšanas, viņš atzina viņus par pārākiem."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "2. gadsimta autora homīlijas sākums",
+					"lasijumaRef": "(1, 1 – 2, 7: Funk 1, 145-149)" + ai(),
+					"lasijumsNos": "Kristus vēlējās glābt pazudušos",
+					"lasijumstext": "<p class='paragr'>Brāļi, mums jādomā par Jēzu Kristu kā par Dievu, kā par dzīvo un mirušo Tiesnesi, un mēs nedrīkstam noniecināt savu pestīšanu. Jo, ja mēs par Kristu domājam kā par kaut ko maznozīmīgu, tad arī no Viņa ceram saņemt maz. Un tie, kas klausās šo mācību kā kaut ko mazsvarīgu, grēko. Arī mēs grēkojam, ja neapzināmies, no kurienes, kas un uz kurieni mūs ir aicinājis un cik daudz Jēzus Kristus ir cietis mūsu dēļ.</p><p class='paragr'>Kā gan mēs Viņam atlīdzināsim, un kāds auglis varētu būt līdzvērtīgs tam, ko Viņš mums ir devis? Cik daudz labu darbu mēs Viņam esam parādā! Jo Viņš mums žēlsirdīgi dāvāja gaismu, kā Tēvs nosauca mūs par saviem bērniem un izglāba mūs, kad gājām bojā. Kā tad lai Viņu slavējam un kā lai pateicamies par saņemtajām dāvanām? Savā gara aklumā mēs pielūdzām akmeņus un kokus, zeltu, sudrabu un varu – cilvēku roku darinājumus –, un visa mūsu dzīve nebija nekas cits kā nāve. Mēs bijām tumsas apņemti, un mūsu acis klāja bieza migla, taču mēs atguvām redzi un pēc Viņa gribas atbrīvojāmies no miglas, kas mūs ieskāva.</p><p class='paragr'>Jo Viņš mūs apžēloja un savā līdzcietībā izglāba, redzēdams, cik dziļi esam maldījušies un cik tuvu esam bojāejai, kad mums nebija nekādas citas pestīšanas cerības kā vien tā, kas nāk no Viņa. Viņš mūs aicināja, kad mūsu vēl nebija, un vēlējās, lai mēs no nekā iegūtu esamību.</p><p class='paragr'>“Priecājies, neauglīgā, kas neesi dzemdējusi! Gavilē un sauc priekā, tu, kas neesi cietusi dzemdību sāpes! Jo atstātajai ir vairāk bērnu nekā tai, kurai ir vīrs.” Sacīdams: “Priecājies, neauglīgā, kas neesi dzemdējusi!” Viņš runā par mums, jo mūsu Baznīca bija neauglīga, pirms tai tika dāvāti bērni. Bet, sacīdams: “Gavilē un sauc priekā, tu, kas neesi cietusi dzemdību sāpes!” Viņš mūs mudina vienkāršībā un bez paguruma raidīt savas lūgšanas uz Dievu, nepagurstot kā sievietes dzemdību sāpēs. Savukārt vārdi: “Jo atstātajai ir vairāk bērnu nekā tai, kurai ir vīrs,” nozīmē, ka mūsu tauta šķita Dieva atstāta un pamesta, bet tagad, kad esam ieticējuši, mūsu ir vairāk nekā to, kuri uzskatīja, ka viņiem pieder Dievs.</p><p class='paragr'>Citā Rakstu vietā ir sacīts: “Es neesmu nācis aicināt taisnīgos, bet grēciniekus.” Tas nozīmē, ka jāglābj tie, kas iet bojā. Jo liels un apbrīnojams darbs ir nevis atbalstīt to, kas jau stāv, bet gan pacelt to, kas krīt. Tā arī Kristus vēlējās glābt tos, kas gāja bojā, un Viņš izglāba daudzus, atnākdams un aicinādams mūs, kas jau bijām ceļā uz pazušanu.</p>",
+					"atbildesReference":"1 Tes 5, 9-10; Kol 1, 13",
+					"vers1": "Dievs mūs nav nolēmis dusmībai, bet pestīšanas iegūšanai caur mūsu Kungu Jēzu Kristu, kas par mums ir miris.",
+					"resp": "Lai mēs dzīvotu vienotībā ar Viņu.",
+					"vers2": "Viņš mūs ir izglābis no tumsas varas un pārcēlis sava mīļotā Dēla valstībā."
 				}
 			},
-			1:{
+			1:{//nav
 				1 : {
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -5605,409 +5652,389 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 			},
 			2:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Daniēla grāmatas",
+					"lasijumaRef": "3, 8-12.19-24.91-97 (3, 8-12.19-30)",
+					"lasijumsNos": "Ķēniņa zelta tēls. Jaunekļi tiek izglābti no cepļa",
+					"lasijumstext": "<p class='paragr'>Tajā laikā atnāca daži kaldiešu zintnieki un ļaunprātīgi apsūdzēja jūdus, viņi sacīja ķēniņam Nebūkadnecaram: “Ķēniņš lai dzīvo mūžīgi! Tu, ķēniņ, taču pavēlēji, lai ikviens, kas dzird atskanam taures, ragus, liras, kokles, arfas, bazūnes vai ko citu, metas zemē un slavina zelta tēlu, un, ja kāds nemetīsies zemē un neslavinās, tas jāmet uguns ceplī! Bet ir daži jūdi, kurus tu iecēli pārvaldīt Bābeles pavalstis, – Šadrahs, Mēšahs un Abēdnego, kas nepilda tavas pavēles! Viņi nekalpo taviem dieviem un neslavina zelta tēlu, ko tu uzslēji!”</p><p class='paragr'>Tad Nebūkadnecars traki pārskaitās uz Šadrahu, Mēšahu un Abēdnego un viņa seja pārvērtās. Viņš pavēlēja cepli sakurt septiņreiz karstāku nekā parasti un karapulka stiprākajiem vīriem sasiet Šadrahu, Mēšahu un Abēdnego un iemest uguns ceplī. Tie viņus sasēja – viņi bija tērpušies apmetņos, kreklos, galvautos un citās drēbēs – un iesvieda uguns ceplī. Pēc ķēniņa bargās pavēles cepli sakūra tik karstu, ka tos vīrus, kas saņēma Šadrahu, Mēšahu un Abēdnego, liesmas pašus nomaitāja, bet šie trīs vīri, Šadrahs, Mēšahs un Abēdnego, sasieti iekrita uguns ceplī.</p><p class='paragr'>Un viņi staigāja liesmu vidū, slavējot Dievu un cildinot Kungu.</p><p class='paragr'>Tad ķēniņš Nebūkadnecars izbijies pielēca kājās un sacīja saviem padomniekiem: “Vai tad mēs ugunī neiemetām trīs sasietus vīrus?!” Tie atbildēja: “Tieši tā, ķēniņ!” Viņš saka: “Bet es taču tur redzu četrus vīrus, atraisītus un neskartus staigājam ugunī, un ceturtais izskatās kā dievu dēls!” Nebūkadnecars piegāja pie cepļa ieejas un sauca: “Šadrah, Mēšah, Abēdnego, visaugstākā Dieva kalpi, nāciet ārā!” Tad Šadrahs, Mēšahs un Abēdnego iznāca no cepļa. Ap viņiem sapulcējās satrapi, priekšstāvji, pārvaldnieki un ķēniņa padomnieki un redzēja, ka uguns tiem nav apdedzinājusi miesu, nav apsvilinājusi matus, nav skārusi drēbes, un nebija jūtama pat deguma smaka. Tad Nebūkadnecars sacīja: “Slavēts Šadraha, Mēšaha un Abēdnego Dievs, kas sūtījis savu sūtni un pasargājis savus kalpus, kas viņam uzticējās, netaupīdami pat savu dzīvību un nepildīdami ķēniņa pavēli, – tie nekalpoja un neslavēja citu dievu kā vienīgi savu Dievu! Tādēļ es pavēlu visiem ļaudīm, ciltīm un tautām: kurš kaut ko teiks pret Šadraha, Mēšaha un Abēdnego Dievu, to lai sacērt gabalos un viņa namu lai pārvērš drupās, jo nav neviena cita Dieva, kas tā spētu glābt!” Un ķēniņš atkal iecēla Šadrahu, Mēšahu un Abēdnego pār Bābeles pavalsti.</p>",
+					"atbildesReference":"Dan 3, 49.50b.95",
+					"vers1": "Kunga eņģelis nolaidās pie Azarijas un viņa biedriem krāsnī un izdzina uguns liesmas no krāsns.",
+					"resp": "Un uguns viņus nemaz neskāra, un tiem nekaitēja.",
+					"vers2": "Slavēts lai ir viņu Dievs, kas sūtīja savu eņģeli un izglāba savus kalpus, kas Viņam ticēja."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No 2. gadsimta autora homīlijas",
+					"lasijumaRef": "(Cap. 8, 1 – 9, 11: Funk 1, 153-157)" + ai(),
+					"lasijumsNos": "Patiesa grēku nožēla",
+					"lasijumstext": "<p class='paragr'>Mums jānožēlo savi grēki, kamēr vēl dzīvojam šajā pasaulē. Kad podnieks veido trauku un tas viņa rokās zaudē savu formu vai saplīst, viņš to veido no jauna. Bet, tiklīdz trauks ir ielikts krāsnī, to vairs nevar izlabot. Māls podnieka rokās ir mūsu pašu attēls, kas māca, ka, kamēr vēl esam šajā pasaulē, mums no visas sirds jānožēlo grēki, ko esam darījuši miesā, lai Kungs mūs varētu izglābt, kamēr vēl ir laiks. Jo, kad būsim atstājuši šo pasauli, mēs vairs nevarēsim ne nožēlot grēkus, ne tos izsūdzēt. Tādēļ mums jāpilda Tēva griba, jāsaglabā sava miesa šķīsta un jāievēro Kunga baušļi, jo tā mēs iegūsim mūžīgo dzīvi. Kungs evaņģēlijā saka: “Ja jūs neesat bijuši uzticīgi mazās lietās, kas jums uzticēs lielās? Jo es jums saku: kas ir uzticams vismazākajā, tas ir uzticams arī lielajā.” Tas nozīmē, ka, lai iegūtu mūžīgo dzīvi, mums jāsaglabā šķīstība un neaptraipīts kristības zīmogs.</p><p class='paragr'>Lai neviens no jums nesaka, ka mūsu miesa netiks tiesāta un neaugšāmcelsies. Kādā miesā jūs tikāt izglābti? Kādā miesā jūs atguvāt redzi? Padomājiet! Vai tad ne šajā pašā miesā? Mūsu miesa ir Dieva svētnīca, un tādēļ mums tā jāsargā. Jo, tāpat kā mēs tikām aicināti miesā, tā arī miesā tiksim tiesāti. Kristus, mūsu Kungs un Pestītājs, kas sākumā bija gars, kļuva miesa un tādējādi mūs aicināja. Tāpēc arī mēs savā miesā saņemsim atalgojumu.</p><p class='paragr'>Tādēļ mīlēsim cits citu, lai mēs visi varētu iemantot Dieva valstību. Kamēr vēl varam tikt dziedināti, uzticēsim sevi Dievam, mūsu Ārstam, un sniegsim Viņam pienācīgu atlīdzību – patiesu grēku nožēlu. Jo Viņš, kas zina visu, redz arī to, kas ir mūsu sirdīs. Tādēļ slavēsim Viņu ne tikai ar lūpām, bet arī ar sirdi, un Viņš mūs pieņems par saviem bērniem. Pats Kungs ir sacījis: “Tie, kas pilda mana Tēva gribu, ir mani brāļi.”</p>",
+					"atbildesReference":"Ez 18, 31a.32; 2 Pēt 3, 9b",
+					"vers1": "Atmetiet no sevis visus savus pārkāpumus, un gādājiet sev jaunu sirdi un jaunu garu.",
+					"resp": "“Jo Es negribu mirstošā nāvi,” saka Kungs; atgriezieties un dzīvojiet.",
+					"vers2": "Kungs jūsu dēļ ir pacietīgs, negribēdams, ka kāds pazustu, bet lai visi atgrieztos un gandarītu."
 				}
 			},
 			3:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Daniēla grāmatas",
+					"lasijumaRef": "5, 1-2.5-9.13-17.25 – 6, 1",
+					"lasijumsNos": "Dieva spriedums Baltazara dzīrēs",
+					"lasijumstext": "<p class='paragr'>Tajās dienās, Ķēniņš Bēlšacars rīkoja lielas dzīres saviem tūkstoš augstmaņiem un dzēra kopā ar tiem vīnu. Vīna skurbulī Bēlšacars pavēlēja atnest zelta un sudraba traukus, kurus viņa tēvs Nebūkadnecars bija atvedis no Jeruzālemes tempļa, lai ķēniņš, augstmaņi, viņa sievas un blakussievas dzertu no tiem.</p><p class='paragr'>Te pēkšņi parādījās it kā cilvēka rokas pirksti, kas rakstīja uz ķēniņa pils mūra apmetuma iepretī sveču lukturim! Ķēniņš redzēja, kā roka raksta! Ķēniņš nobālēja, to pārņēma šausmas, kājas kļuva ļenganas un ceļi trīcēja. Ķēniņš brēca skaļā balsī, lai atved burvjus, zintniekus un zvaigžņu tulkus. Ķēniņš sacīja Bābeles gudrajiem: “Kurš šo rakstu izlasīs un izskaidros tā nozīmi, to ietērps purpurā un liks tam ap kaklu zelta ķēdi, un tas būs trešais vīrs valsts valdībā!” Nāca visi ķēniņa gudrie, bet nespēja ķēniņam rakstīto ne izlasīt, ne izskaidrot. Tad ķēniņš Bēlšacars izbijās vēl vairāk un kļuva vēl bālāks, un viņa augstmaņi bija galīgi apmulsuši.</p><p class='paragr'>Daniēlu ieveda pie ķēniņa. Ķēniņš viņam sacīja: “Vai tu esi Daniēls, viens no tiem jūdiem, kurus mans tēvs atveda gūstā no Jūdas? Esmu dzirdējis, ka tevī mīt svēto dievu gars, gaišs prāts, izpratne un izcila gudrība. Pie manis tika atvesti gudrie un pareģi, lai izlasītu šo uzrakstu un man izskaidrotu, bet tie nespēja to izskaidrot. Esmu dzirdējis, ka tu vari to izskaidrot un atrisināt samezglojumus – ja tu spēsi izlasīt un man izskaidrot uzrakstu, tad tevi ietērps purpurā un liks ap kaklu zelta ķēdi, un tu būsi trešais vīrs valsts valdībā!”</p><p class='paragr'>Daniēls atbildēja ķēniņam: “Lai dāvanas paliek pie tevis un atlīdzība tiek citam! Taču es izlasīšu un izskaidrošu ķēniņam šo uzrakstu.</p><p class='paragr'>Redzi, ko nozīmē uzraksts: “Skaitīt skaitīja, svēra un dalīja.” Un tas nozīmē: skaitīt – Dievs ir skaitījis tavu valsti un vedis to pie gala! Svērt – tu esi svērts svaru kausā un esi izrādījies par vieglu! Sadalīt – tava valsts ir sadalīta un atdota mēdiešiem un persiešiem.” Tad Bēlšacars pavēlēja ietērpt Daniēlu purpurā, likt zelta ķēdi viņam ap kaklu un izsludināt viņu par trešo valsts valdībā. Bet tajā pašā naktī kaldiešu ķēniņš Bēlšacars tika nokauts.</p><p class='paragr'>Mēdietis Dārijs pārņēma valsts varu sešdesmit divu gadu vecumā.</p>",
+					"atbildesReference":"Ps 75 (74), 6.8.9; Atkl 14, 9.10",
+					"vers1": "Neceliet savu galvu uz augšu, jo Dievs ir tiesnesis, vienu Viņš pazemina un citu paaugstina.",
+					"resp": "Jo kauss ir Kunga rokā, no tā dzers visi zemes grēcinieki.",
+					"vers2": "Kas pielūdz zvēru un viņa tēlu, tas dzers Dieva dusmu vīnu."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No 2. gadsimta autora homīlijas",
+					"lasijumaRef": "(10, 1 – 12, 1; 13, 1: Funk 1, 157-159)" + ai(),
+					"lasijumsNos": "Paliksim nelokāmi cerībā",
+					"lasijumstext": "<p class='paragr'>Brāļi, mūžīgās dzīves dēļ pildīsim Tēva gribu, kas mūs ir aicinājis, pretosimies kārdinājumiem, kas ved mūs grēkā, un dedzīgi centīsimies pieaugt tikumos. Bīsimies Dieva, lai izvairītos no ļaunuma, ko rada bezdievība. Ja būsim dedzīgi labos darbos, mums būs miers. Taču nav miera tiem, kuri, pakļaudamies cilvēku spriedumam, dod priekšroku tagadējām baudām, nevis nākotnes apsolījumiem. Viņi neapzinās ne mokas, kas viņus gaida šo īslaicīgo baudu dēļ, ne prieku, ko nesīs nākamie apsolījumi. Un vēl varētu to paciest, ja viņu rīcība kaitētu tikai viņiem pašiem, taču viņi nemitīgi samaitā arī nevainīgos, neapzinādamies, ka tādējādi izpelnās divkāršu nosodījumu – gan sev, gan saviem sekotājiem.</p><p class='paragr'>Tādēļ kalposim Dievam ar šķīstu sirdi, un tā mēs dzīvosim, kā pienākas. Bet, ja neticības dēļ Viņam nekalposim, būsim nožēlojami. Pravietis saka: “Nelaimīgi tie, kuru ticība ir svārstīga un kuru sirds ir dalīta, kuri saka: ‘Mēs to visu dzirdējām jau savu tēvu laikā, un dienu no dienas gaidām, bet nekas no tā nepiepildās.’ Ak, neprātīgie! Padomājiet par koku un raugieties, cik ļoti jūs tam līdzināties. Piemēram, vīnakoks vispirms nomet lapas, tad parādās pumpuri, pēc tam skābās ogas un visbeidzot nogatavojušies ķekari. Tāpat arī mana tauta ir piedzīvojusi nemierus un ciešanas, bet pēc tam saņems savu atalgojumu.”</p><p class='paragr'>Tādēļ, brāļi, lai saņemtu apsolīto atalgojumu, izturēsim cerībā ar nesatricināmu ticību. Tas, kurš apsolījis ikvienam atmaksāt pēc viņa darbiem, ir uzticīgs savam apsolījumam. Ja darīsim to, kas Dieva acīs ir taisnīgs, mēs ieiesim Viņa valstībā un saņemsim apsolīto, “ko neviena auss nav dzirdējusi, neviena acs nav redzējusi un kas neviena cilvēka sirdī nav ienācis.”</p><p class='paragr'>Tādēļ dzīvosim mīlestībā un taisnīgumā, ik brīdi gaidot Dieva valstību, jo nezinām, kad tā nāks. Nekavējoties nožēlosim savu lielo neprātu un ļaunumu un turpmāk vienmēr būsim gatavi darīt labu. Ar patiesu grēku nožēlu izdzēsīsim savus agrākos grēkus, un mēs tiksim pestīti. Necentīsimies izpatikt cilvēkiem un nedomāsim tikai par to, kā iegūt citu kristiešu labvēlību. Dzīvosim taisnīgi, lai arī tie, kuri nepazīst Kristu, mūs cienītu un lai mūsu dēļ netiktu zaimots Dieva vārds.</p>",
+					"atbildesReference":"1 Kor 15, 58; 2 Tes 3, 13",
+					"vers1": "Esiet stirpi, nesatricināmi, vienmēr aizņemti Kunga darbā.",
+					"resp": "Zinādami, ka jūsu pūles Kungā nav veltīgas.",
+					"vers2": "Nepiekūstiet, labu darīdami."
 				}
 			},
 			4:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Daniēla grāmatas",
+					"lasijumaRef": "9, 1-4a.18-27",
+					"lasijumsNos": "Daniēla lūgšana un vīzija",
+					"lasijumstext": "<p class='paragr'>Dārija, Ahasvēra dēla, no mēdiešu dzimtas, pirmajā valdīšanas gadā, kad viņš bija sācis valdīt kaldiešu valstī, viņa valdīšanas pirmajā gadā es, Daniēls, sapratu no Rakstiem, kur Kunga vārds bija atklājies pravietim Jeremijam, – Jeruzālemei jāpaliek izpostītai septiņdesmit gadus. Tad es pievērsos Kungam Dievam, lūgdams un piesaukdams, gavēdams, apjozis maisu un pelnos. Es lūdzu Kungu, savu Dievu, un sūdzēju grēkus:</p><p class='paragr'>“Ak, mans Dievs, pieliec ausi un dzirdi! Atver acis un uzlūko mūsu posta vietas un pilsētu, kas saukta tavā vārdā! Ne sava taisnīguma dēļ mēs zemojamies – tev labvēlību lūdzam – jo liela tava žēlastība! Kungs, uzklausi! Kungs, piedod! Kungs, dzirdi un dari! Nevilcinies sevis paša dēļ, mans Dievs, jo tavā vārdā saukta šī tava pilsēta un tauta!”</p><p class='paragr'>Kamēr es vēl runāju, lūdzu un sūdzēju savus grēkus un Israēla tautas grēkus, lūgdamies labvēlību no Kunga, sava Dieva, par svēto Dieva kalnu, kamēr es lūgdamies runāju, tas vīrs Gabriels, kuru pirmo reizi biju redzējis parādībā, strauji lidot pielidoja pie manis. Tas bija vakara upura laiks. Viņš lika man saprast un teica man: “Daniēl, es nu esmu ieradies, lai mācītu tev saprašanu. Tiklīdz tu sāki lūgt, tika dota atbilde, un es nācu, lai to pavēstītu, – jo tu esi tīkams. Tādēļ saproti šo vārdu un šo parādību. Ir nospriests par tavu tautu un tavu svēto pilsētu – dot septiņdesmit nedēļas laika, lai pārkāpumiem darītu galu un grēki mitētos, lai izpirktu vainu un sāktos mūžīga taisnība, lai redzējumus un pravietojumus aizzīmogotu un iesvaidītu svētumu svētumu. Tādēļ zini un saproti: no tā laika, kad atskanēja vārds par Jeruzālemes atjaunošanu un uzcelšanu, līdz svaidītajam valdniekam jāpaiet septiņām nedēļām un sešdesmit divām nedēļām. Tajā laikā uzcels un atjaunos gan ielas, gan laukumus, bet tas būs spaidu laiks. Pēc sešdesmit divām nedēļām svaidītais tiks nogalināts, bet paša dēļ. Pilsētu un svētnīcu nopostīs valdnieks, kas nāks, un viņa ļaudis, bet viņš ņems galu plūdos. Un līdz beigām būs karš, piespriestais posts. Ar daudziem viņš noslēgs stipru derību uz nedēļu. Un nedēļas vidū pārtrauks kaujamo un labības dāvanu upuri, un tempļa vienā daļā būs postītājs un preteklības – līdz beigām! Kas piespriests, to izlies pār postītāju!”</p>",
+					"atbildesReference":"Bar 2, 16a; Dan 9, 18a; Ps 80 (79), 20",
+					"vers1": "Skaties lejup, Kungs, no sava svētā nama un uzklausi mūs; pievērs savu ausi, mans Dievs, un uzklausi.",
+					"resp": "Atver savas acis un uzlūko mūsu postu.",
+					"vers2": "Kungs, debespulku Dievs, atgriez mūs un liec Savam vaigam spīdēt, un mēs tiksim glābti."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No 2. gadsimta autora homīlijas",
+					"lasijumaRef": "(13, 2 – 14, 5: Funk 1, 159-161)" + ai(),
+					"lasijumsNos": "Dzīvā Baznīca ir Kristus Miesa",
+					"lasijumstext": "<p class='paragr'>“Neticīgie nemitīgi zaimo manu vārdu,” saka Kungs. “Bēdas tam, kura dēļ mans vārds tiek zaimots.” Kādēļ tiek zaimots Kunga vārds? Tādēļ, ka mēs runājam vienu, bet darām citu. Kad neticīgie dzird Dieva vārdus no mūsu lūpām, viņi apbrīno to skaistumu un spēku. Bet, redzēdami, ka šie vārdi neietekmē mūsu dzīvi, viņu apbrīna pārvēršas nicinājumā, un viņi tos uzskata par mītiem un pasakām.</p><p class='paragr'>Piemēram, viņi dzird, ka mēs sludinām Dieva vārdus: “Ja jūs mīlat tos, kas jūs mīl, tas nav nekāds nopelns; nopelns ir mīlēt savus ienaidniekus un tos, kas jūs ienīst.” Viņi apbrīno tik izcilu tikumu, bet, redzēdami, ka mēs nemīlam ne tikai tos, kas mūs ienīst, bet pat tos, kas mūs mīl, viņi mūs izsmej un Dieva vārds tiek zaimots.</p><p class='paragr'>Tādēļ, brāļi, ja pildīsim Dieva Tēva gribu, mēs piederēsim pie pirmatnējās garīgās Baznīcas, kas radīta vēl pirms saules un mēness. Bet, ja nepildīsim Kunga gribu, mēs būsim starp tiem, par kuriem Rakstos sacīts: “Mans nams ir kļuvis par laupītāju midzeni.” Tādēļ, ja vēlamies tikt pestīti, izvēlēsimies piederēt pie dzīvās Baznīcas.</p><p class='paragr'>Jūs taču zināt, ka dzīvā Baznīca ir Kristus Miesa, jo Rakstos sacīts: “Dievs radīja cilvēku – vīrieti un sievieti.” Vīrietis apzīmē Kristu, bet sieviete – Baznīcu. Gan Vecā, gan Jaunā Derība māca, ka Baznīca nav radusies tikai nesen, bet pastāvējusi jau no iesākuma. Sākotnēji Baznīca bija garīga, tāpat kā mūsu Jēzus bija garīgs, bet pēdējās dienās tā kļuva redzama, lai mūs pestītu.</p><p class='paragr'>Jo garīgā Baznīca kļuva redzama Kristus miesā, lai mums parādītu, ka, ja saglabāsim tās godu ārējā, redzamajā veidolā un to neaptraipīsim, tad caur Svēto Garu kļūsim par tās locekļiem arī patiesajā, garīgajā nozīmē. Jo Baznīcas miesa ir Gara attēls, un neviens, kas izkropļo attēlu, nevar būt līdzdalīgs tajā, ko šis attēls atspoguļo. Citiem vārdiem sakot, brāļi, jums jāsaglabā miesas gods, lai būtu līdzdalīgi Garā. Jo, ja sakām, ka miesa ir Baznīca, bet Gars ir Kristus, tad ikviens, kas apkauno savu miesu, apkauno arī Baznīcu. Tāds cilvēks nebūs līdzdalīgs Garā, kas ir Kristus. Bet, kad Svētais Gars ar šo miesu ir vienots, tā var saņemt vārdos neizsakāmu nemirstīgu dzīvību, jo labumi, ko Dievs ir sagatavojis saviem izredzētajiem, pārsniedz visu, ko cilvēks spēj aprakstīt.</p>",
+					"atbildesReference":"Jer 7, 3; Jk 4, 8",
+					"vers1": "Tā saka Kungs, Pulku Dievs, Izraēļa Dievs: Labojiet savus ceļus un savus darbus.",
+					"resp": "Un es mājošu pie jums šajā vietā.",
+					"vers2": "Tuvojieties Dievam, un Viņš tuvosies jums; šķīstiet savas rokas un dariet tīras savas sirdis."
 				}
 			},
 			5:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Daniēla grāmatas",
+					"lasijumaRef": "10, 1-21",
+					"lasijumsNos": "Cilvēka vīzija un eņģeļa parādīšanās",
+					"lasijumstext": "<p class='paragr'>Persijas ķēniņa Kīra trešajā valdīšanas gadā Daniēlam, kuru sauca arī par Bēltšacaru, tika atklāts vārds, un šis vārds bija patiesība – būs liels karš. Viņš saprata vārdu, un saprašana viņam nāca parādībā. “Tad es, Daniēls, sēroju trīs nedēļas. Es neēdu neko gardu, vīnam un gaļai pat nepieskāros, ar smaržu eļļu neziedos, līdz pagāja trīs nedēļas.</p><p class='paragr'>Pirmā mēneša divdesmit ceturtajā dienā es atrados pie lielās upes Hidekelas, es skatījos, un redzi – kāds vīrs, tērpies linu drēbēs un apjozies ar tīra zelta jostu. Viņa miesa bija kā no zeltaina topāza, viņa seja mirdzēja kā zibens, un viņa acis kā uguns lāpas, viņa rokas un kājas spīdēja kā spodrināts varš, un balss viņam – kā ļaužu pūlim. Es, Daniēls, vienīgais redzēju šo parādību. Tie, kas bija ar mani, neko neredzēja, bet viņiem uznāca tik trakas bailes, ka tie bēga un paslēpās. Es paliku viens un skatīju šo vareno parādību. Man zuda spēki, man noplaka spars, un es biju pilnīgi bez spēka. Tad es dzirdēju viņu runājam, un, dzirdot viņa balsi, es kritu nesamaņā pie zemes.</p><p class='paragr'>Un, redzi, man pieskaras kāda roka! – man sāka drebēt rokas un ceļi. Viņš teica: “Godātais Daniēl, apdomā, ko tev teikšu, un celies augšā, jo es esmu sūtīts pie tevis.” Kad viņš man to bija pateicis, es drebēdams cēlos augšā. Viņš teica: “Nebīsties, Daniēl! Kopš pirmās dienas, kad tu nodevies ar prātu to saprast un zemojies savam Dievam, tavi vārdi tika uzklausīti, un tādēļ es nācu pie tevis, bet divdesmit vienu dienu mani aizkavēja Persijas valsts varenais. Tad Mihaēls, viens no galvenajiem varenajiem, nāca man palīgā, jo es tur tiku atstāts viens pie Persijas ķēniņiem. Es atsteidzos tev paziņot, kas nākamā laikā notiks ar taviem ļaudīm, jo šī parādība ir par nākamo laiku.” Kad viņš man to pateica, es nodūru acis un klusēju. Tad šis, kurš bija līdzīgs cilvēka dēliem, pieskārās manām lūpām, un es atvēru muti un varēju runāt. Es sacīju tam, kurš stāvēja man priekšā: “Mans kungs, parādības brīdī mani pārņēma sāpes un es biju pilnīgi bez spēka – kā lai nu es, mana kunga kalps, spēju runāt ar savu kungu? Es esmu bez spēka un bez elpas!”</p><p class='paragr'>Tad cilvēkam līdzīgais vēlreiz man pieskārās un stiprināja mani. Viņš teica: “Nebīsties, godātais! Tev lai miers! Esi stiprs, pavisam stiprs!” Kamēr viņš ar mani runāja, es kļuvu arvien stiprāks un teicu: “Mans kungs, runā, jo tu mani stiprināji!” Viņš teica: “Vai tu zini, kādēļ es atnācu pie tevis? Drīz es atgriezīšos cīnīties ar Persijas valsts vareno, un, kad būšu projām, atnāks grieķu varenais, bet es tev stāstīšu, kas rakstīts Patiesības grāmatā. Un nav neviena, kas mani stiprina pret šiem, kā vien Mihaēls, jūsu varenais.”</p>",
+					"atbildesReference":"Dan 10, 12.19a.21a",
+					"vers1": "Kopš pirmās dienas, kad tu apņēmies saprast un pazemoties sava Dieva priekšā.",
+					"resp": "Tavi vārdi tika uzklausīti, un tādēļ es nācu pie tevis.",
+					"vers2": "Nebīsties, Daniēl, es tev atklāšu, kas ir rakstīts Patiesības grāmatā."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No 2. gadsimta autora homīlijas",
+					"lasijumaRef": "(15, 1 – 17, 2: Funk 1, 163-165)" + ai(),
+					"lasijumsNos": "Atgriezīsimies pie Dieva, kas mūs ir aicinājis",
+					"lasijumstext": "<p class='paragr'>Es domāju, ka esmu devis labu padomu par atturību. Ja kāds tam sekos, viņš to nenožēlos, bet izglābs gan sevi, gan mani, kas šo padomu esmu devis. Jo tas nav mazs nopelns – atgriezt uz pestīšanas ceļa dvēseli, kas maldās un iet bojā. Tā mēs varam atlīdzināt Dievam, mūsu Radītājam, ja gan tas, kurš runā, gan tas, kurš klausās, to dara ar ticību un mīlestību.</p><p class='paragr'>Paliksim uzticīgi tam, kam esam ticējuši, un dzīvosim taisnīgi un svēti, lai ar paļāvību varētu lūgt Dievu, kurš saka: “Vēl pirms tu būsi beidzis runāt, es atbildēšu: es esmu šeit!” Šie vārdi ir dižena apsolījuma zīme, jo Kungs saka, ka Viņš ir vēl gatavāks dot, nekā cilvēks ir gatavs lūgt. Tādēļ, būdami tik lielas labestības līdzdalībnieki, neapskaudīsim cits citu par saņemtajām žēlastībām. Jo, cik lielu prieku šie vārdi sniedz tiem, kas tos pilda, tik smagu nosodījumu tie nes tiem, kas tiem nepaklausa.</p><p class='paragr'>Tādēļ, brāļi, saņēmuši tik lielu iespēju nožēlot grēkus, atgriezīsimies pie Dieva, kas mūs ir aicinājis, kamēr vēl ir laiks un kamēr Viņš mūs pieņem. Ja atteiksimies no pasaulīgajām baudām un savaldīsim savu dvēseli, nepakļaujoties tās ļaunajām tieksmēm, mēs kļūsim līdzdalīgi Jēzus žēlsirdībā. Ziniet, ka tiesas diena jau tuvojas, kvēlodama kā krāsns, un daļa debesu izkusīs, bet visa zeme kusīs ugunī kā svins, un tad atklāsies visi cilvēku darbi – gan apslēptie, gan atklātie. Tādēļ žēlsirdības dāvanu došana ir labs grēku nožēlas darbs. Gavēnis ir vērtīgāks par lūgšanu, bet žēlsirdības dāvanu došana pārāka par abiem, jo “mīlestība apklāj daudzus grēkus”, savukārt lūgšana ar tīru sirdsapziņu atbrīvo no nāves. Svētīgs ikviens, kurš pilnībā īsteno šīs lietas, jo žēlsirdības dāvanas atvieglo grēku nastu.</p><p class='paragr'>Tādēļ nožēlosim grēkus no visas sirds, lai neviens no mums neietu bojā. Ja mums ir pavēlēts ar saviem darbiem novērst cilvēkus no elku pielūgšanas un viņus mācīt, cik daudz vairāk mums jārūpējas, lai neietu bojā dvēsele, kas jau pazīst Dievu! Tāpēc palīdzēsim cits citam, lai vājos vadītu uz labo, atgriezīsimies cits pie cita un savstarpēji pamudināsim cits citu, lai mēs visi tiktu izglābti.</p>",
+					"atbildesReference":"Jud 21; Tit 2, 12",
+					"vers1": "Palieciet Dieva mīlestībā.",
+					"resp": "Gaidīdami mūsu Kunga Jēzus Kristus žēlsirdību, kas ved uz mūžīgo dzīvi.",
+					"vers2": "Atteikušies no bezdievības un pasaulīgajām kārībām, dzīvosim šajā pasaulē atturīgi, taisnīgi un dievbijīgi."
 				}
 			},
 			6:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Daniēla grāmatas",
+					"lasijumaRef": "12, 1-13",
+					"lasijumsNos": "Pravietojums par pēdējo dienu un augšāmcelšanos",
+					"lasijumstext": "<p class='paragr'>Eņģelis man teica: tajā laikā celsies Mihaēls, lielais varenais, kurš sargā tavus ļaudis. Tad nāks bēdu laiks – tā nebūs bijis, kopš tautas radušās un līdz pat šim laikam, bet tanī laikā tavi ļaudis paglābsies – visi, kas ierakstīti grāmatā! Daudzi, kas atdusas zemes pīšļos, celsies – citi mūžīgai dzīvei, citi mūžīgam kaunam un negodam. Tad gudrie mirdzēs kā spožais debesjums, tie, kas pie taisnības veduši daudzus, – kā zvaigznes mūžīgi mūžam. Bet tu, Daniēl, apslēp vārdus un aizzīmogo grāmatu līdz laika beigām! Tad daudzi skraidīs šurpu turpu, bet zināšana ies plašumā.”</p><p class='paragr'>Es, Daniēls, skatījos, un redzi – tur stāv vēl divi citi, viens upei vienā krastā, otrs – otrā. Viens teica linā tērptajam, kas stāv virs upes ūdeņiem: “Kad šīs brīnumainās lietas piepildīsies?” Es dzirdēju, ka linā tērptais vīrs, kas virs upes ūdeņiem, pacēlis labo un kreiso roku pret debesīm, zvērēja pie tā, kas dzīvs mūžam: “Tas būs pēc laika, diviem laikiem un puslaika – kad svētās tautas spēks būs pilnīgi sagrauts, tad tas viss piepildīsies!” Es to dzirdēju, bet nesapratu un teicu: “Mans kungs, kā tas viss beigsies?” Viņš sacīja: “Vari iet, Daniēl, jo apslēpti un aizzīmogoti ir šie vārdi līdz laika beigām! Daudzi šķīstīsies, darīs sevi baltus un tiks kausēti, bet ļaundari turpinās darīt ļaunu. Neviens ļaundaris nesapratīs, bet gudrie sapratīs. No tā laika, kad tiks atcelts dienišķais upuris un notiks šausmīgas preteklības, paies tūkstoš divi simti deviņdesmit dienas. Svētīts, kas gaida un sagaida tūkstoš trīs simti trīsdesmit piecas dienas, bet tu ej līdz galam! Tu atdusēsies un celsies saņemt savu mantojumu laika beigās.””</p>",
+					"atbildesReference":"sal. Lk 20, 35a.36.38",
+					"vers1": "Kopš pirmās dienas, kad tu apņēmies saprast un pazemoties sava Dieva priekšā.",
+					"resp": "Tavi vārdi tika uzklausīti, un tādēļ es nācu pie tevis.",
+					"vers2": "Nebīsties, Daniēl, es tev atklāšu, kas ir rakstīts Patiesības grāmatā."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No 2. gadsimta autora homīlijas",
+					"lasijumaRef": "(18, 1 – 20, 5: Funk 1, 167-171)" + ai(),
+					"lasijumsNos": "Dzīvosim taisnīgi, lai beigās tiktu pestīti",
+					"lasijumstext": "<p class='paragr'>Būsim starp tiem, kas pateicas Dievam un Viņam kalpo, nevis starp bezdievjiem, kurus gaida notiesāšana. Es pats visādā ziņā esmu grēcinieks un vēl arvien neesmu brīvs no kārdinājumiem. Tādēļ, kaut arī esmu velna slazdu ieskauts, es cenšos dzīvot taisnīgi, lai kaut nedaudz pieaugtu tikumos, jo bīstos gaidāmās tiesas.</p><p class='paragr'>Tādēļ, brāļi un māsas, pēc tam, kad esat uzklausījuši patiesības Dieva vārdu, es jums nolasīšu pamudinājumu, lai, ievērodami rakstīto, jūs izglābtu gan sevi, gan mani, kas jums to lasa. Par atlīdzību es lūdzu, lai jūs no visas sirds nožēlotu grēkus un tā iegūtu pestīšanu un dzīvību. Tā rīkodamies, mēs rādīsim ceļu arī visiem jauniešiem, kuri vēlas kalpot žēlsirdīgajam un labajam Dievam. Nebūsim tik nesaprātīgi, ka apvainojamies un dusmojamies, kad kāds mūs brīdina un novērš no netaisnības, lai vadītu uz taisnīgumu. Reizēm mēs pat neapzināmies savus ļaunos darbus, jo mūsu sirdīs mājo nepastāvība un neticība, un mūsu prātu aptumšojušas tukšas vēlmes.</p><p class='paragr'>Tādēļ dzīvosim taisnīgi, lai beigās tiktu pestīti. Svētīgi tie, kas ievēro šos baušļus! Lai gan šajā pasaulē viņiem kādu laiku jācieš, viņi ievāks neiznīcīgos augšāmcelšanās augļus. Tādēļ lai dievbijīgais neskumst, ja pašlaik viņam jācieš grūtības, jo viņu gaida svētlaimīgs laiks, kad viņš atkal celsies dzīvei debesīs un kopā ar saviem priekštečiem priecāsies mūžīgi, vairs nepazīdams skumjas.</p><p class='paragr'>Lai mūs nemulsina arī tas, ka redzam netaisnīgos dzīvojam bagātībā, bet Dieva kalpus ciešam trūkumu. Ticēsim, brāļi un māsas, ka šajā dzīvē mēs cīnāmies dzīvā Dieva cīņā un tiekam sagatavoti, lai nākamajā dzīvē saņemtu uzvaras vainagu. Neviens taisnīgais nenovāc augļus priekšlaikus, bet gaida, līdz tie nogatavojas. Jo, ja Dievs taisnīgajiem tūlīt dotu atlīdzību, mēs sāktu tirgoties, nevis kalpot Dievam svētumā. Tad mēs šķistu taisnīgi, taču patiesībā tiektos nevis pēc svētuma, bet pēc sava labuma. Tādēļ Dieva tiesa atmasko netaisnīgu dvēseli un liek tai izjust važu smagumu.</p><p class='paragr'>Vienīgajam neredzamajam Dievam, patiesības Tēvam, kas mums sūtījis Pestītāju, nemirstības Kungu, un caur Viņu mums atklājis patiesību un debesu dzīvi, lai ir gods mūžīgi mūžam. Āmen.</p>",
+					"atbildesReference":"Ps 37 (36), 27a.28.1",
+					"vers1": "Vairies no ļauna un dari labu.",
+					"resp": "Jo Kungs mīl taisnību un neatstāj savus uzticīgos.",
+					"vers2": "Nedusmojies ļaundaru dēļ un neapskaud tos, kas dara ļaunu."
 				}
 			}
 		},
 		33: {
 			0:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Joēla grāmatas",
+					"lasijumaRef": "2, 21 – 3, 5",
+					"lasijumsNos": "Par pēdējiem laikiem",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Nebīsties, zeme! Līksmo un priecājies, jo Kungs vareni dara! Nebīstieties, lauka zvēri! Sazaļos tuksneša ganības, koki dos augļus, vīģeskoki un vīnakoki dos ražu! Un jūs, Sionas dēli, – līksmojiet un priecājieties par Kungu, savu Dievu, jo viņš taisnīgi licis lietum nolīt pār jums, licis, lai pār jums nolīst lītavas, agrie un vēlīnie lieti kā iepriekš.</p><p class='paragr'>Kuļamkloni būs labības pilni, un krūkas pludos no vīna un eļļas! Es jums gandarīšu tos gadus, kad jūs ēda siseņi, sienāži, vaboles un cirmeņi – mans varenais karaspēks, ko biju jums uzsūtījis! Ēstin jūs ēdīsiet līdz sātam, slavēsiet Kunga, sava Dieva, vārdu, kas jums darījis brīnumu lietas, – mana tauta vairs nebūs kaunā nemūžam! Tad jūs zināsiet, ka es esmu Israēla vidū! Es esmu Kungs, jūsu Dievs, cita nav! Mana tauta vairs nebūs kaunā nemūžam!</p><p class='paragr'>Pēc tam notiks tā – es izliešu savu Garu pār visu miesu, un jūsu dēli un meitas pravietos, jūsu sirmgalvjiem būs sapņi, jūsu jaunekļi skatīs redzējumus, pat pār vergiem un verdzenēm tajās dienās es izliešu savu Garu! Es darīšu brīnumus debesīs un virs zemes – asinis un uguns, un dūmu stabi! Saule vērtīsies tumsā un mēness asinīs – pirms nāks Kunga diena, varena un bijājama! Tad paglābsies visi, kas piesauks Kunga vārdu, jo Sionas kalnā un Jeruzālemē būs glābiņš, kā Kungs teicis, un paliks tie, kurus Kungs sauks!</p>",
+					"atbildesReference":"Lk 21, 25a.31; Mk 13, 33",
+					"vers1": "Būs zīmes pie saules, mēness un zvaigznēm, bet zemes virsū tautas būs šausmu pārņemtas.",
+					"resp": "Tāpat arī jūs, kad redzēsiet noteikam šīs lietas, ziniet, ka Dieva valstība tuvu.",
+					"vers2": "Skatieties, esiet nomodā, jo nezināt, kad pienāks laiks!"
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Augustīna, bīskapa, “Psalmu skaidrojuma”",
+					"lasijumaRef": "(Ps 95, 14–15: CCL 39, 1351-1353)" + ai(),
+					"lasijumsNos": "Nepretosimies Viņa pirmajai atnākšanai, lai nebītos no otrās",
+					"lasijumstext": "<p class='paragr'>“Tad līksmos visi meža koki Kunga priekšā, jo Viņš nāk, jo Viņš nāk tiesāt zemi.” Viņš ir nācis pirmoreiz un nāks vēlreiz. Savā pirmajā atnākšanā Viņš pats evaņģēlijā sacīja: “Turpmāk jūs redzēsiet Cilvēka Dēlu nākam debesu padebešos.” Ko nozīmē “turpmāk”? Vai tad Kungs nenāks vēlāk, kad visas zemes tautas vaimanādamas sitīs sev krūtīs? Vispirms Viņš nāca caur saviem sludinātājiem un piepildīja visu pasauli. Nepretosimies Viņa pirmajai atnākšanai, lai nebītos no otrās.</p><p class='paragr'>Kas tad kristietim jādara? Viņam jālieto šīs pasaules labumi, bet nav jākļūst par to vergu. Ko tas nozīmē? Tas nozīmē – turēt īpašumā tā, it kā nekas nepiederētu. Apustulis saka: “To es jums saku, brāļi: laiks ir īss! Tādēļ turpmāk tie, kam ir sievas, lai dzīvo tā, it kā viņiem to nebūtu; kas raud, lai ir kā tādi, kas neraud; kas priecājas, lai ir kā tādi, kas nepriecājas; kas pērk, lai ir kā tādi, kam nekas nepieder; un kas lieto šo pasauli, lai ir kā tādi, kas to nelieto. Jo šīs pasaules veidols paiet. Bet es vēlos, lai jūs būtu bez raizēm.” Kas dzīvo bez raizēm, tas bez bailēm gaida sava Kunga atnākšanu. Jo kas gan tā par mīlestību pret Kristu, ja baidāmies no Viņa atnākšanas? Vai mums, brāļi, nav jākaunas? Mēs Viņu mīlam, bet baidāmies, ka Viņš nāks! Vai patiešām Viņu mīlam? Varbūt mēs vairāk mīlam savus grēkus? Tādēļ ienīdīsim savus grēkus un mīlēsim To, kurš nāks tos sodīt. Viņš nāks, vai mēs to vēlamies vai ne. Un, ja Viņš nenāk tagad, tas nenozīmē, ka Viņš nenāks vispār. Viņš nāks, bet tu nezini, kad. Taču, ja Viņš atradīs tevi sagatavotu, tev nebūs jāraizējas par to, ka nezini Viņa atnākšanas laiku.</p><p class='paragr'>“Tad līksmos visi meža koki.” Viņš ir nācis pirmoreiz un vēlāk nāks tiesāt zemi. Tad Viņš atradīs līksmojam tos, kuri ir ticējuši Viņa pirmajai atnākšanai, jo Viņš jau ir nācis.</p><p class='paragr'>“Viņš tiesās pasauli taisnīgi un tautas savā patiesībā.” Kas ir šis taisnīgums un šī patiesība? Viņš sapulcinās pie sevis savus izredzētos, bet pārējos nošķirs, jo vienus nostādīs sev pa labo roku, bet otrus – pa kreiso. Kas gan varētu būt taisnīgāks un patiesāks par to, ka tie, kuri paši nav vēlējušies būt žēlsirdīgi pirms Tiesneša atnākšanas, nevarēs cerēt uz Viņa žēlsirdību? Bet tie, kuri ir vēlējušies būt žēlsirdīgi, tiks tiesāti ar žēlsirdību. Jo tiem, kas būs pa Viņa labo roku, tiks sacīts: “Nāciet, mana Tēva svētītie, iemantojiet valstību, kas jums sagatavota no pasaules radīšanas.” Un Viņš tiem pieskaitīs viņu žēlsirdības darbus: “Jo es biju izsalcis, un jūs mani paēdinājāt; es biju izslāpis, un jūs mani padzirdījāt.”</p><p class='paragr'>Savukārt, kas tiek pārmests tiem, kuri nostādīti pa kreisi? Tas, ka viņi negribēja parādīt žēlsirdību. Un kur viņi dosies? “Ejiet mūžīgajā ugunī.” Dzirdot šo briesmīgo spriedumu, daudzi vaimanās. Bet ko saka cits psalms? “Taisnīgais paliks mūžīgā piemiņā, no ļaunām ziņām viņš nebīsies.” Kas ir šī ļaunā ziņa? “Ejiet mūžīgajā ugunī, kas sagatavota velnam un viņa eņģeļiem.” Kas priecājas par labo vēsti, tam nebūs jābaidās no ļaunās. Lūk, tāds ir taisnīgums, tāda ir patiesība.</p><p class='paragr'>Vai tad, ja tu esi netaisnīgs, Tiesnesis nebūs taisnīgs? Vai tad, ja tu esi melis, Patiesība vairs nebūs patiesa? Bet, ja vēlies saņemt žēlsirdību, esi žēlsirdīgs, pirms Viņš nāk. Piedod, ja tev kāds nodarījis pāri, un dod no tā, kas tev ir pārpilnībā. Bet no kā mantas tu dod, ja ne no tās, ko Viņš tev ir devis? Ja tu dotu no tā, kas pieder tev pašam, tā būtu devība, bet, tā kā tu dod no tā, kas pieder Viņam, tu tikai atdod saņemto. “Kas gan tev ir, ko tu nebūtu saņēmis?” Lūk, Dievam vispatīkamākie upuri: žēlsirdība, pazemība, slavas apliecināšana, miers un mīlestība. Pienesīsim šādus upurus, un mēs bez bailēm varēsim gaidīt Tiesneša atnākšanu, kurš “tiesās pasauli taisnīgi un tautas savā patiesībā.”</p>",
+					"atbildesReference":"Mt 16, 27; Ps 96 (95), 13b",
+					"vers1": "Cilvēka Dēls nāks sava Tēva godībā ar saviem eņģeļiem.",
+					"resp": "Un tad atlīdzinās ikvienam saskaņā ar tā darbiem.",
+					"vers2": "Pasauli Viņš tiesās pēc taisnības un tautas – savā patiesībā."
 				}
 			},
 			1:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Joēla grāmatas",
+					"lasijumaRef": "4, 1-3.9-21",
+					"lasijumsNos": "Pastarā tiesa, tad mūžīgā laime",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Redzi, tajās dienās un tajā laikā es atvedīšu atpakaļ Jūdas un Jeruzālemes gūstekņus! Es sapulcināšu visas tautas, novedīšu tās Jehošāfāta ielejā, tur es ar tām tiesāšos par savu tautu, par savu mantojumu Israēlu, jo viņi svešās tautās to aizdzinuši un manu zemi sadalījuši! Par manu tautu tie lozes metuši, par netiklēm tie atdevuši zēnus, meitenes par vīnu pārdevuši un nodzēruši!</p><p class='paragr'>	Tā sakiet tautām – svētījiet karam, mudiniet stipriniekus, lai nāk, lai ceļas visi karavīri! Pārkaliet savus arklus par zobeniem un ecēšas par šķēpiem, vājais lai saka: es esmu stiprinieks! Steidziet, nāciet, visas tautas visapkārt, un sapulcējieties tur – ved, Kungs, savus stipriniekus! Mostieties, tautas, un dodieties uz Jehošāfāta ieleju, jo tur es sēdīšos tiesāt visas zemes tautas! Vēzējiet sirpi – jau gatava raža, ejiet, miniet, vīnspaids jau pilns, krūkas jau pludo – viņu lielā ļaunuma dēļ! Pūļu pūļi jau Sprieduma ielejā! Jo Kunga diena ir tuvu Sprieduma ielejā! Saule un mēness satumsuši, un zvaigznes stājušas spīdēt!</p><p class='paragr'>Kungs no Sionas rēc un no Jeruzālemes ceļ savu balsi, trīc debesis un zeme! Kungs ir patvērums savai tautai un cietoksnis Israēla dēliem! Tad jūs zināsiet, ka es esmu Kungs, jūsu Dievs, kas mīt svētajā Sionas kalnā, un Jeruzāleme būs svēta, svešinieki tai nestaigās cauri nemūžam! Tā būs tajā dienā – kalni pilēs no salda vīna, pakalni pludos no piena, un visi Jūdas strauti ūdeņiem pierietēs! Avots plūdīs no Kunga nama un atdzirdīs Šitīmas ieleju!</p><p class='paragr'>Ēģipte kļūs par izpostījumu un Edoms par izdeldētu tuksnesi – varasdarbu dēļ pret Jūdas dēliem, kuru nevainīgās asinis tie izlēja viņu zemē! Bet Jūda uz mūžiem dzīvos un Jeruzāleme uz audžu audzēm! Es viņu asinis atriebšu, es tās neatstāšu neatriebtas! Kungs mājo Sionā!”</p>",
+					"atbildesReference":"Jl 4, 18; Atkl 22, 17c.1",
+					"vers1": "Kalni rasos saldu vīnu, un pa visiem Jūdas strautiem tecēs ūdens, un no Kunga nama izplūdīs avots.",
+					"resp": "Tas, kam slāpst, lai nāk; kas grib, lai smeļ dzīvības ūdeni bez maksas.",
+					"vers2": "Eņģelis man parādīja dzīvības ūdens upi, mirdzošu kā kristālu, kura izplūda no Dieva un Jēra troņa."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Fulgencija no Ruspes, bīskapa, traktāta “Par grēku piedošanu”",
+					"lasijumaRef": "(Liber 2, 11, 2 – 12, 1.3-4: CCL 91 A, 693-695)" + ai(),
+					"lasijumsNos": "Kas uzvarēs, tam otrā nāve nekaitēs",
+					"lasijumstext": "<p class='paragr'>“Vienā mirklī, acumirklī, skanot pēdējai bazūnei, jo bazūne skanēs, un mirušie augšāmcelsies neiznīcīgi, bet mēs tiksim pārveidoti.” Sacīdams “mēs”, apustulis Pāvils norāda, ka nākamās pārveidošanas dāvanu kopā ar viņu saņems arī tie, kuri šajā dzīvē ir vienoti ar viņu un viņa līdzgaitniekiem Baznīcas kopībā un taisnīgā dzīvē. Par šīs pārveidošanas būtību viņš saka: “Jo šim iznīcīgajam jāietērpjas neiznīcībā un šim mirstīgajam jāietērpjas nemirstībā.” Tātad, lai cilvēki saņemtu šo pārveidošanu kā taisnīgo atalgojumu, viņiem jau šajā dzīvē jātop pārveidotiem ar Dieva nepelnīto žēlastību. Tiem, kuri šajā dzīvē ir mainījušies no ļauna uz labu, nākamā pārveidošana ir apsolīta kā atalgojums.</p><p class='paragr'>Ar attaisnošanu un garīgo augšāmcelšanos žēlastība jau tagad iesāk viņos šo pārveidošanu kā Dieva dāvanu. Vēlāk, miesai augšāmceļoties, taisnīgo pārveidošana sasniegs savu pilnību un viņi iegūs pilnīgu, mūžīgu un nemainīgu godību. Jo vispirms attaisnošanas, bet pēc tam pagodināšanas žēlastība viņus pārveido tādēļ, lai šī godība viņos paliktu mūžīga un nemainīga.</p><p class='paragr'>Jau šajā dzīvē viņi tiek pārveidoti pirmajā augšāmcelšanās reizē, kad tiek apgaismoti un atgriežas pie Dieva, pārejot no nāves dzīvībā, no netaisnības taisnīgumā, no neticības ticībā un no ļauniem darbiem svētā dzīvē. Tādēļ otrajai nāvei nav varas pār viņiem. Par tādiem cilvēkiem Atklāsmes grāmatā ir sacīts: “Svētīgs un svēts, kam ir daļa pie pirmās augšāmcelšanās! Pār tiem otrajai nāvei nav varas.” Un tajā pašā grāmatā ir teikts: “Kas uzvarēs, tam otrā nāve nekaitēs.” Tātad pirmā augšāmcelšanās ir sirds atgriešanās pie Dieva, bet otrā nāve ir mūžīgais sods.</p><p class='paragr'>Tādēļ ikvienam, kurš nevēlas tikt notiesāts uz otrās nāves mūžīgo sodu, jau tagad jāsteidzas kļūt par pirmās augšāmcelšanās dalībnieku. Jo tie, kuri šajā dzīvē, Dieva bijības mudināti, atstāj ļaunu dzīvi un sāk dzīvot labi, pāriet no nāves dzīvībā un vēlāk tiks pārveidoti no negoda godībā.</p>",
+					"atbildesReference":"Kol 3, 3-4; Rom 6, 11",
+					"vers1": "Jūs esat miruši, un jūsu dzīve ir ar Kristu apslēpta Dievā.",
+					"resp": "Kad parādīsies Kristus, jūsu dzīvība, tad arī jūs līdz ar Viņu parādīsieties godībā.",
+					"vers2": "Uzskatiet, ka esat miruši grēkam, bet dzīvojat Dievam Kristū Jēzū, mūsu Kungā."
 				}
 			},
 			2:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Zaharija grāmatas",
+					"lasijumaRef": "9, 1 – 10, 2",
+					"lasijumsNos": "Sionas glābšanas solījums",
+					"lasijumstext": "<p class='paragr'>Kunga vārds pār Hadraha zemi un pār Damasku gulsies – jo Kunga acs raugās uz cilvēkiem un visām Israēla ciltīm un arī pār Hamātu, kas ar tām robežojas, un Tīru un Sidonu, kaut nez cik gudras! Tīra sev cietoksni uzcēlusi, kā smiltis sev sudrabu savākusi un tīrzeltu kā mēslus ielās! Bet, redzi, Kungs viņu aplaupīs, ietrenks viņas labumus jūrā, un uguns to aprīs! Tad redzēs Aškelona un bīsies, Gaza neganti kauks un arī Ekrona – veltas bija cerības! – pagalam būs Gazas ķēniņš, un Aškelonā neviens nedzīvos! Jaukteņi Ašdodā mitīs, es iznīdēšu filistiešu lepnumu! Asiņaino gaļu es izraušu viņiem no mutes un pretekļu upurus no viņu zobiem – kas atliks, tie mūsu Dievam būs atlikuši, tiem tad būs sava dzimta Jūdā, un Ekronai notiks kā jebūsiešiem. Es pats apmetīšos savā namā par sargu, lai neviens tur nestaigā, tiem vairs apspiedējs virsū nemetīsies, jo tagad es pats visu uzmanīšu!</p><p class='paragr'>“Līksmo vareni, Sionas meita, klaigā, Jeruzālemes meita! Redzi, tavs ķēniņš pie tevis nāk, viņš ir taisns un glābējs – pazemīgs, uz ēzeļa jāj, uz ēzeļmātes kumeļa! Es iznīdēšu Efraima ratus un Jeruzālemes zirgus, tiks iznīdēti kara loki un tautām pavēlēts miers, viņa Valstība – no jūras līdz jūrai un no upes līdz zemes malai!</p><p class='paragr'>Man ar tevi ir asins derība, tādēļ es izvilkšu tavus cietumniekus no bedres, kurā nav ūdens! Atpakaļ savā cietoksnī, cerīgie cietumnieki! Jau šodien es saku: divkārt tev atmaksāšu! Jūdu es esmu uzvilcis kā loku, Efraimu ielicis par bultu – es modināšu tavus dēlus, Siona, pret Grieķijas dēliem! – tevi par varoņa zobenu darīšu!” Tad Kungs tiem parādīsies, viņa bultas kā zibens spings, Kungs Dievs ragu pūtīs, kā dienvidu vētra nāks! Pulku Kungs viņus pasargās – viņi aprīs, nospiedīs ar lingas akmeņiem. Viņi dzers, trokšņos kā vīnu apskurbuši, būs pilni kā kausi, kā altāra stūri.</p><p class='paragr'>Todien viņus glābs Kungs, viņu Dievs, kā savas tautas avis! Viņa zemē tie mirdzēs kā kroņa dārgakmeņi. Ak, cik tiem labi un jauki – maize liek uzplaukt jaunekļiem un jaunvīns jaunavām! Prasiet Kungam lietu agrīnā lietus laikā – Kungs mākoņus pierieš un raisa lietusgāzes, ikvienam cilvēkam dod zaļus laukus! Jo elku dievekļi tikai gvelž niekus, pareģi pareģo māņus, veltus sapņus tie muld, tukšība tiem mierinājums! Tādēļ tie klīst kā avis, tie apspiesti, jo tiem trūkst gana!</p>",
+					"atbildesReference":"Zah 9, 9; Jņ 12, 14",
+					"vers1": "Priecājies no sirds, Sionas meita; līksmi gavilē, Jeruzalemes meita!",
+					"resp": "Lūk, tavs Ķēniņš nāk pie tevis, taisnīgs un pestīšanu nesošs, viņš ir pazemīgs un jāj uz ēzelīša, uz ēzeļmātes kumeļa.",
+					"vers2": "Jēzus, atradis ēzelīti, uzsēdās uz tā, kā ir rakstīts:"
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Andreja no Krētas, bīskapa, runām",
+					"lasijumaRef": "(Orat. 9, in ramos palmarum: PG 97, 1002)" + ai(),
+					"lasijumsNos": "Lūk, tavs Ķēniņš nāk pie tevis, taisnīgs un pestīšanu nesošs",
+					"lasijumstext": "<p class='paragr'>Sacīsim Kristum: „Slavēts, kas nāk Kunga vārdā, Izraēļa Ķēniņš!” Kā palmu zarus vicināsim Viņa priekšā vārdus, kas bija rakstīti virs Viņa galvas pie krusta. Godināsim Viņu nevis ar olīvkoka zariem, bet ar žēlsirdības darbu spožumu, ko parādām cits citam. Izklāsim Viņa kāju priekšā kā drānas savas sirds domas un ilgas, lai Viņš, ienākdams ar visu savu būtību, pievilktu pie sevis visu mūsu būtību un ieliktu mūsos visu, kas ir Viņa. Sacīsim Sionai pravieša vārdiem: „Esi drosmīga, Sionas meita, nebīsties! Lūk, tavs Ķēniņš nāk pie tevis, pazemīgs un jādams uz ēzeļa kumeļa, nastu nesēja dzīvnieka mazuļa.”</p><p class='paragr'>Nāk Viņš, kurš ir visur klātesošs un visu piepilda; Viņš nāk, lai tevī īstenotu savu visu cilvēku pestīšanas darbu. Nāk Viņš, kurš ieradās aicināt uz atgriešanos nevis taisnīgos, bet grēciniekus, lai atvestu atpakaļ tos, kuri nomaldījušies grēkā. Tāpēc nebīsties: „Dievs ir tavā vidū, un tu netiksi satricināta.”</p><p class='paragr'>Pieņem Viņu ar atplestām, izstieptām rokām, jo Viņš pats tevi ir iezīmējis savās plaukstās. Pieņem Viņu, kurš tavus pamatus ir licis uz savu roku plaukstām. Pieņem Viņu, kurš tavus pamatus ir licis uz savu roku plaukstām. Pieņem Viņu, jo Viņš uzņēmās visu, kas pieder mums, izņemot grēku, lai to, kas ir mūsu, pārveidotu tajā, kas ir Viņa. Priecājies, Sionas pilsēta, mūsu māte, un nebīsties! „Svini savus svētkus!” Godini Viņu par Viņa žēlsirdību, jo caur tevi Viņš ir nācis pie mums. Līksmo bez mēra, Jeruzalemes meita, dziedi un gavilē aiz prieka! „Topi apgaismota, topi apgaismota,” mēs tev saucam, kā savulaik skaļi pasludināja svētais Isajs, „jo tava gaisma ir atnākusi un Kunga godība ir uzlēkusi pār tevi.”</p><p class='paragr'>Kas ir šī gaisma? Tā ir gaisma, kas „apgaismo ikvienu cilvēku, kurš nāk pasaulē.” Tā ir mūžīgā gaisma, laikam nepakļautā gaisma, kas atklājusies laikā, gaisma, kas parādījusies miesā, lai gan pēc savas dabas ir apslēpta, gaisma, kas apspīdēja ganus un vadīja Austrumu gudros. Tā ir gaisma, kas jau no iesākuma bija pasaulē un caur kuru pasaule ir radīta, tomēr pasaule to nepazina. Tā ir gaisma, kas nāca pie savējiem, bet savējie to nepieņēma.</p><p class='paragr'>Un kas ir šī „Kunga godība?” Tas, protams, ir krusts, pie kura tika pagodināts Kristus, Tēva godības atspīdums, kā Viņš pats sacīja, tuvojoties savām ciešanām: „Tagad Cilvēka Dēls ir pagodināts, un Dievs ir pagodināts Viņā, un Dievs Viņu tūlīt pagodinās.” Godība, par kuru Viņš šeit runā, ir Viņa paaugstināšana pie krusta, jo Kristus godība ir Viņa krusts un Viņa paaugstināšana pie tā, kā Viņš pats skaidri saka: „Kad es tikšu paaugstināts, es visus vilkšu pie sevis.”</p>",
+					"atbildesReference":"Ps 118 (117), 26a.27a.23",
+					"vers1": "Svētīts, kas nāk Kunga vārdā.",
+					"resp": "Dievs ir Kungs un Viņš mūs apgaismoja.",
+					"vers2": "Kungs to izdarīja, un mums tas izskatās brīnumaini."
 				}
 			},
 			3:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Zaharija grāmatas",
+					"lasijumaRef": "10, 3 – 11, 3",
+					"lasijumsNos": "Izraēļa atbrīvošana un atgriešanās",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Pret ganiem kvēl manas dusmas, gan tos āžus es piemeklēšu, jo Pulku Kungam rūp viņa ganāmpulks, Jūdas nams, – viņš tos padarīs sev par lepniem kumeļiem kaujā! No viņiem lai ņem stūrakmeņus, no viņiem lai ņem telts mietiņus, no viņiem lai ņem loku karam, no viņiem lai nāk tiem valdnieks! Tie būs kā varoņi, kas cīniņā mīdās pa dubļiem ielās – tie cīnīsies, jo Kungs ir ar tiem – kas jāj zirgos, tie paliks kaunā! Es došu varoņspēku Jūdas namam, es glābšu Jāzepa namu, es tos atvedīšu atpakaļ, jo es viņus žēloju, būs tā, it kā es tos nekad nebūtu atstūmis, jo es esmu Kungs, viņu Dievs, – es viņiem atbildēšu! Efraims būs spēkavīrs – tiem sirdis būs līksmas kā no vīna, viņu dēli to redzēs un priecāsies, gavilēs viņu sirdis par Kungu!</p><p class='paragr'>	Es tiem uzsvilpšu, es tos sapulcēšu – jo es viņus esmu izpircis! – tie vairosies tāpat kā iepriekš. Kaut es viņus esmu izkaisījis starp tautām, tie tālumā mani atcerēsies, paliks dzīvi un kopā ar saviem dēliem vēl atgriezīsies! Es viņus atvedīšu no Ēģiptes zemes, no Asīrijas atpakaļ sapulcēšu, vedīšu uz Gileāda zemi un Lebanonu – visiem tur vietas nepietiks! Viņi ies pāri nelaimes jūrai – viļņi jūrā tiks satriekti un visas Nīlas dzīles nosusinātas, Asīrijas lepnība tiks pazemota, un Ēģiptes zizlis būs pagalam! Es došu tiem varoņspēku no Kunga, viņa vārdā tie staigās!” saka Kungs. Lebanon, atdari savas durvis, lai uguns rij tavus ciedrus! Kauciet, cipreses, jo ciedri nu nogāzti, dižkoki nu pagalam! Kauciet, Bāšānas ozoli, jo nogāzts kuplais mežs! Ganus dzird kaucam, jo viņu lepnums pagalam, rēc lauvas, jo Jordānas biezokņi nopostīti!</p>",
+					"atbildesReference":"Zah 10, 6bd.7d; Is 28, 5",
+					"vers1": "Es viņus glābšu un atvedīšu atpakaļ, jo Es viņus žēloju, Es esmu Kungs, viņu Dievs.",
+					"resp": "Un gavilēs viņu sirdis par Kungu!",
+					"vers2": "Tajā dienā debespulku Kungs būs godības kronis un majestātes diadēma savas tautas atlikumam."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
+					"lasijumaRef": "(Sermo 21, 1-4: CCL 41, 276-278)" + ai(),
+					"lasijumsNos": "Taisnīgā sirds līksmos Kungā",
+					"lasijumstext": "<p class='paragr'>“Taisnīgais līksmos Kungā un cerēs uz Viņu, un gavilēs visi, kam skaidra sirds.” Šos vārdus mēs, protams, esam dziedājuši gan ar balsi, gan ar sirdi. Šos vārdus Dievam ir sacījusi gan kristieša sirdsapziņa, gan mēle: “Taisnīgais līksmos” nevis pasaulē, bet “Kungā.” “Gaisma uzaust taisnīgajam,” sacīts citviet, “un sirdī krietnajiem līksmība.” Tu varbūt jautāsi, no kurienes šī līksmība. Lūk, tu dzirdi: “Taisnīgais līksmos Kungā.” Un citviet: “Iepriecinies Kungā, un Viņš tev dos, ko tava sirds vēlas.”</p><p class='paragr'>Kas mums tiek uzdots? Kas tiek dāvāts? Kas tiek pavēlēts? Kas tiek dots? Lai mēs līksmotos Kungā. Bet kurš gan var līksmot par to, ko neredz? Vai tad mēs redzam Kungu? Tas mums ir apsolīts. Taču tagad mēs dzīvojam ticībā, jo, kamēr mājojam miesā, esam tālu no Kunga. Mēs dzīvojam ticībā, nevis skatīšanā. Kad tad dzīvosim skatīšanā? Kad piepildīsies tas, ko saka Jānis: “Mīļotie, mēs tagad esam Dieva bērni, bet vēl nav atklājies, kas mēs būsim. Mēs zinām, ka tad, kad Viņš atklāsies, mēs būsim Viņam līdzīgi, jo redzēsim Viņu tādu, kāds Viņš ir.”</p><p class='paragr'>Tad būs liela un pilnīga līksmība, tad būs prieka pilnība, kad mūs vairs nebaros cerības piens, bet pati īstenība. Tomēr arī tagad, pirms šī īstenība nāk pie mums vai mēs nonākam pie tās, līksmosim Kungā. Jo cerība, kas vēlāk piepildīsies īstenībā, jau tagad sniedz ne mazumu prieka.</p><p class='paragr'>Tātad tagad mēs mīlam cerībā. Tādēļ, kā saka Raksti, “taisnīgais līksmos Kungā.” Bet, tā kā viņš vēl neredz, tūlīt tiek piebilsts: “Un cerēs uz Viņu.”</p><p class='paragr'>Tomēr mums jau ir Gara pirmaugļi un varbūt arī vēl kas vairāk, jo mēs tuvojamies Tam, kuru mīlam, un to, ko reiz kāri ēdīsim un dzersim, jau tagad kaut nedaudz iebaudām un nogaršojam.</p><p class='paragr'>Bet kā gan mēs varam līksmot Kungā, ja Kungs ir tālu no mums? Kaut Viņš nebūtu tālu! Ja Viņš ir tālu, tad tu pats esi Viņu attālinājis. Mīli, un Viņš pietuvosies; mīli, un Viņš mājos tevī. “Kungs ir tuvu! Neesiet noraizējušies ne par ko.” Vai vēlies zināt, kā Viņš būs ar tevi, ja tu mīlēsi? “Dievs ir mīlestība.”</p><p class='paragr'>Tu man jautāsi: “Kas tad īsti ir mīlestība?” Mīlestība ir tā, ar kuru mēs mīlam. Bet ko mēs mīlam? Neizsakāmo labumu, labumu dāvātāju, visu labumu Radītāju. Lai tevi iepriecina Viņš, no kura esi saņēmis visu, kas tevi iepriecina. Es nerunāju par grēku, jo grēks ir vienīgais, ko tu neesi saņēmis no Viņa. Izņemot grēku, viss, kas tev ir, nāk no Viņa.</p>",
+					"atbildesReference":"",//nav
+					"vers1": "Pirms redzi To, ko vēl nespēj redzēt, tici Tam, ko vēl neredzi.",
+					"resp": "Staigā ticībā, lai nonāktu līdz skatīšanai.",
+					"vers2": "Skatīšana nedarīs svētlaimīgu debesu tēvijā to, kuru ticība nemierina šajā dzīves ceļā."
 				}
 			},
 			4:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Zaharija grāmatas",
+					"lasijumaRef": "11, 4 – 12, 8",
+					"lasijumsNos": "Līdzība par ganiem",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs, mans Dievs: “Gani tu kaujamās avis! Pircēji tās nokaus – nekāda grēka tur nebūs, un pārdevējs sacīs: slavēts Kungs, ka es tagad bagāts! – pašu gani jau arī tās netaupa!</p><p class='paragr'>Tās zemes iemītnieku man vairs nebūs žēl, saka Kungs, es likšu, lai tie ļaudis krīt viens otra rokās un sava ķēniņa rokās, tad tie sagraus visu zemi, bet es tos vairs neglābšu no viņiem pašiem!”</p><p class='paragr'>Tad es pats ganīju kaujamās avis – tās izkāmējušās! – un ņēmu divas nūjas, vienu nosaucu par Vēlību, bet otru par Vienprātību, tā es ganīju avis. Vienā mēnesī es patriecu trīs ganus, man tie bija apnikuši, un arī es tiem riebos! Tad es teicu: “Es vairs jūs neganīšu – kas sprāgst, lai nosprāgst, kas zūd, lai pazūd, bet, kas paliek, lai aprij viens otra miesas!” Es ņēmu Vēlības nūju un salauzu to, lauzu savu derību, ko biju noslēdzis ar visām tautām! Todien tā tika lauzta, un izkāmējušās avis, kas mani vēroja, zināja, ka tas bijis Kunga vārds! Un es tiem teicu: “Ja jums šķiet, ka vajag, tad dodiet man algu, bet, ja ne, tad nedodiet!” – un tie iesvēra man kā algu trīsdesmit šekeļus sudraba. Un Kungs man teica: nomet podniekam šo dāsno atalgojumu – par tik vērtu viņi mani uzskata! – tad es ņēmu trīsdesmit šekeļus sudraba un iemetu podniekam Kunga namā. Un tad es salauzu otru nūju – Vienprātību, lai lauztu Jūdas un Israēla brālību!</p><p class='paragr'>Tad Kungs man teica: “Ņem vēlreiz savus niekkalbja gana rīkus! Jo, redzi, es iecelšu tajā zemē ganu, kam zudusī nerūp, kas noklīdušo nemeklē, sasirgušo neārstē un veselo neēdina, bet treknajai gaļu aprij līdz nagiem! Vai! manam niekkalbim ganam, kas avis pamet! Ar zobenu nost viņa labo roku un labo aci tam ārā! Kaltin tam nokaltīs labā roka, aklum akla tam labā acs!”</p><p class='paragr'>Kunga vārds par Israēlu. Runā Kungs, kas nostiepis debesis un licis pamatu zemei, kas cilvēkā radījis garu! “Redzi, es darīšu Jeruzālemi par reibuma kausu visām tautām, kas apkārt, un tiks arī Jūdai. Tas notiks, kad aplenks Jeruzālemi! Todien es padarīšu Jeruzālemi par sacīkstes akmeni visām tautām – ikviens, kas to mēģinās celt, grieztin sagraizīsies, un visas zemes tautas būs pie tā sapulcējušās! Todien, saka Kungs, es sitīšu ikvienu zirgu ar iztrūcināšanos un tā jātnieku ar trakumu, bet pār Jūdas namu es turēšu savas acis vaļā, kad visu tautu zirgus būšu sitis ar aklumu! Tad Jūdas dzimtas teiks: Jeruzālemes iemītnieku stiprums ir Pulku Kungs, viņu Dievs! – Todien es Jūdas dzimtas padarīšu par ogļu pannu, kas iemesta malkā, un uguns lāpām, kas salmos, – lai rij pa labi un kreisi visas tautas visapkārt! Bet Jeruzāleme paliks tur, kur tā ir, – Jeruzālemē!” Vispirms Kungs palīdzēs Jūdas teltīm, lai Dāvida nama greznība un Jeruzālemes iemītnieku greznība neceļas augstāk par Jūdu! Todien Kungs būs vairogs Jeruzālemes iemītniekiem – bailīgākais no tiem todien būs kā Dāvids, bet Dāvida nams kā Dievs, kā Kunga eņģelis viņu priekšā!</p>",
+					"atbildesReference":"Zah 11, 12b.13b; Mt 26, 15",
+					"vers1": "Tie iesvēra man kā algu trīsdesmit šekeļus sudraba.",
+					"resp": "Atbilstoša cena, ar kādu viņi mani novērtēja.",
+					"vers2": "Jūda sacīja: “Ko jūs gribat man dot? Un es jums viņu nodošu.” Un tie atvēlēja viņam trīsdesmit sudraba gabalus."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Gregora no Nisas, bīskapa, komentāra par Dziesmu dziesmu",
+					"lasijumaRef": "(Cap. 2: PG 44, 802)" + ai(),
+					"lasijumsNos": "Lūgšana Labajam Ganam",
+					"lasijumstext": "<p class='paragr'>Kur Tu gani savas avis, labais Gans, Tu, kas uz saviem pleciem nes visu ganāmpulku? Jo šī viena avs, ko Tu esi uzcēlis uz saviem pleciem, ir visa cilvēce. Parādi man zaļojošās ganības un mierīgos ūdeņus, aizved mani pie leknas zāles un paēdini mani. Sauc mani vārdā, lai es, Tava avs, dzirdētu Tavu balsi, un ar šo balsi dāvā man mūžīgo dzīvi. „Saki man, Tu, kuru mīl mana dvēsele.”</p><p class='paragr'>Tā es Tevi uzrunāju, jo Tavs patiesais vārds ir pārāks par visiem vārdiem un visu saprašanu, un neviena ar prātu apveltīta radība nespēj to ne izrunāt, ne aptvert. Tāpēc vārds, kādā es Tevi saucu, izsaka manas dvēseles mīlestību pret Tevi un ļauj iepazīt Tavu labestību. Kā gan es varētu Tevi nemīlēt, pat tad, kad biju tik melna, ja Tu mani esi tik ļoti mīlējis, ka atdevi savu dzīvību par avīm, kuras Tu gani? Nav iespējams iedomāties lielāku mīlestību par šo, kad Tu atdod savu dzīvību manas pestīšanas dēļ.</p><p class='paragr'>„Tad saki man, kur Tu gani savas avis,” saka līgava, lai es varētu atrast pestījošās ganības un saņemt debesu barību, jo tas, kurš neēd šo barību, nevar ieiet mūžīgajā dzīvē. Ļauj man steigties pie Tevis kā pie avota un dzert dievišķo dzērienu, ko Tu sniedz izslāpušajiem, likdams ūdenim plūst no sava sāna, kuru atvēris šķēps. Ikviens, kas dzers šo ūdeni, kļūs par „ūdens avotu, kas verd mūžīgajai dzīvei.”</p><p class='paragr'>Ja Tu mani tā ganīsi, tad noteikti liksi man atpūsties dienas vidū, un es tūlīt mierā iemigšu, atdusēdamās gaismā, kuru neaptumšo neviena ēna. Dienas vidū nav ēnu, jo saule ir sasniegusi savu augstāko punktu. Tad Tu liec savām avīm atdusēties un savus bērnus ņem līdzi dusēt. Neviens, kas nav gaismas un dienas bērns, nav cienīgs saņemt šo pusdienu atdusu. Bet to, kurš ir vienlīdz tālu no rītausmas un vakara krēslas, tas ir, no ļaunuma sākuma un beigām, Taisnības Saule liek viņam atpūsties dienas vidū.</p><p class='paragr'>Tad parādi man, saka līgava, kā man atdusēties, kur ganīties un kāds ceļš ved uz šo atpūtu dienas vidū, lai es, nepazīdama Tavu patiesību, neatlaistu Tavu vadošo roku un nenomaldītos no Tavām avīm pie sveša ganāmpulka.</p><p class='paragr'>Tā runā Dziesmu dziesmas līgava, raizēdamās par skaistumu, ar kuru Dievs viņu ir apveltījis, un vēlēdamās saprast, kā viņas laime varētu pastāvēt mūžīgi.</p>",
+					"atbildesReference":"Ps 27 (26), 13a.4a; Flp 1, 21",
+					"vers1": "Es ticu, ka redzēšu Kunga labumu dzīvo zemē.",
+					"resp": "Vienu es lūdzu no Kunga, tik to es vēlos, ka varētu dzīvot Kunga namā visās mana mūža dienās.",
+					"vers2": "Jo dzīve man ir Kristus, un nāve – ieguvums."
 				}
 			},
 			5:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Zaharija grāmatas",
+					"lasijumaRef": "12, 9-12a; 13, 1-9",
+					"lasijumsNos": "Jeruzalemes glābšana",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Todien es lūkošu iznīcināt visas tautas, kas sanākušas pret Jeruzālemi. Pār Dāvida namu un pār Jeruzālemes iemītniekiem es izliešu žēlsirdības un lūgšanas garu, un viņi lūkosies uz mani, uz to, ko tie caururbuši, – par viņu tie sēros, kā par vienīgo bērnu sērodami, par viņu tie gauži raudās, kā par pirmdzimto raudādami.” Todien Jeruzālemē būs tik lielas sēras kā Megido par Hadadrimmonu. Sēros visa zeme, katra dzimta par sevi.</p><p class='paragr'>Todien Dāvida namam un Jeruzālemes iemītniekiem atvērsies avots – lai šķīstītos no grēkiem un aptraipījuma. “Todien būs tā,” saka Pulku Kungs, “es iznīdēšu šajā zemē elku dievu vārdus, ka tos vairs nepieminēs, un arī to praviešus ne, un es aizvākšu no šīs zemes nešķīstības garu! Ja tad vēl kāds pravietos, tad lai viņa tēvs un māte saka: tev nepalikt dzīvam, jo Kunga vārdā tu runā melus! – ja tas pravieto, lai to nodur paša tēvs un māte, kas to dzemdējuši! Todien pravieši paliks kaunā ar saviem redzējumiem – kas pravieto, tas vairs nevilks mugurā spalvainas drēbes, lai krāptos! Tad taisnosies: es neesmu pravietis! Es, vīrs, kas strādā zemi, jau kopš jaunības es te vienam cilvēkam piederu! Un, ja kāds tam teiks: kas tās tev par rētām uz krūtīm? – tas sacīs: tās rētas es dabūju savu draugu namā!</p><p class='paragr'>Zoben, mosties pret manu ganu, pret to vīru, kas man ir tuvs! – saka Pulku Kungs. Sit ganu, lai izklīst avis! Es vērsīšu savu roku pret tiem, kas necili! Visā zemē, saka Kungs, divas trešdaļas iznīdēs, izkaus, tik viena trešdaļa paliks pāri! Šo trešdaļu es caur uguni vedīšu, šķīstīšu, kā sudrabu šķīsta, pārbaudīšu viņus, kā zeltu pārbauda, – tad tie piesauks manu vārdu – un es tiem atbildēšu, es teikšu: jūs esat mana tauta, – un tie teiks: Kungs ir mūsu Dievs!”</p>",
+					"atbildesReference":"Mt 26, 31; Zah 13, 7",
+					"vers1": "Jūs visi šajā naktī ieļaunosieties no manis, jo ir rakstīts:",
+					"resp": "“Es sitīšu ganu, un ganāmpulka avis izklīdīs.”",
+					"vers2": "“Zoben, mosties pret manu ganu, pret to vīru, kas man ir tuvs!” saka Kungs."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Jāņa Ēda, priestera, traktāta “Par Jēzus valstību”",
+					"lasijumaRef": "(Pars 3, 4: Opera omnia 1, 310-312)" + ai(),
+					"lasijumsNos": "Kristus noslēpums mūsos un Baznīcā",
+					"lasijumstext": "<p class='paragr'>Mums jācenšas sekot Kristus dzīves stāvokļiem un noslēpumiem un tos piepildīt sevī, bieži lūdzot Viņu, lai Viņš tos pilnībā īstenotu mūsos un visā savā Baznīcā.</p><p class='paragr'>Jo Jēzus noslēpumi vēl nav pilnībā īstenoti un piepildīti. Jēzus personā tie gan ir pilnībā piepildīti, bet ne mūsos, kas esam Viņa locekļi, nedz Baznīcā, kas ir Viņa mistiskā Miesa. Dieva Dēls vēlas darīt mūs līdzdalīgus savos noslēpumos, savā ziņā tos attiecināt uz mums un turpināt mūsos un visā savā Baznīcā. Viņš to īsteno gan ar žēlastībām, ko ir nolēmis mums dāvāt, gan ar iedarbību, ko caur šiem noslēpumiem vēlas radīt mūsos. Tādā veidā Viņš vēlas tos mūsos piepildīt.</p><p class='paragr'>Tādēļ svētais Pāvils saka, ka Kristus sasniedz savu pilnību savā Baznīcā un ka mēs visi līdzdarbojamies Viņa Miesas celšanā, līdz tiek sasniegts Viņa pilnības briedums, proti, tas mistiskais briedums, kas Viņam piemīt savā mistiskajā Miesā un kas pilnībā tiks sasniegts vienīgi tiesas dienā. Citviet tas pats apustulis saka, ka viņš savā miesā papildina to, kas vēl pietrūkst Kristus ciešanām.</p><p class='paragr'>Tādā veidā Dieva Dēls ir nolēmis turpināt un piepildīt mūsos visus savas dzīves stāvokļus un noslēpumus. Viņš vēlas piepildīt mūsos savas iemiesošanās, piedzimšanas un apslēptās dzīves noslēpumu, veidodams sevi mūsos un no jauna piedzimdams mūsu dvēselēs caur svētajiem kristības un dievišķās Euharistijas sakramentiem. Tā Viņš dara iespējamu mūsu garīgo un iekšējo dzīvi, kas kopā ar Viņu ir apslēpta Dievā.</p><p class='paragr'>Viņš vēlas piepildīt mūsos savu ciešanu, nāves un augšāmcelšanās noslēpumu, darot mūs līdzdalīgus savās ciešanās, nāvē un augšāmcelšanā, lai mēs ciestu, mirtu un augšāmceltos kopā ar Viņu un Viņā. Visbeidzot Viņš vēlas piepildīt mūsos savas godības pilnās un nemirstīgās dzīves stāvokli, kad ļaus mums debesīs dzīvot godības pilnu un mūžīgu dzīvi kopā ar Viņu un Viņā. Tāpat Viņš vēlas turpināt un piepildīt mūsos un savā Baznīcā arī visus pārējos savas dzīves stāvokļus un noslēpumus, darot mūs līdzdalīgus tajos un turpinot tos īstenot un izplatīt mūsos.</p><p class='paragr'>Tādēļ Kristus noslēpumi pilnībā piepildīsies tikai laiku beigās, jo Viņš ir paredzējis, ka šo noslēpumu piepildījums mūsos un Baznīcā tiks sasniegts vienīgi pasaules noslēgumā.</p>",
+					"atbildesReference":"Kol 1, 24.29",
+					"vers1": "Es priecājos ciešanās.",
+					"resp": "Un savā miesā papildinu to, kas pietrūkst no Kristus ciešanām, par labu Viņa Miesai, kas ir Baznīca.",
+					"vers2": "Es pūlos, cīnīdamies Kristus spēkā, kas manī spēcīgi darbojas."
 				}
 			},
 			6:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Zaharija grāmatas",
+					"lasijumaRef": "14, 1-21",
+					"lasijumsNos": "Jeruzalemes spaidi un godība pēdējās dienās",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Redzi, nāk Kunga diena, tev nolaupīto dalīs tavās ielās! Es sapulcināšu visas tautas uz karu pret Jeruzālemi, pilsētu ieņems, mājas izlaupīs, sievas piesmies. Puse pilsētas aizies gūstā, bet pilsētā atlikušie netiks iznīdēti! Tad nāks Kungs un cīnīsies ar tām tautām, kā viņš cīnījies kaujas dienā! Todien viņa kājas stāvēs Olīvkalnā, kas no Jeruzālemes uz austrumiem, un Olīvkalns šķelsies uz pusēm, no austrumiem uz rietumiem – varen plaša ieleja, puse kalna zvelsies uz ziemeļiem un otra puse uz dienvidiem! Tad jūs bēgsiet cauri ielejai kalnos, jo ieleju abās pusēs skaus kalni, kā bēgāt no zemestrīces Jūdas ķēniņa Uzijas dienās – tad nāks Kungs, mans Dievs, un visi viņa svētie ar tevi!</p><p class='paragr'>Todien nebūs gaismas un debesu spīdekļi sastings un būs tikai viena vienīga diena – tā zināma Kungam! –, kad nebūs ne dienas, ne nakts un vēl vakarā būs gaišs! Todien dzīvības ūdeņi plūdīs no Jeruzālemes – puse no tiem uz Austrumu jūru un otra puse uz Rietumu jūru – gan ziemu, gan vasaru. Kungs būs ķēniņš visai zemei, tajā dienā Kungs būs viens un viņa vārds būs Vienīgais! Visa zeme vērtīsies klajumā – no Gebas līdz Rimmonai, kas dienvidos Jeruzālemei, tikai tā paliks pakalnā, no Benjamīna vārtiem līdz tai vietai, kur agrākie vārti, tad līdz Stūra vārtiem, un no Hananēla vārtiem līdz ķēniņa vīnspaidam. To atkal apdzīvos, tur vairs nebūs nīcības lāsta, un Jeruzāleme mājos droši.</p><p class='paragr'>Šāda būs sērga, ar ko Kungs sitīs visas tautas, kas karojušas pret Jeruzālemi, – tiem pūs miesa, kamēr vien tie stāvēs uz kājām, acis tiem dobumos pūs, un pūs arī mēle mutē! Tā būs todien – to vidū Kungs izraisīs lielu apjukumu: tie ķersies viens otram klāt, viens pret otru cels roku! Arī Jūda karos Jeruzālemē, tur savāks labumus no visām tautām, kas apkārt, – zeltu, sudrabu un daudz drānu! Tāda pati sērga ķers zirgus, vēršus, kamieļus, ēzeļus un visus lopus, kas bijuši viņu nometnēs!</p><p class='paragr'>Tad visi, kas atlikuši no tautām, kas nāca pret Jeruzālemi, katru gadu dosies zemoties Ķēniņam, Pulku Kungam, un svinēt Būdiņu svētkus! Kura no zemes dzimtām neies uz Jeruzālemi zemoties Ķēniņam, Pulku Kungam, tai lietus nelīs! Un, ja Ēģiptes dzimta neies turp, tiem palu nebūs, – viņus ķers tā pati sērga, ar ko Kungs sita tautas, kas negāja svinēt Būdiņu svētkus. Tāds būs sods par grēkiem Ēģiptei un sods par grēkiem visām tautām, kas neies svinēt Būdiņu svētkus. Todien uz zirgu zvārguļiem būs rakstīts: “Svēts Kungam!” Un katli Kunga namā būs kā kausi altāra priekšā. Visi katli Jeruzālemē un Jūdā būs svēti Pulku Kungam – tad ikviens, kas upurēs, varēs ņemt un tajos vārīt. Todien Pulku Kunga namā vairs nebūs neviena tirgotāja!</p>",
+					"atbildesReference":"Zah 14, 8a; 13, 1; Jņ 19, 34",
+					"vers1": "Tajā dienā no Jeruzalemes plūdīs dzīvības ūdeņi, un Dāvida namam atvērsies avots.",
+					"resp": "Lai nomazgātu grēkus un nešķīstību.",
+					"vers2": "Viens no kareivjiem ar šķēpu pārdūra Jēzus sānu, un tūlīt iztecēja asinis un ūdens."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Akvīnas Toma, priestera, apcerēm",
+					"lasijumaRef": "(Coll. super Credo in Deum: Opuscula theologica 2, Taurini 1954, pp. 216-217)" + ai(),
+					"lasijumsNos": "Es būšu sātināts, kad atklāsies Tava godība",
+					"lasijumstext": "<p class='paragr'><Ir atbilstoši, ka visu mūsu ilgu galamērķis, proti, mūžīgā dzīve, ir arī ticības apliecības noslēgums, kurā sacīts: „Mūžīgajai dzīvei. Āmen.”</p><p class='paragr'>Pirmais, kas jāzina par mūžīgo dzīvi, ir tas, ka cilvēks tajā tiek vienots ar Dievu. Jo Dievs pats ir visu mūsu pūliņu atalgojums un galamērķis. „Es esmu tavs aizstāvis un tava neizmērojami lielā atlīdzība.” Šī vienotība pastāv pilnīgā Dieva skatīšanā: „Tagad mēs redzam kā spogulī, mīklaini, bet tad – vaigu vaigā.”</p><p class='paragr'>Tā izpaužas arī pilnīgā Dieva slavēšanā, kā sacījis pravietis: „Tur būs līksmība un prieks, pateicība un slavas dziesmas.”</p><p class='paragr'>Tā pastāv arī pilnīgā ilgu piepildījumā, jo tur ikviens svētlaimīgais saņems vairāk, nekā ir vēlējies vai cerējis. Iemesls tam ir tas, ka šajā dzīvē neviens nespēj pilnībā piepildīt savas ilgas un neviena radīta lieta nespēj apmierināt cilvēka vēlmes. Vienīgi Dievs spēj tās piepildīt, jo Viņš bezgalīgi pārsniedz visu radīto. Tāpēc cilvēks nevar rast mieru nekur citur kā vien Dievā. Kā saka Augustīns: „Tu mūs esi radījis sev, Kungs, un mūsu sirds ir nemierīga, kamēr tā neatdusas Tevī.”</p><p class='paragr'>Tā kā svētie debesu tēvijā pilnībā iemantos Dievu, ir skaidrs, ka viņu ilgas būs piepildītas un viņu godība pārsniegs visas cerības. Tāpēc Kungs saka: „Ieej sava Kunga priekā.” Augustīns piebilst: „Ne viss prieks ienāks tajos, kas priecājas, bet tie, kas priecājas, visā pilnībā ieies priekā.” Un vēl ir sacīts: „Es būšu sātināts, kad atklāsies Tava godība” Un citviet: „Viņš piepilda tavas ilgas ar labumiem.”</p><p class='paragr'>Viss, kas spēj iepriecināt, tur būs pārpilnībā. Ja cilvēks ilgojas pēc prieka, tur viņš atradīs visaugstāko un vispilnīgāko līksmību, jo tās avots ir visaugstākais labums – pats Dievs. Tāpēc ir sacīts: „Pie Tavas labās rokas ir mūžīga līksmība.”</p><p class='paragr'>Mūžīgā dzīve pastāv arī visu svētlaimīgo priecīgajā sadraudzībā, un šī sadraudzība būs vislielākās līksmības avots, jo ikviens kopā ar visiem svētlaimīgajiem baudīs visus labumus. Ikviens mīlēs otru kā sevi pašu un tāpēc priecāsies par otra labumu tāpat kā par savējo. Tādējādi katra cilvēka līksmība un prieks pieaugs līdz ar visu pārējo prieku.</p>",
+					"atbildesReference":"Ps 17 (16), 15; 1 Kor 13, 12b",
+					"vers1": "Es taisnībā skatīšu Tavu vaigu, Kungs.",
+					"resp": "Pamodies, mielošos raugoties Tevī.",
+					"vers2": "Tagad es iepazīstu daļēji, bet tad iepazīšu tā, kā pats esmu iepazīsts."
 				}
 			}
 		},
 		34: {
-			0:{
-				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				}
+			0:{//REX
 			},
 			1:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "Svētā apustuļa Pētera 2.vēstules sākums",
+					"lasijumaRef": "1, 1-11",
+					"lasijumsNos": "Pamudinājums iet pestīšanas ceļu",
+					"lasijumstext": "<p class='paragr'>Sīmanis Pēteris, Jēzus Kristus kalps un apustulis, tiem, kas mūsu Dieva un Glābēja, Jēzus Kristus, taisnīgumā ir ieguvuši tikpat vērtīgu ticību kā mēs, lai žēlastība un miers jums pārpilnībā Dieva un mūsu Kunga Jēzus Kristus atzīšanā!</p><p class='paragr'>Viņa dievišķais spēks mums ir dāvinājis visu mūsu dzīvībai un dievbijībai vajadzīgo caur to, ka esam iepazinuši viņu, kas mūs ir aicinājis ar savu godību un labestību, tālab mums ir dāvāti dārgi un diženi apsolījumi, lai jūs kļūtu dievišķās dabas līdzdalībnieki, izbēguši no iznīcības, kas ir pasaulē kārību dēļ. Tādēļ pielieciet pūles, lai jūs ticību vienotu ar tikumu, tikumu ar atziņu, atziņu ar savaldību, savaldību ar izturību, izturību ar dievbijību, dievbijību ar brāļu mīlestību, brāļu mīlestību ar dievišķo mīlestību. Ja tas viss jums ir un vēl pieaug, tas neļaus jums kļūt bezdarbīgiem vai neauglīgiem mūsu Kunga Jēzus Kristus atziņā. Bet, ja kādam tā nav, tas ir akls, jo savā tuvredzībā ir aizmirsis šķīstīšanu no senajiem grēkiem. Tādēļ, brāļi, centieties nostiprināt savu aicinājumu un izredzētību; tā darīdami, jūs nekad neklupsiet. Jums plaši būs atvērta ieeja mūsu Kunga un Glābēja, Jēzus Kristus, mūžības Valstībā.</p>",
+					"atbildesReference":"sal. 2 Pēt 1, 3b.4; Gal 3, 27",
+					"vers1": "Kungs jūs aicināja ar savu godību un spēku, ar kuriem jums tika doti dārgi un ļoti lieli apsolījumi.",
+					"resp": "Lai jūs kļūtu dievišķās dabas līdzdalībnieki.",
+					"vers2": "Jo visi, kas esat kristīti, jūs esat ietērpušies Kristū."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Leona Lielā, pāvesta, sprediķiem",
+					"lasijumaRef": "(Serm. 92, 1.2.3: PL 54, 454-455)" + ai(),
+					"lasijumsNos": "Kāds darbs, tāda alga",
+					"lasijumstext": "<p class='paragr'>Kungs saka: „Ja jūsu taisnība nebūs lielāka par rakstu mācītāju un farizeju taisnību, jūs neieiesiet Debesu valstībā.” Bet kā gan taisnība var būt lielāka, ja „žēlsirdība netriumfē pār tiesu”? Un kas gan var būt taisnīgāk un cienīgāk par to, ka radība, kas radīta pēc Dieva attēla un līdzības, atdarina savu Radītāju, kurš ticīgo atjaunošanu un svētdarīšanu ir saistījis ar grēku piedošanu, lai, atceļot bargu sodu un izbeidzot visas ciešanas, vainīgais atgūtu nevainību un grēku beigas kļūtu par tikumu sākumu?</p><p class='paragr'>Tieši tā kristiešu taisnība var pārsniegt rakstu mācītāju un farizeju taisnību, nevis atceļot Likumu, bet atmetot tā miesīgo izpratni. Tāpēc Kungs, mācīdams saviem mācekļiem, kā gavēt, saka: „Kad jūs gavējat, neesiet drūmi kā liekuļi. Viņi izķēmo savas sejas, lai cilvēki redzētu, ka viņi gavē. Patiesi es jums saku: viņi jau ir saņēmuši savu algu.” Kādu algu, ja ne cilvēku uzslavu? Tieši vēlēšanās to iegūt bieži liek izlikties par taisnīgu, un tur, kur vairs nerūpējas par sirdsapziņu, tiek lolota maldīga slava. Tā netaisnība, kuru atmasko jau pati tās slēpšana, priecājas par melos balstītu labo slavu.</p><p class='paragr'>Tam, kurš mīl Dievu, pietiek ar to, ka viņš patīk Tam, kuru mīl, jo nav jāmeklē lielāks atalgojums par pašu mīlestību. Jo mīlestība ir no Dieva, un pats Dievs ir mīlestība. Dievbijīga un šķīsta dvēsele tik ļoti priecājas, būdama Viņa piepildīta, ka nevēlas meklēt prieku nekur citur kā vien Viņā. Patiesi ir Kunga vārdi: „Kur ir tava manta, tur būs arī tava sirds.” Bet kas gan ir cilvēka manta, ja ne viņa darba augļu un pūliņu krājums? Jo „ko cilvēks sēj, to viņš arī pļaus,” un kāds katra darbs, tāds arī ieguvums. Tur, kur cilvēks cer rast prieku un baudījumu, piesaistās arī viņa sirds. Taču, tā kā ir dažādi bagātības veidi un prieku sniedz dažādas lietas, ikviena cilvēka manta ir tā, pēc kā tiecas viņa sirds. Ja šīs tieksmes ir vērstas uz zemes labumiem, tad to iegūšana cilvēku nedara laimīgu, bet gan nožēlojamu.</p><p class='paragr'>Savukārt tie, kas savas domas vērš uz to, kas augšā, nevis uz to, kas virs zemes, un tiecas nevis pēc iznīcīgā, bet pēc mūžīgā, neiznīcīgās bagātības glabā Viņā, par kuru pravietis saka: „Ir atnācis mūsu dārgums un pestīšana – gudrība, mācība un dievbijība no Kunga: šie ir taisnīguma dārgumi.” Ar tiem, Dieva žēlastībai palīdzot, pat zemes labumi tiek pārvērsti debesu bagātībās, jo daudzi cilvēki savu taisnīgi mantoto vai citādi iegūto bagātību izmanto dievbijības darbiem. Izdalīdami nabagu uzturēšanai to, kas viņiem paliek pāri, viņi sakrāj sev neiznīcīgas bagātības, lai tas, ko viņi atdevuši žēlsirdības dāvanās, nekad nevarētu iet zudumā. Un viņu sirds patiesi ir tur, kur atrodas viņu manta, jo vislielākā laime ir izmantot šādas bagātības tā, lai tās vairotos, nebaidoties, ka tās varētu izsīkt.</p>",
+					"atbildesReference":"Gal 6, 9-10a.7b",
+					"vers1": "Nepagursim, labu darīdami, jo savā laikā mēs nepagurdami arī pļausim.",
+					"resp": "Tātad, darīsim labu, kamēr mums ir laiks.",
+					"vers2": "Ko cilvēks sēj, to viņš arī pļaus."
 				}
 			},
 			2:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā apustuļa Pētera otrās vēstules",
+					"lasijumaRef": "1, 12-21",
+					"lasijumsNos": "Apustuļu un praviešu liecība",
+					"lasijumstext": "<p class='paragr'>Mīļotie, es vienmēr jums atgādināšu šīs lietas, kaut arī jūs tās zināt un šajā patiesībā esat stipri, jo, kamēr vien esmu šajā miesas mājoklī, es uzskatu, ka ir taisnīgi ar atgādinājumiem jūs turēt nomodā; jo es zinu, ka drīz man šis mājoklis ir jānoliek, kā arī mūsu Kungs Jēzus Kristus man to ir atklājis. Es centīšos arī, lai pēc manas aiziešanas jūs vienmēr šīs lietas atcerētos.</p><p class='paragr'>Nevis sagudrotiem stāstiem sekodami, bet kā viņa varenības aculiecinieki mēs jums atklājām mūsu Kunga Jēzus Kristus spēku un atnākšanu. Jo, kad viņš no Dieva Tēva saņēma godu un slavu, atskanēja balss no varenās godības, vēstīdama viņam: šis ir mans mīļotais Dēls, uz ko man labs prāts. Šo balsi mēs dzirdējām no debesīm atskanam, kad kopā ar viņu bijām uz svētā kalna. Turklāt mums ir praviešu vārds, kas ir vēl stiprāks, un jūs darāt labi, tam pievēršoties kā degošai lāpai krēslainā vietā, līdz kamēr uzausīs diena un rīta zvaigzne uzlēks jūsu sirdīs. Vispirms jums jāsaprot, ka neviens Rakstu pravietojums nav patvaļīgi skaidrojams, jo ne jau pēc cilvēka gribas pravietojumi tika pasludināti, bet tos runāja Svētā gara vadīti Dieva cilvēki.</p>",
+					"atbildesReference":"Jņ 1, 14; 2 Pēt 1, 16b.18b",
+					"vers1": "Vārds ir tapis miesa un dzīvojis starp mums.",
+					"resp": "Mēs redzējām Viņa godību, viendzimušā godību, kas ir no Tēva.",
+					"vers2": "Mēs esam kļuvuši par Viņa diženuma aculieciniekiem, kad kopā ar Viņu bijām uz svētā kalna."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Augustīna, bīskapa, traktāta par Jāņa evaņģēliju",
+					"lasijumaRef": "(Tract. 35, 8-9: CCL 36, 321-323)" + ai('no latīņu val.'),
+					"lasijumsNos": "Tu nonāksi pie avota un ieraudzīsi pašu Gaismu",
+					"lasijumstext": "<p class='paragr'>Mēs, kristieši, salīdzinājumā ar neticīgajiem jau esam gaisma, kā saka apustulis: „Reiz jūs bijāt tumsa, bet tagad esat gaisma Kungā. Dzīvojiet kā gaismas bērni.” Un citviet viņš saka: „Nakts ir pagājusi, diena ir tuvu. Tāpēc atmetīsim tumsības darbus un ietērpsimies gaismas bruņās. Dzīvosim cienīgi kā dienā.”</p><p class='paragr'>Tomēr salīdzinājumā ar to gaismu, pie kuras mēs nonāksim, pat diena, kurā tagad dzīvojam, vēl ir nakts. Ieklausieties apustulī Pēterī. Viņš stāsta, ka Kungam Kristum atskanēja balss no varenās godības: „Tu esi mans mīļotais Dēls, kas man labpatīk.” „Šo balsi,” viņš saka, „mēs dzirdējām nākam no debesīm, kad bijām kopā ar Viņu svētajā kalnā.” Bet, tā kā mēs tur nebijām un šo balsi no debesīm nedzirdējām, Pēteris mums saka: „Mums ir arī vēl drošāks pravietiskais vārds, un jūs labi darāt, to ievērodami kā gaismekli, kas spīd tumšā vietā, līdz uzausīs diena un jūsu sirdīs uzlēks rīta zvaigzne.”</p><p class='paragr'>Kad mūsu Kungs Jēzus Kristus atnāks un, kā saka arī apustulis Pāvils, izgaismos tumsībā apslēpto un atklās siržu nodomus, lai ikviens saņemtu uzslavu no Dieva, tad, pienākot šai dienai, gaismekļi vairs nebūs vajadzīgi. Mums vairs nelasīs praviešus, netiks atvērta apustuļa grāmata, mums nevajadzēs Jāņa liecības un pat pats Evaņģēlijs vairs nebūs vajadzīgs. Tādēļ visi Svētie Raksti, kas šīs pasaules naktī mums bija kā iedegti gaismekļi, lai mēs nepaliktu tumsā, tiks nolikti malā.</p><p class='paragr'>Kad visi šie palīglīdzekļi būs nolikti malā, jo mums vairs nebūs vajadzīga to gaisma, un paši Dieva vīri, ar kuru starpniecību tie mums tika doti, kopā ar mums skatīs šo patieso un spožo Gaismu, ko tad mēs redzēsim? Ar ko tiks barots mūsu prāts? Kas iepriecinās mūsu skatienu? No kurienes nāks tas prieks, ko acs nav redzējusi, auss nav dzirdējusi un kas cilvēka sirdī nav nācis? Ko mēs redzēsim?</p><p class='paragr'>Lūdzu jūs, mīliet kopā ar mani, ticībā skrieniet kopā ar mani. Ilgosimies pēc debesu tēvijas, tieksimies pēc mūsu debesu mājām un apzināsimies, ka šeit esam svešinieki. Ko tad mēs redzēsim? Lai mums atbild Evaņģēlijs: „Iesākumā bija Vārds, un Vārds bija pie Dieva, un Vārds bija Dievs.” Tu nonāksi pie avota, no kura rasa tevi jau ir apslacījusi. Tu ieraudzīsi pašu Gaismu, no kuras stars pa līkumotiem un netiešiem ceļiem ir sasniedzis tavu aptumšoto sirdi. Tu ieraudzīsi šo Gaismu visā tās skaidrībā, un tieši šīs Gaismas skatīšanai un tās spožuma izturēšanai tu tagad tiec šķīstīts. Vismīļie, pats Jānis saka: „Mēs esam Dieva bērni, un vēl nav atklājies, kas mēs būsim. Bet mēs zinām, ka tad, kad Viņš atklāsies, mēs būsim Viņam līdzīgi, jo redzēsim Viņu tādu, kāds Viņš ir.”</p><p class='paragr'>Es jūtu, ka jūsu sirdis kopā ar mani paceļas pretī debesu lietām, taču iznīcīgā miesa apgrūtina dvēseli un zemes mājoklis nomāc prātu, kas nodarbināts ar daudzām domām. Tagad es nolikšu šo grāmatu, un arī jūs katrs dosieties uz savām mājām. Labi mums bija kopīgajā gaismā, labi bija priecāties un līksmot. Bet, kad šķirsimies cits no cita, neatkāpsimies no Viņa.</p>",
+					"atbildesReference":"Atkl 22, 5.4",
+					"vers1": "Nakts vairs nebūs, un viņiem vairs nebūs vajadzīga lāpas gaisma, nedz saules gaisma.",
+					"resp": "Jo Kungs Dievs tos apgaismos, un viņi valdīs uz mūžu mūžiem.",
+					"vers2": "Viņi redzēs Viņa vaigu, un Viņa vārds būs uz viņu pierēm."
 				}
 			},
 			3:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā apustuļa Pētera otrās vēstules",
+					"lasijumaRef": "2, 1-9",
+					"lasijumsNos": "Viltus mācītāji",
+					"lasijumstext": "<p class='paragr'>Mīļotie, arī viltus pravieši ir bijuši Dieva tautā, un tāpat arī starp jums būs viltus skolotāji, kas nemanāmi aizsāks postošus novirzienus, kas ved pazušanā, un noliegs Valdnieku, kas viņus ir izpircis. Tā viņi tuvinās sev drīzu pazušanu. Daudzi sekos viņu izlaidībai, un viņu dēļ patiesības ceļš tiks zaimots; alkatības dzīti, ar viltīgām runām viņi jūs izmantos savā labā; sods viņus kopš senlaikiem jau gaida, un viņu pazušana nesnauž.</p><p class='paragr'>Jo Dievs pat eņģeļus, kad tie apgrēkojās, nesaudzēja, bet, tumsas važās ieslēgtus, nogrūda tos bezdibenī – līdz tiesas dienai. Viņš nesaudzēja arī seno pasauli, un, kad viņš uzsūtīja plūdus šai bezdievju pasaulei, viņš pasargāja tikai taisnības sludinātāju Noasu un vēl septiņus citus. Tāpat viņš sodīja pilsētas Sodomu un Gomoru, pārvēršot tās pelnos, ar to parādīdams, kas nākamībā sagaida bezdievjus. Viņš atbrīvoja arī taisno Latu, ko bija nomākusi dzīve izlaidīgo bezdievju vidū; dienu no dienas mītot starp tiem, viņa taisnā dvēsele mocījās, skatīdamās un klausīdamās viņu negantos darbus. Kungs zina, kā izglābt no kārdinājuma dievbijīgos un kā netaisnos pataupīt līdz tiesas dienai, lai sodītu.</p>",
+					"atbildesReference":"Mt 7, 15; 24, 11.24",
+					"vers1": "Sargieties no viltus praviešiem, kas nāk pie jums avju drēbēs.",
+					"resp": "Bet iekšienē tie ir plēsīgi vilki.",
+					"vers2": "Celsies daudzi viltus pravieši un rādīs zīmes, un daudzus ievedīs maldos."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No homīlijām, kas tiek piedēvētas svētajam bīskapam Makārijam",
+					"lasijumaRef": "(Hom. 28: PG 34, 710-711)" + ai(),
+					"lasijumsNos": "Bēdas dvēselei, ja tajā nemājo Kristus!",
+					"lasijumstext": "<p class='paragr'>Kā reiz Dievs, sadusmojies uz jūdiem, nodeva Jeruzalemi ienaidniekiem par apsmieklu un pār viņiem sāka valdīt tie, kas viņus ienīda, un tur vairs nebija ne svētku, ne upurēšanas, tāpat Viņš, sadusmojies uz dvēseli par Viņa baušļa pārkāpšanu, nodeva to ienaidniekiem, kuri, to pavedinājuši, pilnīgi izkropļoja.</p><p class='paragr'>Un, kā māja, kurā vairs nedzīvo saimnieks, ieslīgst tumsā, kļūst par kauna un nicinājuma vietu un piepildās ar netīrumiem un mēsliem, tāpat arī dvēsele, kuru atstājis tās Kungs, kas tajā līksmoja kopā ar eņģeļiem, piepildās ar grēka tumsu, apkaunojošām kaislībām un visāda veida negodu.</p><p class='paragr'>Bēdas ceļam, pa kuru neviens nestaigā un kurā nav dzirdama cilvēka balss! Jo tas kļūst par meža zvēru midzeni. Bēdas dvēselei, ja tajā nestaigā Kungs un ar savu balsi nepadzen no tās ļaunos garus kā plēsīgus zvērus! Bēdas mājai, kurā nedzīvo saimnieks! Bēdas zemei, ja tai nav zemkopja, kas to apstrādātu! Bēdas kuģim, kas palicis bez stūrmaņa, jo tas iet bojā, jūras viļņu un vētras mētāts! Bēdas dvēselei, kurā nav patiesā Stūrmaņa Kristus! Jo tā, atrazdamās skarbajā tumsības jūrā, kaislību viļņu dauzīta un ļauno garu kā ziemas vētras mētāta, galu galā iet bojā.</p><p class='paragr'>Bēdas dvēselei, ja tai nav Kristus, kas to rūpīgi apstrādātu, lai tā varētu nest labus Gara augļus! Jo tā, pamesta novārtā un aizaugusi ar ērkšķiem un dadžiem, augļu vietā nes tikai to, kas nolemts ugunij, un pati tiek sadedzināta. Bēdas dvēselei, ja tajā nemājo tās Kungs Kristus! Jo tā, būdama pamesta un pilna kaislību smakas, kļūst par visu netikumu mājvietu.</p><p class='paragr'>Kā zemkopim, kas gatavojas apstrādāt zemi, jāņem šim darbam piemēroti darbarīki un apģērbs, tāpat Kristus, debesu Ķēniņš un patiesais Zemkopis, nākdams pie grēku izpostītās cilvēces, pieņēma miesu un, nesdams krustu kā darbarīku, apstrādāja pamesto dvēseli. Viņš izrāva no tās ļauno garu ērkšķus un dadžus, izravēja grēka nezāles un ugunī sadedzināja visu tās grēku zāli. Tā apstrādājis dvēseli ar krusta koku, Viņš tajā iestādīja visskaistāko Gara dārzu, kas Dievam kā savam Kungam nes visdažādākos saldos un patīkamos augļus.</p>",
+					"atbildesReference":"Jņ 15, 1.5a.9a",
+					"vers1": "Es esmu īstais vīnakoks, bet jūs – atvases.",
+					"resp": "Kas paliek manī un Es viņā, tas nes daudz augļu.",
+					"vers2": "Kā Tēvs mani ir mīlējis, tā Es jūs esmu iemīlējis."
 				}
 			},
 			4:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā apustuļa Pētera otrās vēstules",
+					"lasijumaRef": "2, 9-22",
+					"lasijumsNos": "Grēcinieku nosodījums",
+					"lasijumstext": "<p class='paragr'>Mīļotie, Kungs zina, kā izglābt no kārdinājuma dievbijīgos un kā netaisnos pataupīt līdz tiesas dienai, lai sodītu, un vēl vairāk tos, kas dzenas pēc nešķīstām miesas kārībām un ikvienu varu nonicina.</p><p class='paragr'>Augstprātīgie pārgalvji – viņi nebīstas zaimot tos, kam pienākas godība, – pat eņģeļi, kas spēkā un varā ir pārāki, Kunga priekšā nenosoda tos ar zaimojošu spriedumu. Bet tie ir kā nesaprātīgi lopi, pēc dabas dzimuši, lai tiktu satverti un iznīcināti, tie nezina, kādēļ tie zaimo; iznīcinādami viņi arī paši tiks iznīcināti, jo tie pelnījuši algu par savu nelietību. Baudkāres dzīti, tie uzdzīvo gaišā dienas laikā, viņi apgānās un ir nešķīsti, un, savos maldos paliekot, dzīro kopā ar jums. Viņu acis ir laulības pārkāpšanas pilnas un nemitīgi tiecas grēkot; viņi aizvilina nepastāvīgas dvēseles; viņu sirdis ir vingrinātas alkatībā; viņi ir lāsta bērni, kas ir aizmaldījušies, pametuši taisno ceļu un sākuši iet Bileāma, Beora dēla, ceļu, kas iekāroja saņemt algu par nelietībām. Viņa pārkāpums tika atmaskots, kad bezvalodas jūga lops, ierunādamies cilvēka balsī, stājās pretī šā pravieša neprātam. Viņi ir kā avoti bez ūdens un vētras dzīti miglas mākoņi, viņus gaida dziļa tumsība. Tukši lielīdamies, viņi aizvilina miesas iekāres izlaidībā arī tos, kuri tik tikko izbēguši no tiem, kas dzīvo maldos. Viņi sola tiem brīvību, bet paši ir iznīcības vergi, un tas, kas kādam zaudējis, kļūst tam par vergu.</p><p class='paragr'>Ja tie, zinādami mūsu Kungu un Glābēju, Jēzu Kristu, ir izbēguši no pasaules sārņiem, bet atkal sapinušies tajos ieslīgst, tad viņu stāvoklis ir sliktāks nekā sākumā. Tiem būtu bijis labāk neiepazīt taisnības ceļu nekā iepazīt un novērsties no tiem uzticētā svētā baušļa. Ar viņiem ir noticis, kā teikts patiesajā sakāmvārdā: suns skrien atpakaļ pie saviem vēmekļiem; nomazgāta cūka – lai vārtītos dubļos.</p>",
+					"atbildesReference":"Flp 4, 8a.9b; 1 Kor 16, 13",
+					"vers1": "Visu, kas vien ir patiess, kas ir godājams, kas taisnīgs, to paturiet prātā.",
+					"resp": "Dariet to, un miera Dievs būs ar jums.",
+					"vers2": "Esiet modri, pastāviet ticībā, rīkojieties vīrišķīgi, esiet stipri."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Jāņa Hrizostoma, bīskapa, homīlijām par Mateja evaņģēliju",
+					"lasijumaRef": "(Hom. 33, 1.2: PG 57, 389-390)",
+					"lasijumsNos": "Ja esam avis, mēs uzvaram; ja vilki – tiekam uzvarēti",
+					"lasijumstext": "<p class='paragr'>Kamēr esam avis, mēs uzvaram un gūstam virsroku, pat ja mūs ielenktu neskaitāmi vilki. Bet, ja kļūstam par vilkiem, mēs tiekam uzvarēti, jo zaudējam Gana palīdzību. Viņš taču gana nevis vilkus, bet avis. Tad Viņš tevi atstāj un aiziet, jo tu neļauj Viņam atklāt savu spēku.</p><p class='paragr'>Viņa vārdi nozīmē sekojošo: „Nebīstieties, ka, sūtīdams jūs vilku vidū, es jums pavēlu būt kā avīm un baložiem. Es varētu rīkoties arī citādi un sūtīt jūs tā, lai jūs neciestu nekādu ļaunumu, lai jūs nebūtu kā avis vilku varā, bet kļūtu vēl briesmīgāki par lauvām. Tomēr ir pareizi, ka notiek tā, jo tas gan jums piešķir lielāku godu, gan pasludina manu varenību.” To pašu Viņš sacīja arī Pāvilam: „Pietiek tev ar manu žēlastību, jo mans spēks nespēkā kļūst pilnīgs.” Tātad es jūs tā esmu nolēmis sūtīt. Jo, sacīdams: „Es jūs sūtu kā avis,” Viņš liek saprast: „Tāpēc nezaudējiet drosmi, jo es zinu, patiesi zinu, ka šādi jūs būsiet visiem neuzvarami.”</p><p class='paragr'>Pēc tam, lai arī paši mācekļi kaut ko darītu un nešķistu, ka viss nāk tikai no žēlastības un ka viņi bez iemesla saņem uzvaras vainagu, Viņš saka: „Tāpēc esiet gudri kā čūskas un vienkārši kā baloži!” Bet ko gan, viņi jautā, mūsu gudrība spēs tik daudzās briesmās? Kā gan mēs varēsim būt gudri, kad mūs mētās tik daudzi viļņi? Lai cik gudra būtu avs, ko gan tā spēs paveikt, atrazdamās starp vilkiem, turklāt tik lielā skaitā? Lai cik vienkāršs būtu balodis, ko gan viņam tas līdzēs, ja tam uzbrūk tik daudzi vanagi? Šiem nesaprātīgajiem dzīvniekiem tas, protams, neko nelīdzēs, bet jums gan ļoti palīdzēs.</p><p class='paragr'>Taču aplūkosim, kādu gudrību Viņš šeit prasa. „Čūskas gudrību,” Viņš saka. Kā čūska ir gatava atdot visu un, pat ja tās miesa būtu jāsacērt gabalos, īpaši nepretojas, lai tikai saglabātu galvu, tāpat arī tu, Viņš saka, atdod visu, izņemot ticību: naudu, miesu, pat pašu dzīvību. Jo ticība ir galva un sakne. Ja to saglabāsi, tad, pat visu zaudējis, vēlāk visu atgūsi ar uzviju. Tāpēc Viņš pavēlēja būt ne tikai vienkāršiem vai tikai gudriem, bet apvienoja abas šīs īpašības, lai tās kļūtu par patiesu tikumu. Viņš norādīja uz čūskas gudrību, lai tu nesaņemtu nāvējošus ievainojumus, un uz baloža vienkāršību, lai tu neatriebtos tiem, kas tevi aizvaino, un neatmaksātu ar atriebību tiem, kas tev izliek slazdus. Jo gudrība neko nedod, ja tai nepievienojas šī vienkāršība.</p><p class='paragr'>Lai neviens nedomā, ka šos norādījumus nav iespējams izpildīt. Jo Viņš labāk par visiem citiem pazīst lietu dabu un zina, ka niknumu nevar apslāpēt ar niknumu, bet gan ar lēnprātību.</p>",
+					"atbildesReference":"Mt 10, 16; Jņ 12, 36a",
+					"vers1": "Lūk, es jūs sūtu kā avis vilku vidū, saka Kungs.",
+					"resp": "Tāpēc esiet gudri kā čūskas un vienkārši kā baloži.",
+					"vers2": "Kamēr jums ir gaisma, ticiet gaismai, lai jūs kļūtu par gaismas bērniem."
 				}
 			},
 			5:{
 				1 : {
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā apustuļa Pētera 2.vēstules",
+					"lasijumaRef": "3, 1-18",
+					"lasijumsNos": "Pamudinājums gaidīt Kunga atnākšanu",
+					"lasijumstext": "<p class='paragr'>Mīļotie, es rakstu jums jau otro vēstuli, abās ar atgādinājumiem turēt nomodā jūsu skaidro prātu, lai jūs atceraties sen sacītos svēto praviešu vārdus un Kunga un Glābēja bausli, ko jums nodeva jūsu apustuļi. Vispirms saprotiet to, ka pēdējās dienās nāks tādi, kas dzīvo savās iekārēs un, ņirdzīgi ņirgādamies, teiks: kur paliek apsolījums par viņa atnākšanu? Kopš sentēvi ir aizmiguši mierā, viss paliek tāpat kā no radības iesākuma. – Tiem paliek apslēpts, ka Dieva vārda spēkā debesis pastāv jau kopš senatnes, bet zeme izveidota no ūdens un caur ūdeni. Tāpēc arī pasaule reiz plūdos gāja bojā, bet tagadējās debesis un zemi tas pats vārds saglabā ugunij un uztur bezdievīgo cilvēku pazudināšanai tiesas dienā.</p><p class='paragr'>Lai jums, brāļi, nepaliek apslēpts tas, ka Kungam viena diena ir kā tūkstoš gadu un tūkstoš gadu kā viena diena. Kungs nevilcina savu apsolījumu, kā daži domā, bet pacietīgi gaida uz mums, jo viņš negrib, ka kādi ietu pazušanā, bet grib, ka visi grēku nožēlā atgriežas. Kunga diena nāks kā zaglis, tanī debesis ar lielu rēkoņu izgaisīs, pasaules pirmspēki degdami izjuks, un zeme un visi tās darbi nebūs atrodami.</p><p class='paragr'>Ja reiz viss tā ies bojā, kādiem gan jums vajadzētu būt svētā dzīvošanā un dievbijībā, gaidot un steidzinot Dieva dienas atnākšanu, kad debesis ugunīs izjuks un pasaules elementi uguns kvēlē izkusīs. Bet pēc viņa apsolījuma mēs gaidām jaunas debesis un jaunu zemi, kur taisnība mājo.</p><p class='paragr'>Tādēļ, mīļotie, to visu gaidīdami, pūlieties, lai Dievs jūs atrod neaptraipītus, bezvainīgus un miera pilnus! Mūsu Kunga pacietīgo gaidīšanu uz mums uzskatiet par mūsu glābšanu, kā jums jau rakstīja mūsu mīļotais brālis Pāvils pēc viņam dotās gudrības. Kā visās savās vēstulēs, viņš tajā runā par lietām, kas grūti saprotamas un ko nemācītie un svārstīgie sagroza sev par pazušanu, tāpat kā viņi to dara ar pārējiem rakstiem.</p><p class='paragr'>Tad nu jūs, mīļotie, to iepriekš zinādami, sargieties, lai nekrietnie ar maldināšanu jūs neaizvilina sev līdzi un jūs nezaudētu savu stingrību! Audziet mūsu Kunga un Glābēja, Jēzus Kristus, žēlastībā un atziņā! Viņam lai slava tagad un mūžības dienā! Āmen!</p>",
+					"atbildesReference":"Is 65, 17a.18; Atkl 21, 5a",
+					"vers1": "Redzi, Es radu jaunas debesis un jaunu zemi; viņi priecāsies uz mūžiem par to, ko Es radu.",
+					"resp": "Lūk, Es visu daru jaunu.",
+					"vers2": "Es radu Jeruzalemi gavilēm un tās tautu – priekam."
 				},
 				2 : { 
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No svētā Cipriāna, bīskapa un mocekļa, traktāta “Par mirstību”",
+					"lasijumaRef": "(Cap. 18. 24. 26: CSEL 3, 308. 312-314)" + ai("no latīņu val."),
+					"lasijumsNos": "Atmetuši bailes no nāves, domāsim par nemirstību",
+					"lasijumstext": "<p class='paragr'>Mums jāatceras, ka mums jāpilda nevis sava, bet Dieva griba, kā Kungs mums ir pavēlējis ik dienas lūgties. Cik aplami un nepareizi ir tas, ka mēs lūdzam, lai notiek Dieva griba, bet, kad Dievs mūs aicina un sauc prom no šīs pasaules, mēs tūlīt nepakļaujamies Viņa gribai! Mēs pretojamies un spītējam, un gluži kā stūrgalvīgi kalpi ar skumjām un bēdām tiekam vesti Kunga priekšā, aiziedami no šejienes neizbēgamas nepieciešamības spiesti, nevis labprātīgā paklausībā. Un tomēr vēlamies saņemt debesu atalgojumu no Tā, pie kura dodamies negribīgi. Kāpēc tad mēs lūdzam un prasām, lai atnāk Debesu valstība, ja mūs iepriecina zemes gūsts? Kāpēc tik bieži savās lūgšanās lūdzam un prasām, lai ātrāk pienāktu Valstības diena, ja vairāk ilgojamies un vēlamies šeit kalpot velnam nekā valdīt kopā ar Kristu?</p><p class='paragr'>Ja pasaule ienīst kristieti, kāpēc tu mīli to, kas tevi ienīst, un labāk neseko Kristum, kurš tevi ir atpircis un mīl? Jānis savā vēstulē skaļi sauc un mudina mūs nemīlēt pasauli, dzenoties pēc miesīgām kārībām. Viņš saka: „Nemīliet pasauli, nedz to, kas ir pasaulē. Ja kāds mīl pasauli, viņā nav Tēva mīlestības, jo viss, kas ir pasaulē, ir miesas kārība, acu kārība un pasaules lepnība. Pasaule un tās kārības pāriet, bet tas, kurš pilda Dieva gribu, paliek mūžīgi.” Tāpēc, vismīļie brāļi, ar šķīstu prātu, stipru ticību un nesatricināmu tikumu būsim gatavi pildīt visu Dieva gribu. Atmetuši bailes no nāves, domāsim par nemirstību, kas tai seko. Ar savu dzīvi apliecināsim to, kam ticam.</p><p class='paragr'>Vismīļie brāļi, mums jāpatur prātā un bieži jāpārdomā, ka esam atteikušies no pasaules un šeit tikai uz laiku dzīvojam kā viesi un svētceļnieki. Ar prieku sagaidīsim dienu, kas ikvienu aizved uz viņa mājokli, kas mūs aizrauj prom no šejienes, atbrīvo no pasaules valgiem un atved atpakaļ paradīzē un Valstībā. Kurš gan, atrazdamies svešumā, nesteidzas atgriezties tēvzemē? Mēs par savu tēviju uzskatām paradīzi. Tur mūs gaida daudzi mums dārgi cilvēki, pēc mums ilgojas liels pulks vecāku, brāļu un bērnu, kuri jau ir droši par savu pestīšanu, bet vēl raizējas par mūsējo. Cik liels prieks būs gan viņiem, gan mums, kad varēsim cits citu redzēt un apskaut! Kāds prieks valdīs Debesu valstībā, kur vairs nebūs baiļu no nāves, un cik liela un nebeidzama būs mūžīgās dzīves laime!</p><p class='paragr'>Tur ir godības apņemtais apustuļu koris, tur ir gavilējošo praviešu pulks, tur ir neskaitāms mocekļu pulks, kas vainagots par cīņas un ciešanu godību un uzvaru; tur triumfē jaunavas, kuras ar atturības spēku uzvarējušas miesas un ķermeņa kārības; tur atalgojumu saņēmuši žēlsirdīgie, kuri, paēdinot un apdāvinot nabagus, darījuši taisnības darbus un, ievērojot Kunga baušļus, savas zemes bagātības pārvērtuši debesu dārgumos. Pie viņiem, vismīļie brāļi, steigsimies ar dedzīgām ilgām. Lai Dievs redz šīs mūsu domas, lai Kristus uzlūko šo mūsu sirds un ticības apņemšanos, jo tiem, kuru ilgas pēc Viņa būs lielākas, Viņš dāvās arī bagātīgāku savas mīlestības atalgojumu.</p>",
+					"atbildesReference":"Flp 3, 20-21a; Kol 3, 4",
+					"vers1": "Mūsu tēvija ir debesīs, no kurienes mēs arī gaidām Pestītāju, mūsu Kungu Jēzu Kristu.",
+					"resp": "Kas pārveidos mūsu zemīgo miesu līdzīgu savai godības miesai.",
+					"vers2": "Kad parādīsies Kristus, jūsu dzīvība, tad arī jūs līdz ar Viņu parādīsieties godībā."
 				}
 			},
 			6:{
 				1 : {
 					"lasijumstitle": "No svētā apustuļa Jūdas vēstules",
-					"lasijumaRef": "1-8. 12-13. 17-25",
-					"lasijumsNos": "Ļauno nosodīšana (Brīdinājums ļaunajiem) un pamudinājums ticīgajiem",
+					"lasijumaRef": "1-8.12-13.17-25",
+					"lasijumsNos": "Bezdievju nosodījums un pamudinājums ticīgajiem",
 					"lasijumstext": "<p class='paragr'>Jūda, Jēzus Kristus kalps un Jēkaba brālis, visiem aicinātajiem, kas Dievā Tēvā ir mīlēti un saglabāti Jēzū Kristū, – lai žēlsirdība, miers un mīlestība jums ir pārpilnībā!</p><p class='paragr'>Mīļotie, tā kā es ļoti vēlējos rakstīt jums par mūsu kopējo pestīšanu, man bija nepieciešams uzrakstīt jums pamudinājumu neatlaidīgi tiekties pēc ticības, kas reizi par visām reizēm nodota svētajiem. Pie mums ir ielavījušies daži cilvēki, kas jau izsenis ir nolemti tiesai, bezdievji, kas Dieva žēlastību ir apmainījuši pret izlaidību un noliedz vienīgo Valdnieku, mūsu Kungu Jēzu Kristu.</p><p class='paragr'>Es gribu atgādināt jums to, ko jau zināt – ka Kungs izveda Izraēļa tautu no Ēģiptes zemes, bet pēc tam tos, kas neticēja, pazudināja. Arī eņģeļus, kas savu augsto stāvokli nesaglabāja, bet pameta savus mājokļus, viņš ir paturējis lielās dienas tiesai, tumsā un mūžīgās važās ieslēgtus, – tāpat kā Sodomu un Gomoru un citas apkārtējās pilsētas, kas arī kritušas netiklībā un nodevušās pretdabīgām iekārēm. Tās ir palikušas par piemēru soda izciešanai mūžīgā ugunī.</p><p class='paragr'>Tāpat arī šie sapņotāji apgāna miesu, nicina varas un nonievā tos, kas apveltīti ar godību.</p><p class='paragr'>Viņi ir kauna traipi jūsu mīlestības mielastos, bezkaunīgi tos svinot kopā ar jums, viņi gana paši sevi, viņi ir vēju dzīti bezlietus mākoņi, kā koki vēlā rudenī, divtik miruši, bez augļiem un bez saknēm. Viņi ir kā trakojoši viļņi jūrā, un viņu kauns šļācas augšup kā putas, viņi ir kā klīstošas zvaigznes, viņiem Dievs paredzējis visdziļāko tumsu uz mūžiem.</p><p class='paragr'>Bet jūs, mīļotie, atcerieties, ko runāja mūsu Kunga Jēzus Kristus apustuļi. Viņi mēdza jums teikt: pēdējā laikā būs smējēji, kas dzīvos pēc savām bezdievīgajām iegribām. Viņi ir tie, kas rada šķelšanos, pasaulīgi cilvēki, kuriem nav Gara.</p><p class='paragr'>Bet jūs, mīļotie, uzceliet sevi kā namu savas ticības svētumā, un, Svētajā Garā lūgdamies, saglabājiet sevi Dieva mīlestībā un gaidiet mūsu Kunga Jēzus Kristus apžēlošanu uz mūžīgo dzīvību! Esiet žēlīgi pret tiem, kas šaubās. Citus glābiet, izraujiet tos no uguns; par citiem apžēlojieties ar bailēm – pilni riebuma pret viņu miesas aptraipītām drēbēm!</p><p class='paragr'>Bet Viņam, kas jūs spēj pasargāt no klupšanas un nostādīt jūs līksmībā savas godības priekšā bezvainīgus, vienīgajam Dievam, mūsu Glābējam caur mūsu Kungu Jēzu Kristu, – lai ir slava, dižums, vara un varenība pirms laiku laikiem, tagad un mūžu mūžos! Āmen!</p>",
 					"atbildesReference":"Tit 2, 12b-13; Ebr 10, 24",
 					"vers1": "Dzīvosim apdomīgi, taisnīgi un dievbijīgi šajā pasaulē.*",
@@ -6015,25 +6042,18 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"vers2": "Rūpēsimies par to, lai mēs cits citā rosinātu mīlestību un labos darbus.*",
 				},
 				2 : { 
-					"lasijumstitle": "No svētā bīskapa Augustīna sprediķiem",
-					"lasijumaRef": "(Sermo 256, 1. 2. 3: PL 38, 1191-1193)" + ai,
-					"lasijumsNos": "Dziedāsim Alleluja labajam Dievam, kas mūs atbrīvo no ļauna",
-					"lasijumstext": "<p class='paragr'>Dziedāsim Alleluja šeit, kamēr vēl esam noraizējušies, lai varētu to dziedāt tur, kad būsim mierā. Kāpēc mēs šeit esam noraizējušies? Jūs nevēlaties, lai es uztrauktos, un es lasu: Vai cilvēka dzīve virs zemes nav pārbaudījums? Jūs nevēlaties, lai es uztrauktos, bet man ir teikts: Esiet modri un lūdziet Dievu, lai jūs neiekristu kārdinājumā. Jūs nevēlaties, lai es uztrauktos, kad kārdinājumu ir tik daudz, ka pati lūgšana mums saka vārdus: piedod mums mūsu parādus, kā arī mēs piedodam saviem parādniekiem? Katru dienu mēs esam gan lūdzēji, gan parādnieki. Vai jūs vēlaties, lai es būtu mierīgs, kad katru dienu lūdzu piedošanu par saviem grēkiem, palīdzību briesmās? Kad es lūdzu par izdarītajiem grēkiem, es vienmēr piebilstu un piebilstu, par nākotnes briesmām es piebilstu: neieved mūs kārdināšanā. Kā cilvēki var justies ieskauti labestībā, kad viņi kopā ar mani sauc: atbrīvo mūs no ļauna? Un tomēr, brāļi, pat šī ļaunuma ieskauti, dziedāsim “Alleluja” labajam Dievam, kas mūs atpestī no ļauna.</p><p class='paragr'>Dziedāsim “Alleluja” kopā ar citiem arī šeit, briesmu un pārbaudījumu vidū. Apustulis saka: Dievs ir uzticīgs. Viņš neļaus jūs kārdināt pāri tam, ko spējat. Tāpēc dziedāsim “Alleluja” arī virs zemes. Cilvēks joprojām ir vainīgs, bet Dievs ir uzticīgs. Apustulis nesaka: “Dievs neļaus jūs kārdināt,” bet viņš saka: Viņš neļaus jūs kārdināt pāri tam, ko spējat, bet dos izeju, lai jūs varētu izturēt kārdinājumu. Jūs tiksiet kārdināti; bet Dievs jums dos arī izeju, lai, kad jūs tiksiet kārdināti, jūs neietu bojā, lai jūs, tāpat kā podnieka trauks, varētu tikt veidoti ar Dieva vārdu un novesti līdz pilnībai. Bet, kad jūs tiekat kārdināti, domājiet par izeju, jo Dievs ir uzticīgs: Kungs sargās jūsu ienākšanu un iziešanu.</p><p class='paragr'>Kad šī miesa kļūs nemirstīga un neiznīcināma, visi kārdinājumi būs beigušies. Jo miesa ir mirusi, kāda iemesla dēļ tā ir mirusi? Grēka dēļ. Bet gars ir dzīvs; kā dēļ? Taisnības dēļ. Tātad, vai mums jāatstāj mirušais ķermenis? Nē, bet klausieties: ja jūsos mājo Tā Gars, kas Kristu uzmodināja no mirušajiem, tad Tas, kas Kristu Jēzu uzmodināja no mirušajiem, dzīvību dos arī jūsu mirstīgajām miesām. Jo tagad mūsu ķermenis ir zemisks, bet pēc tam tas būs garīgs.</p><p class='paragr'>Ak, cik svētīgi tur dziedāt “Alleluja”! Kāds miers! Nekādu strīdu! Tur nebūs ienaidnieku, neviens draugs neies bojā. Tur [skan] gods Dievam, un šeit [skan] gods Dievam; tikai šeit - uz nemierīgo lūpām, tur - mierīgo; šeit - to, kas tūlīt mirs, tur - to, kas dzīvos mūžīgi; šeit cerībā, tur vīzijā; šeit uz ceļa, tur dzimtenē.</p><p class='paragr'>Tāpēc, brāļi, dziedāsim nevis mieru baudīšanai, bet gan mierināšanai nelaimē. Kā ceļotāji pieraduši dziedāt: dziediet, bet ejiet; atvieglojiet savas bēdas ar dziesmu, neļaujieties slinkumam; dziediet un ejiet. Ko nozīmē iet? Ejiet uz priekšu, gūstiet panākumus. Galu galā, saskaņā ar apustuli, ir arī tādi, kam klājas vēl sliktāk. Ja tu virzies uz priekšu, tad tu virzies uz priekšu; bet gūsti labus panākumus, virzies uz priekšu ar pareizu ticību, virzies uz priekšu ar labu uzvedību; dziedi un ej.</p>",
-					"atbildesReference":"sal. Atkl 21, 21; Tob 13, 17. 18. 11",
-					"vers1": "Tavas ielas, Jeruzaleme, tiks bruģētas ar tīru zeltu, un tevī skanēs prieka dziesma.*",
+					"lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
+					"lasijumaRef": "(Sermo 256, 1. 2. 3: PL 38, 1191-1193)" + ai() ,
+					"lasijumsNos": "Dziedāsim “Alleluja” labajam Dievam, kas mūs atbrīvo no ļauna",
+					"lasijumstext": "Dziedāsim “Alleluja” šeit, vēl raižu pārņemti, lai kādreiz tur varētu dziedāt bez raizēm. Kāpēc mēs šeit raizējamies? Tu nevēlies, lai es raizētos, bet es lasu: „Vai cilvēka dzīve virs zemes nav pārbaudījums?” Tu nevēlies, lai es raizētos, bet man ir sacīts: „Esiet nomodā un lūdzieties, lai jūs neiekristu kārdināšanā.” Tu nevēlies, lai es raizētos, kad kārdinājumu ir tik daudz, ka pati lūgšana mums māca sacīt: „Piedod mums mūsu parādus, kā arī mēs piedodam saviem parādniekiem.” Ik dienas mēs esam lūdzēji, ik dienas – parādnieki. Tu vēlies, lai es būtu mierīgs, kad ik dienas lūdzu piedošanu par grēkiem un palīdzību briesmās? Kad par izdarītajiem grēkiem lūdzos: „Piedod mums mūsu parādus, kā arī mēs piedodam saviem parādniekiem,” nākamo briesmu dēļ tūlīt piebilstu: „Un neieved mūs kārdināšanā.” Kā gan tauta var būt labumā, ja tā kopā ar mani sauc: „Atpestī mūs no ļaunā”? Un tomēr, brāļi, arī šī ļaunuma vidū dziedāsim “Alleluja” labajam Dievam, kas mūs atpestī no ļaunā.</p><p class='paragr'>Arī šeit, briesmu un pārbaudījumu vidū, dziedāsim “Alleluja”. Apustulis saka: „Dievs ir uzticīgs. Viņš neļaus jūs pārbaudīt pāri jūsu spēkiem.” Tāpēc arī šeit dziedāsim “Alleluja”. Cilvēks vēl ir vainīgs, bet Dievs ir uzticīgs. Apustulis nesaka: „Dievs neļaus jūs pārbaudīt”, bet gan: „Viņš neļaus jūs pārbaudīt pāri jūsu spēkiem, bet reizē ar pārbaudījumu dos arī iespēju to izturēt.” Tu esi nonācis pārbaudījumā, bet Dievs tev dos arī izeju, lai tu pārbaudījumā nepazustu, lai tu kā podnieka trauks tiktu veidots ar Dieva vārdu un nostiprināts pārbaudījumā. Bet, nonākot pārbaudījumā, domā arī par izeju, jo Dievs ir uzticīgs: „Kungs sargās tavu ieiešanu un iziešanu.”</p><p class='paragr'>Kad šī miesa kļūs nemirstīga un neiznīcīga, beigsies visi pārbaudījumi, jo „miesa gan ir mirusi.” Kādēļ tā ir mirusi? „Grēka dēļ. Bet gars ir dzīvs.” Kādēļ? „Taisnības dēļ.” Vai tad mēs atstāsim mirušo miesu? Nē, bet klausies: „Ja jūsos mājo Tā Gars, kurš Kristu uzmodināja no mirušajiem, tad Viņš, kas Kristu Jēzu uzmodināja no mirušajiem, atdzīvinās arī jūsu mirstīgās miesas.” Jo tagad mūsu miesa ir dabiska, bet tad tā būs garīga.</p><p class='paragr'>Ak, cik svētlaimīgs būs “Alleluja” tur! Kāda drošība! Nekādu nesaskaņu! Tur nebūs neviena ienaidnieka un neviens draugs neies bojā. Tur skan Dieva slava, un arī šeit skan Dieva slava; bet šeit slavē raižu pārņemtie, tur – tie, kas ir bez raizēm; šeit – tie, kuriem jāmirst, tur – tie, kuri dzīvos mūžīgi; šeit – cerībā, tur – īstenībā; šeit – ceļā, tur – tēvijā.</p><p class='paragr'>Tāpēc, brāļi, dziedāsim nevis tādēļ, lai baudītu atpūtu, bet lai rastu mierinājumu savos pūliņos. Kā mēdz dziedāt ceļinieki: dziedi, bet ej; ar dziedāšanu atvieglo savus pūliņus, neļaujies slinkumam; dziedi un ej! Ko nozīmē – ej? Virzies uz priekšu, pieaudz labajā. Jo, kā saka apustulis, ir arī tādi, kas virzās uz priekšu ļaunumā. Ja tu virzies uz priekšu, tad tu ej; bet pieaudz labajā, pieaudz pareizā ticībā, pieaudz labos tikumos. Dziedi un ej!",
+					"atbildesReference":"sal. Atkl 21, 21; Tob 13, 17.18.11",
+					"vers1": "Tavas ielas, Jeruzaleme, tiks bruģētas ar tīru zeltu, un tevī skanēs prieka dziesma.",
 					"resp": "Un visās tavās ielās visi teiks: “Alleluja!”",
-					"vers2": "Tu spīdēsi ar spožu gaismu, un tautas nāks pie tevis no tālienes.*",
+					"vers2": "Tu spīdēsi ar spožu gaismu, un tautas nāks pie tevis no tālienes.",
 				}
 			}
 		}
 		// visām dienām ir svētdienas lūgšana
-	},
-	"advents" : {
-		ned:{
-			diena:{
-				
-			}
-		}
 	},
 	"gavenis" : {
 		"psalmodijs":{
@@ -9027,6 +9047,37 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"resp": "Jo Tu savā klēpī iznēsāji To, ko debesis nespēja aptvert.",
 					"vers2": "Tu esi svētīta starp sievietēm, un svētīts ir Tavas miesas Auglis."
 				}
+			},
+			"Rex":{
+				"himna": himnaOfficiumKristusKaralis,
+				"ant1": "Kungs mani iecēla par karali Sionā, savā svētajā kalnā, lai es pasludinātu Viņa likumu.",
+				"ps1": "psalms2",
+				"ant2": "Visi karaļi viņu pielūgs, visas tautas viņam kalpos.",
+				"ps2": "psalms72I",
+				"ant3": "Viņā lai tiek svētītas visas zemes ciltis, visas tautas viņu cildinās!",
+				"ps3": "psalms72II",
+				"atb1": "Es tevi iecēlu par gaismu pagānu tautām.",
+				"atb2": "Lai tu būtu mana pestīšana līdz pat zemes robežām.",
+				1:{
+					"lasijumstitle": "No svētā apustuļa Jāņa Atklāsmes grāmatas",
+					"lasijumaRef": "1, 4-6.10.12-18; 2, 26.28; 3, 5b.12.20-21",
+					"lasijumsNos": "Cilvēka Dēla parādīšanās Viņa godībā",
+					"lasijumstext": "<p class='paragr'>Žēlastība un miers jums no tā, kas ir, kas bija un kas nāk, un no septiņiem gariem, kas ir viņa troņa priekšā, un no Jēzus Kristus, kas ir uzticamais liecinieks, pirmdzimtais no mirušajiem un zemes ķēniņu Valdnieks.</p><p class='paragr'>Viņam, kas mūs mīlējis un ar savām asinīm mūs no mūsu grēkiem atbrīvojis un kas darījis mūs par valstību un priesteriem Dievam un savam Tēvam, – viņam lai gods un vara mūžu mūžos! Āmen!</p><p class='paragr'>Kunga dienā es tiku aizrauts garā un dzirdēju aiz sevis skaļu balsi, itin kā tauri atskanam. Es pagriezos, lai ieraudzītu, kas ar mani runā tādā balsī, un pagriezies ieraudzīju septiņus zelta gaismekļus un šo gaismekļu vidū kādu līdzīgu Cilvēka dēlam garā tērpā līdz pat zemei un ap krūtīm apjozušos ar zelta jostu. Viņa galva un mati bija balti kā vilna – kā sniegs un viņa acis – kā uguns liesmas, un viņa kājas kā krāsnī kvēlojoša bronza un balss kā bangainu ūdeņu balss. Labajā rokā viņš turēja septiņas zvaigznes, un no viņa mutes izgāja abpusgriezīgs ass zobens, un viņa vaigs mirdzēja kā saule visā tās spožumā.</p><p class='paragr'>Viņu ieraudzījis, es nokritu pie viņa kājām kā miris, un viņš uzlika man savu labo roku un teica: nebīsties, es esmu Pirmais un Pēdējais un Dzīvais. Es biju miris, un redzi – es esmu dzīvs mūžu mūžam, un man pieder nāves un elles atslēgas.</p><p class='paragr'>Kas uzvarēs un turēsies pie maniem darbiem līdz galam, tam es došu varu pār tautām, tāpat kā es saņēmu varu no sava Tēva. Un es došu tam rīta zvaigzni.</p><p class='paragr'>Un viņa vārdu es nekad neizdzēsīšu no dzīvības grāmatas, es atzīšu viņa vārdu mana Tēva un viņa eņģeļu priekšā.</p><p class='paragr'>To, kas uzvarēs, es likšu par pīlāru sava Dieva templī, un viņš nekad no tā neizies, un es rakstīšu uz viņa sava Dieva vārdu un sava Dieva pilsētas – jaunās Jeruzālemes – vārdu, kas nonāks no debesīm, no mana Dieva, un rakstīšu arī savu jauno vārdu.</p><p class='paragr'>Redzi, es stāvu pie durvīm un klauvēju: ja kāds sadzirdēs manu balsi un durvis atvērs, es ieiešu pie viņa un turēšu mielastu ar viņu un viņš ar mani. To, kas uzvarēs, es nosēdināšu savā tronī kopā ar mani, tāpat kā es esmu uzvarējis un apsēdies ar savu Tēvu viņa tronī.</p>",
+					"atbildesReference":"Mk 13, 26-27; Ps 98 (97), 9b",
+					"vers1": "Viņi ieraudzīs Cilvēka Dēlu atnākam padebešos ar lielu spēku un godību; un Viņš tad sūtīs savus eņģeļus.",
+					"resp": "Un sapulcinās savus izredzētos no četriem vējiem, no zemes malām līdz pat debesu augstumiem.",
+					"vers2": "Pasauli Viņš tiesās pēc taisnības un tautas – pēc patiesības."
+				},
+				2:{
+					"lasijumstitle": "No Origēna, priestera, traktāta “Par lūgšanu”",
+					"lasijumaRef": "(Cap. 25: PG 11, 495-499)" + ai(),
+					"lasijumsNos": "Lai atnāk Tava valstība",
+					"lasijumstext": "<p class='paragr'>Ja Dieva valstība, kā saka mūsu Kungs un Pestītājs, „nenāk tā, ka to varētu novērot, un neviens neteiks: lūk, šeit vai lūk, tur! Bet Dieva valstība ir mūsos,” jo „Vārds ir pavisam tuvu, mūsu mutē un mūsu sirdī,” tad nav šaubu, ka tas, kurš lūdz, lai atnāk Dieva valstība, pamatoti lūdzas par Dieva valstību, kas jau ir viņā, lai tā augtu, nestu augļus un sasniegtu pilnību. Jo Dievs valda ikvienā no svētajiem, un ikviens svētais paklausa Dieva garīgajiem likumiem, jo Dievs mājo viņā kā labi pārvaldītā pilsētā. Tēvs ir klātesošs viņā, un Kristus valda kopā ar Tēvu šajā pilnīgajā dvēselē, kā sacīts: „Mēs nāksim pie viņa un ņemsim pie viņa mājvietu.”</p><p class='paragr'>Tātad Dieva valstība, kas ir mūsos, sasniegs savu pilnību, ja mēs nemitīgi virzīsimies uz priekšu, kad piepildīsies apustuļa vārdi, ka Kristus, pakļāvis sev visus ienaidniekus, nodos „valstību Dievam Tēvam, lai Dievs būtu viss visā.” Tāpēc, nemitīgi lūdzoties ar tādu sirds noskaņu, ko Vārds dara dievišķu, sacīsim mūsu Tēvam, kurš ir debesīs: „Svētīts lai top Tavs vārds, lai atnāk Tava valstība.”</p><p class='paragr'>Par Dieva valstību jāsaprot arī tas: tāpat kā „taisnībai nav nekā kopīga ar netaisnību, gaismai nav sadraudzības ar tumsu un Kristum nav nekā kopīga ar Beliālu,” tā arī Dieva valstība nevar pastāvēt līdzās grēka valstībai.</p><p class='paragr'>Tāpēc, ja vēlamies, lai Dievs mūsos valdītu, „lai grēks nekādā ziņā nevalda mūsu mirstīgajā miesā,” bet nonāvēsim „savus locekļus, kas ir virs zemes,” un nesīsim augļus Garā, lai Dievs mūsos staigātu kā garīgā paradīzē un valdītu mūsos vienīgais kopā ar savu Kristu. Lai Kristus mūsos sēdētu pie tā garīgā spēka labās rokas, kuru ilgojamies saņemt, un lai Viņš tur paliktu, līdz visi Viņa ienaidnieki, kas ir mūsos, kļūtu par Viņa „kāju pameslu” un mūsos tiktu iznīcināta ikviena valdība, vara un spēks.</p><p class='paragr'>Jo tas viss var notikt ikvienā no mums, un var tikt iznīcināts arī „pēdējais ienaidnieks – nāve,” lai Kristus arī mūsos varētu sacīt: „Nāve, kur ir tavs dzelonis? Elle, kur ir tava uzvara?” Tāpēc lai jau tagad mūsu iznīcīgā miesa ietērpjas svētumā un neiznīcībā, un mūsu mirstīgā miesa, kad nāve būs iznīcināta, lai ietērpjas Tēva nemirstībā, lai mēs, Dievam valdot mūsos, jau tagad varētu baudīt atdzimšanas un augšāmcelšanās labumus.</p>",
+					"atbildesReference":"Atkl 11, 15b; Ps 22 (21), 28b-29a",
+					"vers1": "Šīs pasaules valstība ir kļuvusi par mūsu Kunga un Viņa Svaidītā valstību.",
+					"resp": "Un Viņš valdīs mūžu mūžos.",
+					"vers2": "Viņu pielūgs visas pagānu ciltis, jo Kungam pieder valstība."
+				}
 			}
 		},
 		1:{//Janvāris
@@ -9162,7 +9213,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			14:{// Sv. Kirils, mūks, un Sv. Metodijs, bīskaps, eiropas aizbildņi, svētki
-				"himna": lsGaniemVairakiem,
+				"himna": ganiem.himnaVairakiem,
 				"ant1": ganiem.ant1,
 				"ps1": ganiem.ps1,
 				"ant2": ganiem.ant2,	
@@ -9305,6 +9356,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 		},
 		5:{
 			2:{// Sv. Atanāzijs, bīskaps un Baznīcas doktors, piemiņas diena
+				"himna": ganiem.himnaBiskapam,
 				2:{
 					"lasijumstitle": "No svētā bīskapa Atanāzija runas",
 					"lasijumaRef": "(Oratio de incarnatione Verbi, 8-9: PG 25, 110-111)" + ai(),
@@ -9348,7 +9400,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			26:{// Sv. Filips Neri, priesteris, piemiņas diena
-			"himna": lsGaniemPriesterim,
+			"himna": ganiem.himnaPriesterim,
 				2:{
 					"lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
 					"lasijumaRef": "<br>(Sermo 171, 1-3. 5: PL 38, 933-935)" + ai(),
@@ -9642,7 +9694,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			31:{//Sv. Ignācijs no Lojolas, priesteris, piemiņas diena
-				"himna": lsGaniemPriesterim,
+				"himna": ganiem.himnaPriesterim,
 				2:{
 					"lasijumstitle": "No Luīsa Gonsalvesa darbiem, kuros pierakstīti paša svētā Ignācija teiktie vārdi",
 					"lasijumaRef": "(Cap. 1, 5-9: Acta Sanctorum Iulii, 7 [1868], 647)" + ai(),
@@ -9670,7 +9722,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			4:{//Sv. Jānis Marija Vianejs, priesteris, piemiņas diena
-				"himna": lsGaniemPriesterim,
+				"himna": ganiem.himnaPriesterim,
 				2:{
 					"lasijumstitle": "No svētā Jāņa Marijas Vianeja, priestera, katehēzes",
 					"lasijumaRef": "(Catéchisme sur la prière: A. Monnin, Esprit du Curé d’Ars, Paris 1899, pp. 87-89)",
@@ -9714,7 +9766,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			8:{//Sv. Dominiks, priesteris, piemiņas diena
-				"himna": lsGaniemPriesterim,
+				"himna": ganiem.himnaPriesterim,
 				2:{
 					"lasijumstitle": "No dažādiem rakstiem par Sprediķotāju ordeņa vēsturi",
 					"lasijumaRef": "(Libellus de principiis R. P.: Acta canonizationis sancti Dominici: Monumenta R. P. Mist. 16, Romæ 1935, pp. 30 ss., 146-147)" + ai(),
@@ -9771,7 +9823,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			14:{//Sv. bīskaps Meinards, Latvijas aizbildnis, svinības, piemiņas diena
-				"himna": lsGaniemBiskapam,
+				"himna": ganiem.himnaBiskapam,
 				"ant1": ganiem.ant1,
 				"ps1": ganiem.ps1,
 				"ant2": ganiem.ant2,	
@@ -9837,7 +9889,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			21:{//Sv. Pijs X, pāvests, piemiņas diena
-				"himna": lsGaniemPavestam,
+				"himna": ganiem.himnaPavestam,
 				2:{
 					"lasijumstitle": "No svētā Pija X, pāvesta, apustuliskās konstitūcijas “Divino afflatu”",
 					"lasijumaRef": "(AAS 3 [1911], 633-635)" + ai(),
@@ -10223,6 +10275,196 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"vers1": "Ne jūs mani izvēlējāties, bet Es jūs izvēlējos un nozīmēju tam, lai jūs ietu un nestu augļus.",
 					"resp": "Un jūsu augļi pastāvētu.",
 					"vers2": "Ar to tiek pagodināts mans Tēvs, ka jūs nesat bagātīgus augļus."
+				}
+			}
+		},
+		11:{
+			1:{//Visi Svētie, obligātās svinības
+				"himna":himnaOfficiumVisiSvetie,
+				"ant1": "Brīnišķīgs ir Tavs vārds, Kungs, jo ar godu un slavu Tu esi vainagojis savus svētos un esi tos iecēlis pār savu roku darbiem.",
+				"ps1": "psalms8",
+				"ant2": "Svētīgi sirdsšķīstie, jo viņi Dievu redzēs.",	
+				"ps2": "psalms15",
+				"ant3": "Savu svēto priekšā Tu esi darījis zināmus dzīvības ceļus; Tu piepildīsi viņus ar prieku sava vaiga priekšā, Kungs.",
+				"ps3": "psalms16",
+				"atb1": "Uzlūkojiet Kungu, un staros jūsu sejas.",
+				"atb2": "Un jūsu vaigs netiks apkaunots.",
+				1:{
+					"lasijumstitle": "No svētā apustuļa Jāņa Atklāsmes grāmatas",
+					"lasijumaRef": "5, 1-14",
+					"lasijumsNos": "Tu esi mūs atguvis Dievam no visām ciltīm, valodām, tautām un tautībām",
+					"lasijumstext": "<p class='paragr'>Es, Jānis, ieraudzīju labajā rokā tam, kas sēd tronī, rakstu rulli, aprakstītu no abām pusēm un aizzīmogotu septiņiem zīmogiem. Un es redzēju varenu eņģeli skaļā balsī saucam: kas ir cienīgs atvērt rakstu rulli un salauzt tā zīmogus? Neviens nedz debesīs, nedz uz zemes, nedz zem zemes nevarēja atvērt rakstu rulli un tajā ielūkoties; un es gauži raudāju, ka nav neviena cienīga, kas varētu atritināt rakstu rulli un tajā ielūkoties. Tad viens no vecajiem man saka: neraudi, redzi, lauva no Jūdas cilts, Dāvida sakne, ir uzvarējis, viņš atvērs rakstu rulli un tā septiņus zīmogus.</p><p class='paragr'>Un es ieraudzīju troņa vidū un četru dzīvo būtņu un vecajo vidū stāvam Jēru, itin kā nokautu. Tam ir septiņi ragi un septiņas acis, kas ir septiņi Dieva gari, kas izsūtīti pa visu zemi. Viņš nāca un paņēma rakstu rulli no tā labās rokas, kas sēd tronī. Kad viņš paņēma rakstu rulli, četras dzīvās būtnes un divdesmit četri vecajie nokrita Jēra priekšā, tiem katram rokā bija cītara un zelta trauki ar kvēpināmām smaržzālēm – kas ir svēto lūgšanas. Viņi dziedāja jaunu dziesmu: tu esi cienīgs ņemt rakstu rulli un atvērt tā zīmogus, jo tu tiki nokauts un esi izpircis Dievam ar savām asinīm ļaudis no katras cilts un valodas un tautas un tautības, un esi viņus darījis mūsu Dievam par valstību un par priesteriem, un viņi valdīs pār zemi.</p><p class='paragr'>Es ieraudzīju un dzirdēju daudzu eņģeļu balsis visapkārt tronim un dzīvajām būtnēm, un vecajiem, un to skaits bija tūkstošu tūkstoši un miriādu miriādes, un viņi sauca varenā balsī: nokautais Jērs ir cienīgs saņemt varenību, bagātību, gudrību un spēku, godu un slavu, un cildinājumu.</p><p class='paragr'>Un es dzirdēju ikvienu radību debesīs un virs zemes un zem zemes un jūrā un visu, kas vien tur ir, sakām: lai augstu teikts, lai gods un godība, un vara tam, kas sēž tronī, un Jēram mūžu mūžos!</p><p class='paragr'>Un četras dzīvās būtnes teica: āmen! – un vecajie krita pie zemes un pielūdza.</p>",
+					"atbildesReference":"Atkl 11, 17; 1, 4; sal. 11, 18; Ps 145 (144), 10",
+					"vers1": "Mēs Tev pateicamies, Kungs, Dievs visvarenais, kas esi, kas biji un kas nāksi.",
+					"resp": "Jo Tu esi sācis valdīt un ir pienācis laiks dot algu Taviem kalpiem un svētajiem.",
+					"vers2": "Lai slavē Tevi, Kungs, visi Tavi darbi, un lai Tavi svētie cildina Tevi!"
+				},
+				2:{
+					"lasijumstitle": "No svētā Bernarda, abata, sprediķiem",
+					"lasijumaRef": "(Sermo 2: Opera omnia, Edit. Cisterc. 5 [1968], 364-368)" + ai(),
+					"lasijumsNos": "Steigsimies pie brāļiem, kas mūs gaida",
+					"lasijumstext": "<p class='paragr'>Kādēļ gan svētajiem vajadzīga mūsu slavināšana un godināšana, kādēļ viņiem vajadzīgi šie svētki? Kam viņiem zemes gods, ja debesu Tēvs viņus pagodina saskaņā ar sava Dēla patieso apsolījumu? Kādēļ viņiem vajadzīgas mūsu uzslavas? Svētajiem netrūkst mūsu godināšanas, un mūsu dievbijība viņiem neko nevar pielikt klāt. Tādēļ ir skaidrs, ka viņu piemiņas godināšana nāk par labu mums, nevis viņiem. Bet es atzīšos, ka, domājot par viņiem, manā sirdī iedegas kvēlas ilgas.</p><p class='paragr'>Pirmās ilgas, ko mūsos modina vai drīzāk pastiprina svēto pieminēšana, ir ilgas pievienoties viņu tik ļoti kārotajai sadraudzībai un kļūt par svētlaimīgo garu līdzpilsoņiem un draugiem. Mēs ilgojamies pievienoties patriarhu saimei, praviešu pulkam, apustuļu sapulcei, neskaitāmajam mocekļu pulkam, apliecinātāju draudzei un jaunavu korim, visbeidzot – būt vienotiem priekā ar visu svēto saimi. Pirmdzimto Baznīca mūs gaida, bet mēs esam kūtri; svētie ilgojas pēc mums, bet mēs paliekam vienaldzīgi; taisnīgie mūs gaida, bet mēs tam nepievēršam nekādu uzmanību.</p><p class='paragr'>Mostamies, brāļi! Celsimies augšā kopā ar Kristu, meklēsim to, kas augšā, un tieksimies pēc debesu labumiem. Ilgosimies pēc tiem, kas ilgojas pēc mums, steigsimies pie tiem, kas mūs gaida, un lūgsim viņu aizbildnību. Mums jāilgojas ne tikai pēc svēto sadraudzības, bet arī pēc viņu svētlaimes; vēlēdamies būt kopā ar viņiem, mums dedzīgi jātiecas arī pēc viņu godības. Šāda vēlēšanās nebūt nav nosodāma, un nav nekādu briesmu ilgoties pēc tādas godības.</p><p class='paragr'>Otrās ilgas, kas mūsos iedegas, pieminot svētos, ir ilgas, lai Kristus, mūsu dzīvība, arī mums parādītos tāpat, kā Viņš ir parādījies viņiem, un lai arī mēs kopā ar Viņu parādītos godībā. Bet pagaidām mēs Viņu redzam nevis tādu, kāds Viņš ir, bet tādu, kāds Viņš ir kļuvis mūsu dēļ. Viņš ir mūsu Galva, kas kronēta nevis ar godības vainagu, bet ar mūsu grēku ērkšķiem. Mums, Viņa locekļiem, būtu jākaunas dzīvot greznībā, kamēr mūsu Galva ir kronēta ar ērkšķiem. Viņa purpura apmetnis nav goda, bet gan izsmiekla zīme. Taču pienāks Kristus atnākšanas diena, kad Viņa nāve vairs netiks sludināta, un mēs zināsim, ka arī paši esam miruši un mūsu dzīvība ir apslēpta kopā ar Viņu. Tad godībā parādīsies Baznīcas Galva, un kopā ar Viņu godībā atmirdzēs arī Viņa locekļi, jo Viņš pārveidos mūsu pazemoto miesu līdzīgu savai apskaidrotajai miesai.</p><p class='paragr'>Tādēļ mums no visas sirds un ar apdomīgu dedzību jātiecas pēc šīs godības. Bet, lai mēs varētu pamatoti cerēt uz tādu svētlaimi un pēc tās tiekties, mums vispirms jāmeklē svēto aizlūgumi, lai tas, ko nespējam iegūt pašu spēkiem, mums tiktu dāvāts ar viņu aizbildnību.</p>",
+					"atbildesReference":"Atkl 19, 5b.6b; Ps 33 (32), 1",
+					"vers1": "Slavējiet mūsu Dievu, jūs, visi Viņa kalpi, un tie, kas bīstaties Dieva, mazi un lieli!",
+					"resp": "Jo valda Kungs, mūsu visvarenais Dievs.",
+					"vers2": "Gavilējiet, taisnīgie, Kungā! Krietnajiem piedien slavināt."
+				}
+			},
+			2:{//Visu ticīgo mirušo piemiņas diena
+				"himna":himnaOfficiumVisiMirusie,
+				"ant1": "No zemes Tu mani veidoji un ar miesu mani ietēpi: pastardienā mani piecel, Kungs, mans Pestītāj.",
+				"ps1": "psalms40I",
+				"ant2": "Lai Tev labpatīk, Kungs, izglābt mani, steidzies man palīgā!",	
+				"ps2": "psalms40II",
+				"ant3": "Mana dvēsele slāpst pēc dzīvā Dieva; kad es iešu un nostāšos Kunga vaiga priekšā?",
+				"ps3": "psalms42",
+				"atb1": "Kungs, Tava žēlsirdība ir liela.",
+				"atb2": "Saskaņā ar Taviem spriedumiem dzīvini mani.",
+				1:{
+					"lasijumstitle": "No svētā apustuļa Pāvila 1.vēstules korintiešiem",
+					"lasijumaRef": "1 Kor 15, 12-34",
+					"lasijumsNos": "Kristus augšāmcelšanās – ticīgo cerība",
+					"lasijumstext": "<p class='paragr'>Brāļi, ja par Kristu sludina, ka viņš ir augšāmcēlies no mirušajiem, kādēļ tad daži starp jums runā, ka nav mirušo augšāmcelšanās. Ja jau nav mirušo augšāmcelšanās, tad arī Kristus nav augšāmcēlies. Bet, ja Kristus nav augšāmcēlies, tad jau veltīga ir mūsu sludināšana un veltīga jūsu ticība. Tad jau mēs esam Dieva viltus liecinieki, jo esam liecinājuši pret Dievu, it kā viņš Kristu būtu augšāmcēlis, ko viņš nav augšāmcēlis, ja jau nav mirušo augšāmcelšanās. Jo, ja jau mirušie netiek augšāmcelti, tad arī Kristus nav augšāmcēlies. Bet, ja Kristus nav augšāmcēlies, tad veltīga ir jūsu ticība un jūs vēl esat savos grēkos. Tad jau pazušanā gājuši ir arī Kristū aizmigušie. Ja mēs vienīgi šajā dzīvē ceram uz Kristu, tad esam visnožēlojamākie cilvēki.</p><p class='paragr'>Bet nu Kristus ir augšāmcelts no mirušajiem, kā pirmais auglis no aizmigušajiem. Tādēļ ka nāve ir caur cilvēku, arī mirušo augšāmcelšanās ir caur cilvēku. Jo, kā visi mirst Ādamā, tā Kristū visi tiks darīti dzīvi. Bet ikviens savā reizē, pirmais – Kristus, pēc tam Kristum piederīgie, kad viņš nāks. Un gals būs tad, kad Valstību viņš nodos Dievam un Tēvam, kad viņš atcels visas valdības un visas varas, un visus spēkus. Jo viņam ir jāvalda tik ilgi, līdz viņš noliks visus ienaidniekus zem savām kājām. Pēdējais ienaidnieks, kas tiks iznīcināts, būs nāve. Jo Dievs ir pakļāvis visu zem viņa kājām. Un, ja Dievs ir teicis, ka viss ir pakļauts, tad skaidrs – izņemot pašu pakļāvēju. Un, kad Dēlam viss būs pakļauts, tad arī viņš pats tiks pakļauts Dievam, kas visu nolika viņa pakļautībā, lai Dievs būtu viss visā.</p><p class='paragr'>Ko tad darīs, kas pieņem kristību mirušo labā? Ja mirušie vispār netiek augšāmcelti, kādēļ tad tie viņu dēļ tiek kristīti? Kādēļ tad mēs bez mitas sevi pakļaujam briesmām? Es mirstu ik dienas, patiesi, kā jūs, brāļi, esat mans lepnums Jēzū Kristū, mūsu Kungā! Ja es kāda cilvēciska iemesla dēļ būtu cīnījies ar zvēriem Efesā, kāds labums man tad būtu? Ja mirušie netiek augšāmcelti, tad jau tik ēdīsim un dzersim, jo rīt mums jāmirst. Nepievilieties: ļauna sabiedrība samaitā krietnus tikumus. Nāciet pie skaidra prāta, kā piederas, un negrēkojiet, jo daži starp jums ir pilnīgā neziņā par Dievu, to saku jums par kaunu.</p>",
+					"atbildesReference":"1 Kor 15, 25-26; sal. Atkl 20, 13.14",
+					"vers1": "Kristum pienākas valdīt, līdz Dievs visus ienaidniekus būs nolicis zem savām kājām.",
+					"resp": "Bet kā pēdējais ienaidnieks tiks satriekta nāve.",
+					"vers2": "Tad nāve un pazeme atdos savus mirušos, un nāve un pazeme tiks iemestas uguns jūrā."
+				},
+				2:{
+					"lasijumstitle": "No svētā Ambrozija, bīskapa, grāmatas “Par brāļa Satīra nāvi”",
+					"lasijumaRef": "(Lib. 2, 40.41.46.47.132.133: CSEL 73, 270-274, 323-324)" + ai(),
+					"lasijumsNos": "Mirsim kopā ar Kristu, lai dzīvotu kopā ar Viņu",
+					"lasijumstext": "<p class='paragr'>Mēs redzam, ka nāve ir ieguvums, bet dzīve – ciešanas. Ne velti Pāvils sacīja: „Jo man dzīvot ir Kristus, bet mirt – ieguvums.” Kas gan cits ir Kristus, ja ne miesas nāve un gara dzīvība? Tādēļ mirsim kopā ar Viņu, lai kopā ar Viņu dzīvotu. Ik dienas vingrināsimies mirt, lai mūsu dvēsele, pamazām atraisoties no miesas iekārēm, iemācītos no tām atbrīvoties un, it kā pacēlusies augstumos, kur zemes kārības vairs nespēj tai piekļūt un to paverdzināt, pieņemtu nāves līdzību, lai tai nebūtu jācieš nāves sods. Jo miesas likums cīnās pret prāta likumu un pakļauj to grēka likumam. Kāds tad ir dziedināšanas līdzeklis? „Kas mani atbrīvos no šīs nāvei lemtās miesas? Pateicība Dievam caur Jēzu Kristu, mūsu Kungu!”</p><p class='paragr'>Mums ir Ārsts, tādēļ lietosim Viņa zāles. Mūsu zāles ir Kristus žēlastība, bet nāvei pakļautā miesa ir mūsu pašu miesa. Tādēļ atsvešināsimies no miesas, lai nekļūtu sveši Kristum. Lai gan dzīvojam miesā, nesekosim tās iegribām. Tomēr nenoniecināsim miesas dabiskās vajadzības, bet pāri visam tieksimies pēc žēlastības dāvanām.</p><p class='paragr'>Ko vēl piebilst? Ar viena cilvēka nāvi tika atpestīta pasaule. Kristus varēja nemirt, ja vien būtu to vēlējies. Taču Viņš neuzskatīja nāvi par kaut ko nicināmu, no kā vajadzētu izvairīties, un nevarētu mūs izglābt labāk kā ar savu nāvi. Tādēļ Viņa nāve visiem dāvā dzīvību. Mēs esam apzīmogoti ar Viņa nāves zīmi; kad lūdzamies, mēs sludinām Viņa nāvi; kad pienesam upuri, mēs apliecinām Viņa nāvi. Viņa nāve ir uzvara, Viņa nāve ir svēts noslēpums, Viņa nāve ir svētki, ko ik gadus svin visa pasaule.</p><p class='paragr'>Ko vēl varam sacīt par Viņa nāvi, ja pats Dieva piemērs mums apliecina, ka nāve ir ieguvusi nemirstību un pati sevi atpestījusi? Tādēļ nav jāskumst par nāvi, jo tā ir kļuvusi par visu cilvēku pestīšanas cēloni. Nav arī jābēg no nāves, jo Dieva Dēls to nenicināja un no tās nevairījās.</p><p class='paragr'>Nāve sākotnēji nepiederēja pie cilvēka dabas, bet vēlāk tajā ienāca. Jo Dievs sākumā nebija radījis nāvi, bet vēlāk deva to kā dziedināšanas līdzekli. Grēka dēļ cilvēka dzīve tika nolemta nemitīgam darbam un nepanesamām ciešanām un kļuva posta pilna. Šim postam vajadzēja pienākt galam, lai nāve atdotu to, ko dzīve bija zaudējusi. Jo nemirstība bez žēlastības palīdzības būtu drīzāk nasta nekā svētība.</p><p class='paragr'>Dvēselei jānovēršas no šīs dzīves maldu ceļiem un zemes miesas nešķīstības un jātiecas uz debesu svēto pulkiem, lai gan tikai svētajiem ir dots tajos ieiet. Tai jāilgojas dziedāt Dievam slavas dziesmu, ko viņi dzied liru pavadījumā, kā lasām pravieša grāmatā: „Lieli un brīnumaini ir tavi darbi, Kungs, visvarenais Dievs! Taisni un patiesi ir tavi ceļi, tautu Valdniek! Kurš gan tevi nebītos un negodinātu tavu vārdu? Jo tu vienīgais esi svēts! Visas tautas nāks un pielūgs tevi.” Tai jāilgojas arī skatīt tavas kāzas, Jēzu, kurās tava līgava, visiem dziedot prieka dziesmas, tiek vesta no zemes uz debesīm: „Pie tevis nāks ikviens cilvēks.” Šī līgava vairs nav pakļauta pasaulei, bet ir vienota ar garu.</p><p class='paragr'>Visvairāk pēc šī skata un šīs pieredzes ilgojās svētais Dāvids. Viņš sacīja: „Vienu es lūdzu no Kunga, pēc tā vien es tiecos: mājot Kunga namā visas sava mūža dienas, lai skatītu Kunga jaukumu un apcerētu Viņa svētnīcu.”</p>",
+					"atbildesReference":"sal. 2 Mak 12, 45b; Mt 13, 43a",
+					"vers1": "Kas dievbijīgi nomiruši.",
+					"resp": "Tie saņems sagatavoto vislabāko žēlastības dāvanu.",
+					"vers2": "Tad taisnīgie spīdēs kā saule sava Tēva valstībā."
+				}
+			},
+			4:{//Sv. Kārlis Boromejs, bīskaps, piemiņas diena
+				"himna":ganiem.himnaBiskapam,
+				2 : { 
+					"lasijumstitle": "No svētā Kārļa Boromeja, bīskapa, runas pēdējā sinodē",
+					"lasijumaRef": "(Acta Ecclesiæ Mediolanensis, Mediolani 1599, 1177-1178)",
+					"lasijumsNos": "Neesi tāds, kas saka vienu, bet dara citu",
+					"lasijumstext": "<p class='paragr'>Es atzīstu, ka mēs visi esam vāji, bet Dievs Kungs mums ir devis līdzekļus, ar kuriem, ja vien mēs to vēlamies, mēs varam viegli atrast palīdzību. Lūk, priesteris, kurš zina, ka viņam jādzīvo tikumīgi, šķīsti un savā rīcībā jālīdzinās eņģeļiem; tomēr viņš pat nedomā izmantot līdzekļus šim nolūkam: gavēni, lūgšanu, izvairīšanos no saskarsmes ar ļaunajiem, kaitīgu un bīstamu draudzību.</p><p class='paragr'>Cits sūdzas, ka, tiklīdz viņš ienāk korī, lai dziedātu psalmus, vai ierodas svinēt Misi, viņa dvēseli acumirklī piepilda neskaitāmas domas, kas novērš viņa uzmanību no Dieva; bet ko viņš darīja sakristejā pirms došanās uz kori vai Misi, kā viņš gatavojās, kādus pasākumus viņš veica, lai noturētu savu uzmanību?</p><p class='paragr'>Vai vēlaties, lai es jums iemācu, kā jums vajadzētu uzlabot savus tikumus, un, ja jūs būtu uzmanīgi korī, kā jūs varētu būt vēl uzmanīgāki un piemērotāk slavēt Dievu citur? Ieklausieties, kas man ir sakāms. Ja jūsos jau gruzd dievišķās mīlestības liesma, neaizdedziniet to uzreiz, neļaujiet vējam to nopūst; turiet krāsni aizvērtu, lai tā neatdziest un nezaudētu siltumu; tāpēc, cik vien iespējams, izvairieties no uzmanības novēršanas, palieciet koncentrēti uz Dievu un izvairieties no tukšas pļāpāšanas.</p><p class='paragr'>Vai jūsu pienākums ir sludināt un mācīt? Pielieciet pūles un attīstiet īpašības, kas nepieciešamas šī pienākuma pareizai izpildei. Pirmkārt, atbalstiet savus vārdus ar savu dzīvi un rīcību, lai cilvēki, redzot jūs sakām vienu un darām citu, nesmietos par jūsu vārdiem un nekratītu galvas.</p><p class='paragr'>Vai jūs rūpējaties par dvēselēm? Tāpēc jums nevajadzētu būt pilnīgi vienaldzīgiem pret sevi, tāpēc neizdalieties pārāk dāsni citiem, nepaturot sev ne mazāko daļu; jums jārūpējas par jums uzticētajām dvēselēm, bet neaizmirstiet arī savējās.</p><p class='paragr'>Saprotiet, brāļi, ka Baznīcas vīriem nav nekā svarīgāka par dvēseles lūgšanu, kas ir pirms mūsu darbiem, tos pavada un seko tiem. “Es dziedāšu,” saka pravietis, “un es sapratīšu.” Ja, brāli, tu sniedz sakramentus, domā par to, ko dari; ja tu svini Misi, domā par to, ko tu upurē; ja tu dziedi korī, domā par to, ko un kā tu sludini; ja tu gani dvēseles, domā par To, kura asinīs tās ir mazgātas, un tā visu dari ar mīlestību; tad mēs viegli pārvarēsim visas grūtības, no kurām daudzas mēs neizbēgami piedzīvojam katru dienu, jo tāds ir mūsu liktenis; tad mums būs spēks dzemdēt Kristu sevī un citos.</p>",
+					"atbildesReference":"1 Tim 6, 11b; 4, 11.12b.6a",
+					"vers1": "Tiecies pēc taisnības, dievbijības, ticības, mīlestības, pacietības, lēnprātības.",
+					"resp": "To sludini un māci; esi paraugs ticīgajiem.",
+					"vers2": "To visu brāļiem mācīdams, tu būsi labs Kristus Jēzus kalps."
+				}
+			},
+			9:{//Laterāna bazilikas veltīšanas gadadiena, svētki
+				"himna": svetnica.himna,
+				"ant1": svetnica.ant1,
+				"ps1": svetnica.ps1,
+				"ant2": svetnica.ant2,
+				"ps2": svetnica.ps2,
+				"ant3": svetnica.ant3,
+				"ps3": svetnica.ps3,
+				"atb1": svetnica.atb1,
+				"atb2": svetnica.atb2,
+				1:svetnica[1],
+				2:{
+					"lasijumstitle": "No svētā Cēzarija no Arlas, bīskapa, sprediķiem",
+					"lasijumaRef": "(Sermo 229, 1-3: CCL 104, 905-908)" + ai(),
+					"lasijumsNos": "Kristībā mēs visi esam kļuvuši par Dieva svētnīcām",
+					"lasijumstext": "<p class='paragr'>Mīļotie brāļi, šodien mēs ar prieku svinam šīs baznīcas veltīšanas gadadienu. Taču mums pašiem jābūt patiesai un dzīvai Dieva svētnīcai. Kristieši pamatoti svin savas Mātes Baznīcas veltīšanas gadadienu, jo zina, ka caur to ir garīgi atdzimuši. Pirmajā piedzimšanā mēs bijām Dieva dusmības trauki, bet, piedzimstot no jauna, kļuvām par Viņa žēlsirdības traukiem. Pirmā piedzimšana mūs veda pretī nāvei, bet otrā atjaunoja mūs dzīvībai.</p><p class='paragr'>Patiešām, pirms kristības mēs bijām velna mājokļi, bet pēc kristības esam kļuvuši cienīgi būt par Kristus svētnīcām. Un, ja rūpīgāk pārdomāsim savas pestīšanas noslēpumu, sapratīsim, ka mēs patiesi esam dzīvas Dieva svētnīcas. Jo Dievs nemājo tikai cilvēku roku celtās ēkās, koka un akmens namos, bet galvenokārt dvēselē, ko Viņš pats ar savām rokām ir veidojis pēc sava attēla. Tādēļ apustulis Pāvils saka: “Dieva svētnīca ir svēta, un tā esat jūs.”</p><p class='paragr'>Kad Kristus nāca, Viņš izdzina velnu no mūsu sirdīm, lai tajās uzceltu sev svētnīcu. Tādēļ ar Viņa palīdzību darīsim visu, kas mūsu spēkos, lai ar saviem ļaunajiem darbiem neapgānītu šo svētnīcu. Jo ikviens, kas dara ļaunu, nodara pāri Kristum. Kā jau sacīju, pirms Kristus mūs atpestīja, mēs bijām velna mājoklis, bet pēc tam kļuvām cienīgi būt par Dieva namu. Jo Dievs savā mīlošajā žēlsirdībā ir vēlējies mūs darīt par savu mājokli.</p><p class='paragr'>Mīļotie brāļi, ja vēlamies ar prieku svinēt šī dievnama veltīšanas gadadienu, tad nepostīsim ar ļaunajiem darbiem dzīvo Dieva svētnīcu, kas ir mūsos. Es jums sacīšu kaut ko tādu, ko ikviens var saprast: ikreiz, kad nākam uz baznīcu, mums jāsagatavo savas sirdis, lai tās būtu tikpat skaistas, kādu vēlamies redzēt šo dievnamu. Vai vēlies, lai šī bazilika būtu nevainojami tīra? Tad neaptraipi savu dvēseli ar grēku netīrību. Vai vēlies, lai šī bazilika būtu gaismas piepildīta? Arī Dievs vēlas, lai tava dvēsele nebūtu tumsā, bet lai mūsos spīdētu labo darbu gaisma un tiktu pagodināts Tas, kurš mājo debesīs. Tāpat kā tu ienāc šajā dievnamā, arī Dievs vēlas ienākt tavā dvēselē, jo Viņš ir apsolījis: “Es iemājošu viņos un dzīvošu viņu vidū.”</p>",
+					"atbildesReference":"sal. Ez 47, 1.9",
+					"vers1": "Es redzēju ūdeni izplūstam no tempļa labās puses, alleluja; un visi, pie kuriem šis ūdens aiztecēja.",
+					"resp": "Tika izglābti un viņi teiks: “Alleluja, alleluja.”",
+					"vers2": "Tempļa iesvētīšanā ļaudis dziedāja slavas dziesmas, un viņu dziedājums tīkami atbalsojās."
+				}
+			},
+			10:{//Sv. Leons Lielais, pāvests un Baznīcas doktors, piemiņas diena
+				"himna":doktoriem.himna,
+				2 : { 
+					"lasijumstitle": "No svētā Leona Lielā, pāvesta, sprediķiem",
+					"lasijumaRef": "(Sermo 4, 1-2: PL 54, 148-149)" + ai(),
+					"lasijumsNos": "Mūsu kalpošanas īpašais pienākums",
+					"lasijumstext": "<p class='paragr'>Lai gan vispārējā Dieva Baznīca ir sakārtota dažādās pakāpēs un tās svētās Miesas vienotību veido dažādi locekļi, tomēr, kā saka apustulis, “mēs visi esam viens Kristū”, un neviens kalpošanas pienākums nav tik atšķirīgs no citiem, lai pat vismazākais loceklis nebūtu vienots ar Galvu. Tādēļ, mīļotie, ticības un kristības vienotībā mēs visi veidojam nedalāmu kopību un mums visiem ir kopīga cieņa, kā to savos svētajos vārdos apliecina svētais apustulis Pēteris: “Arī jūs kā dzīvie akmeņi tiekat uzcelti par garīgu namu, par svētu priesterību, lai pienestu garīgus upurus, kas Dievam patīkami caur Jēzu Kristu.” Un tālāk: “Bet jūs esat izredzēta cilts, karaliska priesterība, svēta tauta, Dieva īpašumā iegūta tauta.”</p><p class='paragr'>Visus, kas Kristū piedzimuši no jauna, krusta zīme dara par ķēniņiem, bet Svētā Gara svaidījums iesvēta par priesteriem, lai visi garīgi un saprātīgi kristieši apzinātos, ka līdzās mūsu īpašajai priesteriskajai kalpošanai arī viņi ir līdzdalīgi karaliskajā cieņā un priesteriskajā uzdevumā. Jo kas gan ir karaliskāks par dvēseli, kura, būdama paklausīga Dievam, valda pār savu miesu? Un kas gan ir priesteriskāks par to, ka cilvēks veltī Kungam tīru sirdsapziņu un uz savas sirds altāra pienes nevainojamus dievbijības upurus? Tā kā Dieva žēlastībā šī dāvana ir kļuvusi kopīga visiem, ir dievbijīgi un slavējami, ka jūs priecājaties par manas iecelšanas gadadienu tā, it kā tas būtu jūsu pašu pagodinājums. Jo tā visā Baznīcas Miesā tiek svinēts viens priesterības sakraments, kura svētības svaidījums, lai gan bagātīgāk izliets pār augstākajām pakāpēm, tomēr ne mazāk dāsni ir sasniedzis arī zemākās.</p><p class='paragr'>Tādēļ, mīļotie, lai gan līdzdalība šajā kalpošanā mums dod lielu iemeslu kopīgam priekam, tomēr vēl patiesāks un cildenāks prieka iemesls būs tad, ja jūs nekavēsieties pārdomās par manu necienīgumu. Jo daudz vērtīgāk un cienīgāk ir pacelt gara skatienu uz svētā apustuļa Pētera godību un šo dienu svinēt galvenokārt viņa godam. Viņš no visu žēlastības dāvanu avota ir saņēmis tik bagātīgu žēlastības pārpilnību, ka, lai gan viņš viens pats ir saņēmis ļoti daudz, nekas citiem nav ticis dots bez viņa līdzdalības. Vārds, tapis miesa, jau mājoja mūsu vidū, un Kristus cilvēces atpestīšanai bija atdevis sevi visu.</p>",
+					"atbildesReference":"Mt 16, 18; Ps 48 (47), 9d",
+					"vers1": "Jēzus sacīja Sīmanim: “Tu esi Pēteris, un uz šīs klints Es uzcelšu savu Baznīcu.”",
+					"resp": "Un elles vārti to neuzvarēs",
+					"vers2": "Dievs to ir nostiprinājis uz mūžiem."
+				}
+			},
+			11:{//Sv. Mārtiņš no Tūras, bīskaps, piemiņas diena
+				"himna":himnaMarinsTurasVesperes,
+				2:{
+					"lasijumstitle": "No Sulpīcija Severa vēstulēm",
+					"lasijumaRef": "(Epist. 3, 6. 9-10. 11. 14-17. 21: SCh 133, 336-344)" + ai(),
+					"lasijumsNos": "Mārtiņš, nabadzīgs un pieticīgs",
+					"lasijumstext": "<p class='paragr'>Mārtiņš jau ilgu laiku iepriekš zināja savas nāves brīdi un bija brīdinājis brāļus, ka tuvojas viņa aiziešana no šīs dzīves. Tajā laikā viņam vajadzēja apmeklēt Kandas draudzi, jo tās garīdznieku starpā bija izcēlušās nesaskaņas un viņš vēlējās tos samierināt. Lai gan viņš zināja, ka viņa dienas šajā pasaulē ir skaitītas, viņš neatteicās doties šajā ceļā, jo uzskatīja, ka viņa tikumīgajai dzīvei tas būtu skaists vainagojums, ja viņam izdotos atjaunot mieru Baznīcā.</p><p class='paragr'>Kādu laiku viņš uzturējās Kandā, pareizāk sakot, tās baznīcā. Kad garīdznieki bija samierināti, viņš gatavojās atgriezties savā klosterī, taču pēkšņi sāka zaudēt spēkus. Viņš sasauca brāļus un paziņoja, ka drīz mirs. Tad visus pārņēma dziļas skumjas, un viņi vienā balsī raudādami sauca: “Tēvs, kādēļ tu mūs pamet? Kam tu atstāj mūs, bāreņus? Tavam ganāmpulkam uzbruks plēsīgi vilki. Kas mūs pasargās no viņu rīkles, kad gans būs kritis? Mēs zinām, ka tu ilgojies būt kopā ar Kristu, taču tava atlīdzība ir droša un nemazināsies, ja tu vēl kādu laiku paliksi pie mums. Labāk apžēlojies par mums, kurus tu atstāj.”</p><p class='paragr'>Šo vaimanu aizkustināts, viņš sāka raudāt, jo viņa sirds vienmēr bija Viešpaties žēlsirdības pilna. Tad, vērsdamies pie Kunga, viņš uz brāļu lūgumiem atbildēja ar šiem vārdiem: “Kungs, ja tavai tautai es vēl esmu vajadzīgs, es neatsakos no darba. Lai notiek tava griba.”</p><p class='paragr'>Ak, kāds neaprakstāms vīrs! Ne smagais darbs viņu salauza, ne nāve uzvarēja. Viņš nedeva priekšroku ne vienam, ne otram: nebaidījās mirt un neatteicās dzīvot. Vienmēr pacēlis acis un rokas pret debesīm, viņš ar neuzvaramu garu nemitējās lūgties. Kad priesteri, kas bija sapulcējušies pie viņa gultas, lūdza viņu pagriezties uz sāniem, lai atvieglotu miesas ciešanas, viņš atbildēja: “Ļaujiet, brāļi, ļaujiet man labāk raudzīties debesīs nekā uz zemi, lai mans gars būtu vērsts uz ceļu, pa kuru tas drīz dosies pie Kunga.” To sacījis, viņš ieraudzīja sev blakus stāvam velnu. “Kādēļ tu te stāvi, asinskārais nezvērs?” viņš iesaucās. “Tu manī neko neatradīsi, ļaunais! Es dodos Ābrahāma klēpī.”</p><p class='paragr'>Ar šiem vārdiem viņš atdeva savu garu debesīm. Prieka pilns, Mārtiņš tika uzņemts Ābrahāma klēpī. Nabadzīgais un pazemīgais Mārtiņš iegāja debesīs, bagāts Dieva žēlastībā.</p>",
+					"atbildesReference":"",//nav
+					"vers1": "Ak, patiesi svētītais, kura mutē nebija viltus, kurš nevienu netiesāja, nevienu nenosodīja!",
+					"resp": "Viņš nekad neko citu nerunāja kā vien par Kristu, mieru un žēlsirdību.",
+					"vers2": "Ak, neaprakstāmais vīrs, kuru ne darbs spēja salauzt, ne nāve uzvarēt, kurš nebaidījās mirt un neatteicās dzīvot!"
+				}
+			},
+			12:{//Sv. Jozafats, bīskaps un moceklis, piemiņas diena
+				"himna": mocekliem.himnaVir,
+				2:{
+					"lasijumstitle": "No pāvesta Pija XI enciklikas “Ecclesiam Dei”",
+					"lasijumaRef": "(AAS 15 [1923], 573.576-577)" + ai(),
+					"lasijumsNos": "Viņš izlēja savas asinis par Baznīcas vienotību",
+					"lasijumstext": "<p class='paragr'>Dieva Baznīca pēc Viņa brīnišķā nodoma ir izveidota tā, lai, piepildoties laikam, Tā kļūtu kā milzīga ģimene, kas ietver pilnīgi visus cilvēkus. To, ka Tā ir Dieva Baznīca, var atpazīt gan pēc vispārējās vienotības, gan citām raksturīgām pazīmēm.</p><p class='paragr'>Kungs Kristus uzticēja saviem apustuļiem uzdevumu, ko pats bija saņēmis no Tēva: “Man ir dota visa vara debesīs un virs zemes. Tāpēc ejiet un dariet par mācekļiem visas tautas.” Viņš vēlējās, lai apustuļus cieši vienotu, pirmkārt, iekšējā saikne – viena un tā pati ticība un mīlestība, kas “caur Svēto Garu ir ielieta mūsu sirdīs,” un, otrkārt, ārējā saikne – viena apustuļa vara pār pārējiem. Tādēļ Viņš piešķīra Pēterim primātu, lai tas uz visiem laikiem būtu viņu vienotības avots un redzamais pamats. Bet, lai šī vienotība un saskaņa viņu vidū pastāvētu vienmēr, Dievs savā gudrībā to it kā apzīmogoja ar svētuma un moceklības zīmogu.</p><p class='paragr'>Abas šīs dāvanas saņēma Jozafats, Polockas arhibīskaps, kas piederēja Austrumu Baznīcas slāvu ritam. Viņu pamatoti uzskata par Austrumu rita slāvu lielu godu un balstu. Tikai retais ir sagādājis savai tautai lielāku godu vai vairāk darījis tās garīgās labklājības labā nekā Jozafats, tās gans un apustulis, īpaši tad, kad viņš kā moceklis izlēja savas asinis par svētās Baznīcas vienotību. Viņš juta, ka Dievs viņu ir iedvesmojis atjaunot vispārēju Baznīcas vienotību, un saprata, ka vislabāk to var panākt, saglabājot slāvu ritu un svētā Bazilija klostera dzīves regulu vienā katoliskajā Baznīcā.</p><p class='paragr'>Viņš īpaši rūpējās par savas tautas atgriešanos vienotībā ar Pētera sēdekli un centās atrast visus iespējamos argumentus, kas palīdzētu veicināt un nostiprināt Baznīcas vienotību. Vispārliecinošākos argumentus viņš smēlās liturģiskajās grāmatās, ko bija apstiprinājuši Baznīcas tēvi un ko plaši lietoja Austrumu kristieši, arī tie, kuri bija atšķēlušies no Baznīcas vienotības. Tā rūpīgi sagatavojies, viņš uzsāka Baznīcas vienotības atjaunošanas darbu. Būdams stingras gribas un vienlaikus smalkjūtīgs cilvēks, viņš guva tik lielus panākumus, ka pretinieki viņu pat iesauca par “dvēseļu zagli.”</p>",
+					"atbildesReference":"Jņ 17, 11b.23.22a",
+					"vers1": "Jēzus lūdzās: Svētais Tēvs, pasargā viņus Tavā vārdā, kuru Tu man devi.",
+					"resp": "Lai viņi ir viens, lai pasaule ticētu, ka Tu mani sūtīji.",
+					"vers2": "Godību, ko Tu man devi, es devu viņiem."
+				}
+			},
+			17:{//Sv. Elizabete no Ungārijas, mūķene, piemiņas diena
+				"himna": sievietem.himna,
+				2:{
+					"lasijumstitle": "No Marburgas Konrāda, svētās Elizabetes garīgā tēva, vēstules",
+					"lasijumaRef": "(Ad pontificem anno 1232: A. Wyss, Hessisches Urkundenbuch I, Leipzig 1879, 31-35)" + ai(),
+					"lasijumsNos": "Elizabete atpazina un mīlēja Kristu nabagajos",
+					"lasijumstext": "<p class='paragr'>Tolaik Elizabetes tikumi īpaši spilgti mirdzēja. Visu mūžu viņa bija mierinājusi nabagos, bet pēc vīra nāves kļuva par izsalkušo apgādātāju. Elizabete lika uzcelt slimnīcu netālu no vienas no savām pilīm, kur viņa deva patvērumu daudziem slimiem un nevarīgiem. Viņa arī dāsni izdalīja žēlastības dāvanas visiem, kas tur lūdza žēlastības dāvanas, un ne tikai šajā slimnīcā, bet arī visās vīra valdījumos, iztērējot visus ienākumus no vīra četrām kņazistēm, un visbeidzot nabadzīgo labā viņa pārdeva visas savas dārglietas un visas greznās drēbes.</p><p class='paragr'>Viņai bija ieradums personīgi apmeklēt katru savu pacientu divas reizes dienā, no rīta un vakarā, un tiem, kas šķita atbaidošāki par citiem, viņa veltīja īpašu personīgo aprūpi. Dažus viņa pabaroja, citiem klāja gultas, citus nesa uz pleciem un veica daudzus citus aprūpes pakalpojumus. Viņas vīrs, svēta piemiņa, izrādīja labu gribu, atzinīgi novērtējot visus viņas darbus. Pēc vīra nāves, tiecoties pēc pilnības augstumiem, viņa ar asarām sāka mani lūgt, lai es ļauju viņai ubagot pie durvīm.</p><p class='paragr'>Tā nu pienāca Lielā Piektdiena, kad altāri parasti tiek atsegti. Viņas pilsētā, kur viņa bija nometinājusi mazākos brāļus, atradās kapela. Tur viņa uzlika rokas uz altāra un vairāku liecinieku klātbūtnē atteicās no savas gribas, visiem pasaulīgajiem priekiem un tā, no kā Glābējs viņai ieteica atteikties Evaņģēlijā. Apzinoties, ka viņu joprojām varētu aprīt pasaulīgās rūpes un šīs zemes pasaulīgais gods, kura viņai netrūka, kamēr viņas vīrs vēl bija dzīvs, viņa neklausīja mani un sekoja man uz Marburgu; šajā pilsētā Elizabete uzcēla slimnīcu, kur viņa pulcēja slimos un nomocītos, bet pie sava galda nosēdināja nabadzīgos un nicinātos.</p><p class='paragr'>Ņemot vērā viņas neparasto aktivitāti, es varu Dieva priekšā apliecināt, ka nekad neesmu redzējis kontemplatīvāku sievieti. Dažas mūķenes un mūki viņu ne reizi vien ir redzējuši atgriežamies no klusas lūgšanas; tad viņas seja brīnišķīgi mirdzēja, un no viņas acīm plūda it kā saules stari. Pirms viņas nāves es uzklausīju viņas grēksūdzi, un, kad es viņai jautāju, ko viņa pavēlēs darīt ar viņas mantu un mājsaimniecības piederumiem, viņa atbildēja, ka viss, kas viņai vēl ir, ir paredzēts nabadzīgajiem. Viņa lūdza, lai visu izdala viņiem, izņemot vienus nabaga svārkus, ko viņa valkāja un kurā viņa vēlējās tikt apglabāta. Pēc šo norādījumu sniegšanas viņa saņēma Kunga Miesu un pēc tam līdz vakaram ilgi runāja par labāko, ko bija dzirdējusi sprediķī; visbeidzot, patiesi novēlējusi visus klātesošos Dievam, viņa izdvesa pēdējo elpu, it kā iegrimstot saldā miegā.</p>",
+					"atbildesReference":"Judt 15, 11 (Vg); Apd 10, 4",
+					"vers1": "Tu rīkojies drosmīgi, tava sirds tika stiprināta, jo tu mīlēji šķīstību.",
+					"resp": "Un tāpēc tevi cildinās uz mūžiem.",
+					"vers2": "Tavas lūgšanas un tavas nabagu dāvanas pacēlušās Dieva priekšā, lai tevi pieminētu."
+				}
+			},
+			21:{//Vissv. Jaunavas Marijas prezentācija templī, piemiņas diena
+				"himna":himnaOfficiumMarijasPrezentacija,
+				2:{
+					"lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
+					"lasijumaRef": "(Sermo 25, 7-8: PL 46, 937-938)" + ai(),
+					"lasijumsNos": "Ko ticībā pieņēma, To ticībā ieņēma",
+					"lasijumstext": "<p class='paragr'>Ieklausieties, lūdzu, ko saka Kungs Kristus, izstiepdams roku pār saviem mācekļiem: „Lūk, mana māte un mani brāļi; un ikviens, kas pilda mana Tēva, kurš mani ir sūtījis, gribu, ir man gan brālis, gan māsa, gan māte.” Vai tad Jaunava Marija nepildīja Tēva gribu – viņa, kas ticībā paļāvās, ticībā ieņēma, kas tika izredzēta, lai no viņas cilvēku vidū piedzimtu mūsu pestīšana, kuru Kristus bija radījis, pirms pats Kristus tapa viņas klēpī? Pildīja, patiesi pildīja svētā Marija Tēva gribu, un tāpēc Marijai bija svarīgāk būt Kristus māceklei nekā Kristus Mātei; lielāka svētlaime viņai bija būt Kristus māceklei nekā Kristus Mātei. Tāpēc Marija bija svētlaimīga, jo jau pirms Mācītāja piedzimšanas nesa Viņu savā klēpī.</p><p class='paragr'>Pārliecinieties, ka tas ir tā, kā es saku. Kad Kungs gāja, ļaužu pūļu pavadīts, un darīja dievišķus brīnumus, kāda sieviete sacīja: „Laimīgs klēpis, kas Tevi nesis!” Svētīgs klēpis, kas Tevi nesis. Bet ko Kungs atbildēja, lai laimi nemeklētu miesā? „Vēl jo vairāk svētīgi tie, kas klausās Dieva vārdu un to glabā.” Tātad arī Marija bija svētlaimīga tāpēc, ka viņa klausījās Dieva vārdu un to glabāja; viņa vairāk glabāja Patiesību savā sirdī nekā miesu savā klēpī. Kristus ir Patiesība, Kristus ir miesa: Kristus kā Patiesība bija Marijas sirdī, Kristus kā miesa – Marijas klēpī. Tas, kas ir sirdī, ir vērtīgāks par to, kas tiek nests klēpī.</p><p class='paragr'>Svētā Marija, svētlaimīgā Marija, tomēr Baznīca ir pārāka par Jaunavu Mariju. Kāpēc? Tāpēc, ka Marija ir Baznīcas daļa, svēts loceklis, izcils loceklis, visizcilākais loceklis, tomēr visas Miesas loceklis. Ja viņa ir visas Miesas loceklis, tad Miesa neapšaubāmi ir pārāka par atsevišķu locekli. Galva ir Kungs, un viss Kristus ir Galva un Miesa. Ko lai vēl saku? Mums ir dievišķa Galva, mūsu Galva ir Dievs.</p><p class='paragr'>Tāpēc, mīļotie, pievērsiet uzmanību sev: arī jūs esat Kristus locekļi, arī jūs esat Kristus Miesa. Pārdomājiet, kā uz jums attiecas Viņa vārdi: „Lūk, mana māte un mani brāļi.” Kā jūs varat kļūt par Kristus māti? „Ikviens, kas klausās un pilda mana Tēva, kurš ir debesīs, gribu, ir mans brālis un māsa, un māte.” Es saprotu, kāpēc Viņš saka „brāļi”, saprotu, kāpēc saka „māsas”, jo mantojums ir viens. Tāpēc Kristus savā žēlsirdībā, būdams vienīgais Dēls, negribēja palikt viens, bet vēlējās, lai mēs kļūtu par Tēva mantiniekiem un Viņa līdzmantiniekiem.</p>",
+					"atbildesReference":"Is 61, 10; Lk 1, 46-47",
+					"vers1": "Es priecādamās priecāšos Kungā, un mana dvēsele gavilēs manā Dievā.",
+					"resp": "Jo Viņš mani ir ieģērbis atpestīšanas drēbēs, kā līgavu, kas greznota ar savām rotām.",
+					"vers2": "Augsti slavē Kungu mana dvēsele, un mans gars gavilē Dievā, manā Pestītājā."
+				}
+			},
+			222:{//nav Sv. Cecīlija, jaunava un mocekle, piemiņas diena
+				"himna": mocekliem.himnaSv,
+				2:{
+					"lasijumstitle": "",
+					"lasijumaRef": "" + ai(),
+					"lasijumsNos": "",
+					"lasijumstext": "<p class='paragr'></p>",
+					"atbildesReference":"",
+					"vers1": "",
+					"resp": "",
+					"vers2": ""
+				}
+			},
+			24:{//Sv. Andrejs Dung-Laks, priesteris, un viņa biedri, mocekļi, piemiņas diena
+				"himna": mocekliem.himna,
+				2:{
+					"lasijumstitle": "No svētā Pāvila Le-Bao-Tinh vēstulēm, kas 1843. gadā nosūtītas Ke-Vinh semināra studentiem",
+					"lasijumaRef": "(Launay A.: Le clergé tonkinois et ses prêtres martyrs, MEP. Paris 1925, pp. 80-83)" + ai(),
+					"lasijumsNos": "Mocekļu līdzdalība Kristus – Galvas uzvarā",
+					"lasijumstext": "<p class='paragr'>Mēs, kristieši, salīdzinājumā ar neticīgajiem jau esam gaisma, kā saka apustulis: „Reiz jūs bijāt tumsa, bet tagad esat gaisma Kungā. Dzīvojiet kā gaismas bērni.” Un citviet viņš saka: „Nakts ir pagājusi, diena ir tuvu. Tāpēc atmetīsim tumsības darbus un ietērpsimies gaismas bruņās. Dzīvosim cienīgi kā dienā.”</p><p class='paragr'>Tomēr salīdzinājumā ar to gaismu, pie kuras mēs nonāksim, pat diena, kurā tagad dzīvojam, vēl ir nakts. Ieklausieties apustulī Pēterī. Viņš stāsta par balsi, kas nāca pie Kunga Kristus no diženās godības: „Tu esi mans mīļotais Dēls, kas man labpatīk.” „Šo balsi,” viņš saka, „mēs dzirdējām nākam no debesīm, kad bijām kopā ar Viņu svētajā kalnā.” Bet, tā kā mēs tur nebijām un šo balsi no debesīm nedzirdējām, Pēteris mums saka: „Mums ir arī vēl drošāks pravietiskais vārds, un jūs labi darāt, to ievērodami kā gaismekli, kas spīd tumšā vietā, līdz uzausīs diena un jūsu sirdīs uzlēks rīta zvaigzne.”</p><p class='paragr'>Kad mūsu Kungs Jēzus Kristus atnāks un, kā saka arī apustulis Pāvils, izgaismos tumsībā apslēpto un atklās siržu nodomus, lai ikviens saņemtu uzslavu no Dieva, tad, pienākot šai dienai, gaismekļi vairs nebūs vajadzīgi. Mums vairs nelasīs praviešus, netiks atvērta apustuļa grāmata, mums nevajadzēs Jāņa liecības un pat pats Evaņģēlijs vairs nebūs vajadzīgs. Tādēļ visi Svētie Raksti, kas šīs pasaules naktī mums bija kā iedegti gaismekļi, lai mēs nepaliktu tumsā, tiks nolikti malā.</p><p class='paragr'>Kad visi šie palīglīdzekļi būs nolikti malā, jo mums vairs nebūs vajadzīga to gaisma, un paši Dieva vīri, ar kuru starpniecību tie mums tika doti, kopā ar mums skatīs šo patieso un spožo Gaismu, ko tad mēs redzēsim? Ar ko tiks barots mūsu prāts? Kas iepriecinās mūsu skatienu? No kurienes nāks tas prieks, ko acs nav redzējusi, auss nav dzirdējusi un kas cilvēka sirdī nav nācis? Ko mēs redzēsim?</p><p class='paragr'>Lūdzu jūs, mīliet kopā ar mani, ticībā skrieniet kopā ar mani. Ilgosimies pēc debesu tēvijas, tieksimies pēc mūsu debesu mājām un apzināsimies, ka šeit esam svešinieki. Ko tad mēs redzēsim? Lai mums atbild Evaņģēlijs: „Iesākumā bija Vārds, un Vārds bija pie Dieva, un Vārds bija Dievs.” Tu nonāksi pie avota, no kura rasa tevi jau ir apslacījusi. Tu ieraudzīsi pašu Gaismu, no kuras stars pa līkumotiem un netiešiem ceļiem ir sasniedzis tavu aptumšoto sirdi. Tu ieraudzīsi šo Gaismu visā tās skaidrībā, un tieši šīs Gaismas skatīšanai un tās spožuma izturēšanai tu tagad tiec šķīstīts. Vismīļie, pats Jānis saka: „Mēs esam Dieva bērni, un vēl nav atklājies, kas mēs būsim. Bet mēs zinām, ka tad, kad Viņš atklāsies, mēs būsim Viņam līdzīgi, jo redzēsim Viņu tādu, kāds Viņš ir.”</p><p class='paragr'>Es jūtu, ka jūsu sirdis kopā ar mani paceļas pretī debesu lietām, taču iznīcīgā miesa apgrūtina dvēseli un zemes mājoklis nomāc prātu, kas nodarbināts ar daudzām domām. Tagad es nolikšu šo grāmatu, un arī jūs katrs dosieties uz savām mājām. Labi mums bija kopīgajā gaismā, labi bija priecāties un līksmot. Bet, kad šķirsimies cits no cita, neatkāpsimies no Viņa.</p>",
+					"atbildesReference":"sal. Ebr 12, 1c-2a.3",
+					"vers1": "Ar izturību dosimies mums priekšā stāvošajā cīņā.",
+					"resp": "Raudzīdamies uz Jēzu, mūsu ticības dibinātāju un piepildītāju.",
+					"vers2": "Domājiet par Viņu, kas izcieta no grēciniekiem tik lielu pārestību pret sevi, lai jūs nepagurtu, salauzti garā."
 				}
 			}
 		}
