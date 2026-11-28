@@ -34,9 +34,9 @@ var officium_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + 
 */
 }
 // lasījumi
-var officiumAdvents = '<p class="psalms1">Vārds, atnācis no debesīm,<br>no Tēva Gaisma sūtītā,<br>kas īstā laikā piedzimi,<br>lai glābtu slimo pasauli:</p><p class="psalms2">Nāc mūsu sirdis apgaismo,<br>ar mīlestību piepildi,<br>lai labā vēsts, kas dzirdēta,<br>liek tumsai beidzot atkāpties.</p><p class="psalms1">Kad nāksi tiesāt pasauli<br>un mūsu sirdis izvētīt,<br>par ļauniem darbiem atmaksāt<br>un balvu pasniegt taisnajiem,</p><p class="psalms2">Jel negantības piedod mums,<br>ko darījām mēs, grēcīgie,<br>un svētlaimīgo kopībā<br>uz mūžiem pieņem debesīs.</p><p class="psalms1">Tev, Kristu, Ķēniņ svētākais,<br>un Tēvam vienmēr gods lai skan<br>ar Svēto Garu, Aizstāvi,<br>uz visiem laikiem mūžīgi. Āmen.</p>';
+var officiumHimnaAdvents = '<p class="psalms1">Vārds, atnācis no debesīm,<br>no Tēva Gaisma sūtītā,<br>kas īstā laikā piedzimi,<br>lai glābtu slimo pasauli:</p><p class="psalms2">Nāc mūsu sirdis apgaismo,<br>ar mīlestību piepildi,<br>lai labā vēsts, kas dzirdēta,<br>liek tumsai beidzot atkāpties.</p><p class="psalms1">Kad nāksi tiesāt pasauli<br>un mūsu sirdis izvētīt,<br>par ļauniem darbiem atmaksāt<br>un balvu pasniegt taisnajiem,</p><p class="psalms2">Jel negantības piedod mums,<br>ko darījām mēs, grēcīgie,<br>un svētlaimīgo kopībā<br>uz mūžiem pieņem debesīs.</p><p class="psalms1">Tev, Kristu, Ķēniņ svētākais,<br>un Tēvam vienmēr gods lai skan<br>ar Svēto Garu, Aizstāvi,<br>uz visiem laikiem mūžīgi. Āmen.</p>';
 
-var officiumAdvents16;
+var officiumHimnaAdvents16;
 
 officium.advents = {
 	"psalmodijs":{

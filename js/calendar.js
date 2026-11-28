@@ -912,7 +912,8 @@ console.log("read => adventa problēmas");
 
 		if (nd === 6 && stunda == 'vesperes') { selectedSvetdiena = gads[d1].svetdiena; }
 		
-		console.log("Lūgšana: ", liturgiskaisLaiks, 'psn:',psn, 'nd:', nd, stunda, 'selectedSvetdiena', selectedSvetdiena, window[liturgiskaisLaiks][psn][nd][stunda].lugsimies);
+		console.log("Lūgšana: ", liturgiskaisLaiks, 'psn:',psn, 'nd:', nd, stunda, 'selectedSvetdiena', selectedSvetdiena, 
+																																				window[liturgiskaisLaiks][psn][nd][stunda].lugsimies);
 		// noklusētā lūgšana
 		noslegLugsana.innerHTML = '<p>' + window[liturgiskaisLaiks][psn][nd][stunda].lugsimies + '</p>';
 		
@@ -926,8 +927,8 @@ console.log("read => adventa problēmas");
 		//( gads[d1].vesperesI == true || gads[d1].datums.getDay() == 0 ) && gads[d1].prior <= gads[d].prior && (stunda == 'vesperes' || stunda == 'vesperesI' || stunda == 'kompletorijs' )
 			console.log('Festum=>Laudes/Vesperes lūgšana', gads[d]);
 			if (gads[d].lugsana) {// iespēja atšķirīgām Vesperu I un II lūgšanām, sk. Kristītājs
-				if (stunda == 'vesperesI') {noslegLugsana.innerHTML = '<p>' + gads[d].lugsana_I + '</p>'; console.log("gads.lugsana_I");}
-				else {noslegLugsana.innerHTML = '<p>' + gads[d].lugsana + '</p>'; console.log("gads.lugsana_II");}
+				if (stunda == 'vesperesI' && gads[d].lugsana_I) {noslegLugsana.innerHTML = '<p>' + gads[d].lugsana_I + '</p>'; console.log("gads.lugsana");}
+				else {noslegLugsana.innerHTML = '<p>' + gads[d].lugsana + '</p>'; console.log("gads.lugsana_I");}
 				} 
 			else { 
 					noslegLugsana.innerHTML = '<p>' + window[liturgiskaisLaiks][psn][nd][stunda].lugsimies + '</p>';
@@ -1348,6 +1349,12 @@ const lasijumastunda = function(){
 	if (gads[d].litlaiks == 'trd') var liturgiskaislaiks = 'gavenis'; // ??? vai nemainās psalmi
 	if (gads[d].litlaiks == 'ldl' || gads[d].litlaiks == 'lokt') var liturgiskaislaiks = 'lieldienas';
 	
+	const velaisAdvents = (// true sākot ar 17.dec.
+		liturgiskaislaiks == 'advents' &&
+		gads[d].datums.getMonth() == 11 &&
+		gads[d].datums.getDate() >= 17
+	);
+	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
 	
 	
@@ -1528,6 +1535,9 @@ if (gads[d]?.lieldienas === undefined) {
 		if (festumHimna !== undefined) { //console.log("Speciala himna", festumHimna);
 			sel.innerHTML = festumHimna;
 		} 
+		else if (liturgiskaislaiks == 'advents') {
+			sel.innerHTML = velaisAdvents ? officiumHimnaAdvents16 : officiumHimnaAdvents;
+			}
  		else if (liturgiskaislaiks == 'gavenis') {//console.log("Gavenis himna", nd, himnaOfficiumGavenisDarbadiena, himnaOfficiumGavenisSvetdiena);
 			if ( psn0 == 6) { console.log("Lielās nedēļas himna")
 				sel.innerHTML = himnaOfficiumLielaNedela;
@@ -1615,9 +1625,7 @@ if (gads[d]?.lieldienas === undefined) {
 else {
 	console.log("Lieldienu LS");
 	lugsana.innerHTML = lasijums_lieldienas_template;
-}	
-
-
+}
 //==bookmark===
 bookMark("lasijumu stunda");
 }
