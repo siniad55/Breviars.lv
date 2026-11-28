@@ -1362,18 +1362,26 @@ if (gads[d]?.lieldienas === undefined) {
 	lugsana.innerHTML = lasijums_template; // izsauc liturģijas pamatu
 	
 	// Svētkiem
-	 var f_ll =''; var f_psn=''; var f_nd=''; var isfestum='';
-	 if (gads[d]?.liturgija) {// festum-0-MarijaiFestum
+	var f_ll =''; var f_psn=''; var f_nd=''; var isfestum='';
+	if (gads[d]?.liturgija) {// festum-0-MarijaiFestum
 		f_ll = gads[d].liturgija.split('-')[0]; // atbilst liturgiskaisLaiks
 		f_psn = gads[d].liturgija.split('-')[1]; // atbilst psn
 		f_nd = gads[d].liturgija.split('-')[2]; // atbilst nd
 		isfestum = 'festum';
-	 }
-	 console.log("Hei=", isfestum);
-	 var specialaLugsana = gads[d].lugsana;
-	 var lasijumaNoslegLugsana = lugsana_pll_sv[psn];
-	 if ( liturgiskaislaiks == 'gavenis') lasijumaNoslegLugsana = gavenis[psn0][nd].laudes.lugsimies;
-	 if ( liturgiskaislaiks == 'lieldienas') lasijumaNoslegLugsana = lieldienas[psn0][nd].laudes.lugsimies;
+	}
+	console.log("Hei=", isfestum);
+	var specialaLugsana = gads[d].lugsana;
+	var lasijumaNoslegLugsana = lugsana_pll_sv[psn];
+	if (liturgiskaislaiks == 'advents') {
+		if (velaisAdvents && nd != 0) {
+			lasijumaNoslegLugsana = advents.advents[adventaDiena].laudes.lugsimies;
+		}
+		else {
+			lasijumaNoslegLugsana = advents[psn0][nd].laudes.lugsimies;
+		}
+	}
+	if ( liturgiskaislaiks == 'gavenis') lasijumaNoslegLugsana = gavenis[psn0][nd].laudes.lugsimies;
+	if ( liturgiskaislaiks == 'lieldienas') lasijumaNoslegLugsana = lieldienas[psn0][nd].laudes.lugsimies;
 	// mēnesis un diena, ja būs svētki
 	var mm = gads[d].datums.getMonth() +1;
 	var dd = gads[d].datums.getDate();
@@ -1400,6 +1408,30 @@ if (gads[d]?.lieldienas === undefined) {
 	//console.log(officium.festum[2][2].ps1);
 	//console.log(officium.psalmodijs[2][2].ps1);  	
 	function Psalmi(psalmodijs, psn, nd){ // psalmodija un atbilžu ielasīšana
+// Adventa psalmodija
+		if (liturgiskaislaiks == 'advents') {
+			const src = (psalmodijs == 'festum')
+				? officium.festum[mm][dd]
+				: officium.advents.psalmodijs[psn0][nd];
+			for (let i = 1; i <= 3; i++) {
+				document.querySelector('#psalms' + i).innerHTML =  window[src['ps' + i]];
+				const ants = document.querySelectorAll('#ant' + i);
+				for (const el of ants) {
+					el.innerHTML = src['ant' + i];
+				}
+			}
+			// Atbilde pēc psalmodijas
+			const atbilde = (
+				velaisAdvents && psalmodijs != 'festum'
+			)
+				? officium.advents.advents?.[adventaDiena]
+				: src;
+			document.querySelector('#responsorijsPs').innerHTML = '<p>\
+				<span class="redbold">℣. </span>' + (atbilde?.atb1 || src.atb1) + '<br>\
+				<span class="redbold">℟. </span>' + (atbilde?.atb2 || src.atb2) + '</p>';
+			return;
+		}// Adventa psalmodija beigas
+	
 		console.log("Izvelas psalmodiju", "Ps ned.", psn, "Ned.d.", nd, "Nedēļa.", psn0);
 		if (psn==0) psn=4; // nepieciešams gavēnim
 /* 		for (i=1; i <= 3; i++) {
@@ -1583,9 +1615,11 @@ if (gads[d]?.lieldienas === undefined) {
 			console.log(i, mm, dd, officium.festum[mm][dd][i].lasijumstitle);
 			lasijums( i, "festum", mm, dd);
 		}
-		else {
-			console.log("lasījums", i, psn, nd);
-			lasijums( i, liturgiskaislaiks, psn, nd);
+		else if (velaisAdvents) {
+			lasijums(i, "advents", "advents", adventaDiena);
+		}
+		else { console.log("lasījums", i, psn, nd);
+			lasijums(i, liturgiskaislaiks, psn, nd);
 		}
 	}
 
