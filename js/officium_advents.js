@@ -949,7 +949,7 @@ officium.advents = {
 			}
 		}
 	},
-	// sākot ar 17.decembri
+	"advents": {// sākot ar 17.decembri
 	17: {
         "atb1": "",
         "atb2": "",
@@ -1142,4 +1142,5 @@ officium.advents = {
             "vers2": ""
         }
     }
+	}
 }

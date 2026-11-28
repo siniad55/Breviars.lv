@@ -1354,6 +1354,7 @@ const lasijumastunda = function(){
 		gads[d].datums.getMonth() == 11 &&
 		gads[d].datums.getDate() >= 17
 	);
+	const adventaDiena = gads[d].datums.getDate(); //turpmāk kodā trijās vietās tiek izmantots mainīgais adventaDiena
 	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
 	
