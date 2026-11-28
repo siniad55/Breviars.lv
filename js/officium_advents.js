@@ -962,5 +962,198 @@ officium.advents = {
 				"vers2": ""
 			}
 		}
-	}
+	},
+	// sākot ar 17.decembri
+	17: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+    18: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	19: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	20: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	21: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	22: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	23: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    },
+	24: {
+        "atb1": "",
+        "atb2": "",
+        1: {
+            "lasijumstitle": "",
+            "lasijumaRef": "",
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        },
+        2: {
+            "lasijumstitle": "",
+            "lasijumaRef": "" + ai(),
+            "lasijumsNos": "",
+            "lasijumstext": "",
+            "atbildesReference": "",
+            "vers1": "",
+            "resp": "",
+            "vers2": ""
+        }
+    }
 }
