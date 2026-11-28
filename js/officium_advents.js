@@ -52,24 +52,20 @@ officium.advents = {
 		},
 		1:{//1/4 nedēļa
 			0:{ // svētdiena
+				...officium.psalmodijs[1][0],
 				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
-				"ps1": "psalms1",
-				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",	
-				"ps2": "psalms2",
-				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
-				"ps3": "psalms3",
+				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
+				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim – jo, lūk, Viņš nāks un nekavēsies.",
 				"atb1": "Skatieties un paceliet savas galvas.",
 				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
+				...officium.psalmodijs[1][1],
 				"ant1": "Kungs, savas žēlsirdības dēļ atpestī mani.",
-				"ps1": "psalms6",
 				"ant2": "Kungs ir patvērums nabagiem ciešanu laikā.",	
-				"ps2": "psalms9I",
 				"ant3": "Es pasludināšu Tavu slavu Sionas meitas vārtos.",
-				"ps3": "psalms9II",
-				"atb1": "Dod man saprātu, un es sargāšu Tavu likumu.",
-				"atb2": "Un ievērošu to no visas savas sirds."
+				"atb1": "Savu žēlsirdību mums rādi, Kungs.",
+				"atb2": "Un dāvā mums savu pestīšanu!"
 			},
 			2:{ // otrdiena
 				"ant1": "Kungs tiesās nabagus pēc taisnības.",
