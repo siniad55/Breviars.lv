@@ -1336,6 +1336,45 @@ bookMark("kompletorijs");
 };
 
 // LASĪJUMA STUNDA
+function IevadpsalmaIzvele(antifona, d, noklusejums = 'bez') {
+    document.querySelector('#ievadPsalmaDropdownContent').innerHTML = '\
+        <a href="#psalms95">Psalms 95 Nāciet, dziedāsim Kungam ar prieku</a>\
+        <a href="#psalms100">Psalms 100 Gavilējiet Kungam, visa zeme!</a>\
+        <a href="#psalms24">Psalms 24 Kungam pieder zeme...</a>\
+        <a href="#psalms67">Psalms 67 Lai Dievs apžēlojas par mums...</a>\
+        <a href="#bez">Bez ievadpsalma</a>';
+    for (const el of document.querySelectorAll('#ievadpsalmsAnt')) {
+        el.innerHTML = antifona;
+    }
+    function raditIevadu(izvele) {
+        const bez = izvele === 'bez';
+        document.querySelector('#containerLaudesIntro').style.display =
+            bez ? 'none' : 'initial';
+        document.querySelector('#containerIevadpsalms').style.display =
+            bez ? 'none' : 'initial';
+        document.querySelector('#containerBezIevadpsalma').style.display =
+            bez ? 'initial' : 'none';
+        if (!bez) {
+            document.querySelector('#ievadpsalms').innerHTML =
+                window[izvele];
+            for (const el of document.querySelectorAll('#containerIevadpsalms #atkartoAnt')) {
+                el.innerHTML = '<span class="redbold">Ant.&nbsp;</span>' + antifona;
+                el.style.display = 'initial';
+            }
+        }
+        lentNoAlleluia(d);
+        sakartotAlleluja(d);
+        easterNoAlleluia(d);
+    }
+    for (const el of document.querySelectorAll('#ievadPsalmaDropdownContent a')) {
+        el.addEventListener('click', function(p) {
+            p.preventDefault();
+            document.querySelector('#ievadPsalmaDropdownContent').classList.remove('show');
+            raditIevadu(this.hash.substring(1));
+        });
+    }
+    raditIevadu(noklusejums);
+}
 const lasijumastunda = function(){
 	console.log('Lasījuma stunda'); 
 	var d = selectedDayId;
@@ -1562,6 +1601,34 @@ if (gads[d]?.lieldienas === undefined) {
 	sel = document.querySelector('#title');
 	sel.innerHTML = "Lasījumu stunda";
 		if (gads[d].N) sel.innerHTML += "<br>" + gads[d].N;
+	// Ievadpsalma antifona
+	const ievadPsn = liturgiskaislaiks == 'parastais'
+		? psalmuNedela(psn0)
+		: psn0;
+	let ievadAntifona =
+		window[liturgiskaislaiks]?.[ievadPsn]?.[nd]?.laudes?.ievdant;
+	// Advents no 17. decembra
+	if (velaisAdvents) {
+		ievadAntifona = adventaDiena == 24
+			? advents[0].ant24
+			: advents[0].ant17;
+	}
+	// Svētku antifona
+	if (gads[d].liturgija) {
+		ievadAntifona =
+			window[f_ll]?.[f_psn]?.[f_nd]?.laudes?.ievdant
+			|| ievadAntifona;
+	}
+	// Dienai īpaši definēta antifona
+	if (gads[d].ievdant) {
+		ievadAntifona = gads[d].ievdant;
+	}
+	// Ievadpsalms pēc noklusējuma netiek rādīts
+	IevadpsalmaIzvele(
+		ievadAntifona || "Nāciet, dziedāsim Kungam ar prieku!",
+		d,
+		'bez'
+	);
 
 	// containerHimna
 	sel = document.querySelector('#himna');
