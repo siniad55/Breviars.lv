@@ -1,4 +1,4 @@
-var officium_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svētdienās un svinībās Te Deum
+var officium_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svētdienās un svinībās Te Deum </p><p class='paragr'>
 /* Struktūra </p><p class='paragr'> <span class='Lieldienas'>, alleluja</span>
 			23:{
 				"himna": ,
@@ -40,16 +40,6 @@ var officiumHimnaAdvents16;
 
 officium.advents = {
 	"psalmodijs":{
-		0:{//template
-				"ant1": "",
-				"ps1": "",
-				"ant2": "",	
-				"ps2": "",
-				"ant3": "",
-				"ps3": "",
-				"atb1": "",
-				"atb2": ""
-		},
 		1:{//1/4 nedēļa
 			0:{ // svētdiena
 				...officium.psalmodijs[1][0],
@@ -338,21 +328,21 @@ officium.advents = {
 	1: {
 		0:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "Pravieša Isaja grāmatas sākums",
+					"lasijumaRef": "1, 1-18",
+					"lasijumsNos": "Rājiens tautai",
+					"lasijumstext": "<p class='paragr'>Jesajas, Āmoca dēla, redzējums, ko viņš redzēja par Jūdu un Jeruzālemi Jūdas ķēniņu Uzijāhu, Jotāma, Āhāza un Hizkijas dienās.</p><p class='paragr'>Klausieties, debesis, un sadzirdi, zeme, jo Kungs runā! Par dēliem es gādāju, audzināju, bet tie man darīja ļaunu! Vērsis zina savu saimnieku un ēzelis, kur saimnieka sile, – bet Israēls nezina un mana tauta nejēdz!</p><p class='paragr'>Vai! grēcīgā tauta, ļaudis, kam smaga vaina, ļaundaru sēkla, izvirtušo dēli – Kungu tie atmetuši, Israēla Svēto nievājuši, muguru uzgriezuši!</p><p class='paragr'>Kādēļ gribat, ka jūs vēl sit? Kādēļ vēl pretojaties? Ik galva ir slima, ik sirds sasirgusi!</p><p class='paragr'>No kāju pēdām līdz galvai nav veselas vietas! Brūces un rētas, sasitumi un pušumi, neizspiesti un nepārsieti, ar eļļu nemiekšķēti!</p><p class='paragr'>Jūsu zeme izdeldēta, jūsu pilsētas ugunī nodedzinātas, zemes augļus jums acu priekšā apēd sveši – zeme izdeldēta un svešinieku nopostīta!</p><p class='paragr'>Pamesta Sionas meita kā būda vīnadārzā, kā patvertne gurķu laukā, kā aplenkta pilsēta!</p><p class='paragr'>Ja Pulku Kungs nebūtu ļāvis izbēgt kaut dažiem no mums, mēs būtu kā Sodoma, Gomorai līdzīgi!</p><p class='paragr'>Klausieties Kunga vārdus, Sodomas varenie! Sadzirdiet mūsu Dieva bauslību, Gomoras ļaudis!</p><p class='paragr'>“Kam man jūsu daudzie upuri,” saka Kungs, “man līdz sātam jūsu sadedzināmo upuru auni un nobaroto lopu treknums! Vēršu, jēru un āžu asinis es nekāroju!</p><p class='paragr'>Kad jūs nākat rādīties man – kas no jums to prasa, ka manu pagalmu mīdāt?!</p><p class='paragr'>Nenesiet vairs nevērtas dāvanas, man riebj jūsu kvēpināmais! Jaunu mēnesi, sabatu un sapulces es nevaru ciest – tās ir krāšņas un grēcīgas! Jūsu mēnešu sākumus un svētkus nīst mana dvēsele, man tie kļuvuši par nastu, esmu paguris nest!</p><p class='paragr'>Kad pletīsiet rokas, es savas acis no jums paslēpšu, pat ja bez mitas lūgsieties, es neklausīšos! Jūsu rokas asiņu pilnas – mazgājieties, šķīstieties, aizvāciet savus ļaunos darbus no manām acīm, beidziet darīt ļaunu, mācieties darīt labu, dzenieties pēc taisnības, lai apspiestais laimīgs, taisnīgi tiesājiet bāreni, aizstāviet atraitni!</p><p class='paragr'>Nu nāciet un norēķināsimies, saka Kungs, ja jūsu grēki būtu kā purpurs, tie būs balti kā sniegs, ja tie būtu karmīnsārti, tie balos kā vilna.</p>",
+					"atbildesReference":"Is 1, 16.18.17",
+					"vers1": "Mazgājieties, esiet tīri! Aizvāciet prom no manām acīm savu darbu ļaunumu.",
+					"resp": "Kaut arī jūsu grēki būtu kā karmīns, tie kļūs balti kā sniegs.",
+					"vers2": "Beidziet nekrietni rīkoties, mācieties darīt labu, meklējiet taisnību."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
+				"lasijumstitle": "No svētā Kirila no Jeruzalemes, bīskapa, katehēzēm",
+				"lasijumaRef": "(Cat. 15, 1-3: PG 33, 870-874)" + ai('no latīņu val.'),
 				"lasijumsNos": "",
 				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
+				"atbildesReference":"sal. Ps 49, 3; 80, 2; 24, 7.9",
 				"vers1": "",
 				"resp": "",
 				"vers2": ""
