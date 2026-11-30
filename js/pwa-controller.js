@@ -51,43 +51,67 @@
         showUpdateNotification();
       }
 
-      registration.addEventListener("updatefound", function () {
+      function watchInstallingWorker() {
         const installingWorker = registration.installing;
-
         if (!installingWorker) return;
 
         console.log("Atrasts jauns Service Worker.");
 
-        installingWorker.addEventListener("statechange", function () {
-          console.log("Service Worker stāvoklis:", installingWorker.state);
-
-          if (installingWorker.state === "installed") {
-            if (navigator.serviceWorker.controller) {
-              // Ja lapa jau tiek kontrolēta, tātad šī ir jauna versija.
-              waitingWorker = registration.waiting || installingWorker;
-
-              console.log("Pieejama jaunāka versija.");
-              showUpdateNotification();
-            } else {
-              // Pirmā instalācija – nav jāprasa atjaunināt.
-              console.log("Saturs saglabāts darbībai bez interneta.");
-            }
+        function handleStateChange() {
+          if (installingWorker.state !== "installed") return;
+          if (navigator.serviceWorker.controller) {
+            waitingWorker = registration.waiting || installingWorker;
+            console.log("Pieejama jaunāka versija.");
+            showUpdateNotification();
+          } else {
+            console.log("Saturs saglabāts darbībai bez interneta.");
           }
-        });
-      });
+        }
 
-      function checkForUpdates() {
-        if (!swRegistration) return;
-        swRegistration.update().catch(function (error) {
-          console.warn("Neizdevās pārbaudīt PWA atjauninājumus:", error);
-        });
+        installingWorker.addEventListener("statechange", handleStateChange);
+        handleStateChange();
       }
 
-      // Pārbaudām uzreiz un reizi stundā, kamēr aplikācija ir atvērta.
-      checkForUpdates();
-      setInterval(checkForUpdates, 60 * 60 * 1000);
+      registration.addEventListener("updatefound", watchInstallingWorker);
+      // Reģistrācijas Promise var izpildīties pēc updatefound.
+      watchInstallingWorker();
 
-      // Android Chrome var apturēt taimerus fonā. Pārbaudām arī atgriežoties.
+      const MIN_CHECK_INTERVAL = 15 * 60 * 1000;
+      const CHECK_INTERVAL = 60 * 60 * 1000;
+
+      let lastUpdateCheck = 0;
+      let checkingForUpdates = false;
+
+      function checkForUpdates() {
+        if (!swRegistration || !navigator.onLine || checkingForUpdates ||
+            swRegistration.installing) return;
+
+        const now = Date.now();
+        if (now - lastUpdateCheck < MIN_CHECK_INTERVAL) return;
+
+        lastUpdateCheck = now;
+        checkingForUpdates = true;
+
+        swRegistration.update()
+          .catch(function (error) {
+            console.warn("Neizdevās pārbaudīt PWA atjauninājumus:", error);
+          })
+          .finally(function () {
+            checkingForUpdates = false;
+          });
+      }
+
+      // Atverot aplikāciju.
+      checkForUpdates();
+
+      // Reizi stundā, kamēr aplikācija ir redzama.
+      setInterval(function () {
+        if (document.visibilityState === "visible") {
+          checkForUpdates();
+        }
+      }, CHECK_INTERVAL);
+
+      // Atgriežoties no fona, ja pagājušas vismaz 15 minūtes.
       document.addEventListener("visibilitychange", function () {
         if (document.visibilityState === "visible") {
           checkForUpdates();
@@ -141,23 +165,14 @@
   }
 
   function applyServiceWorkerUpdate() {
-    if (waitingWorker) {
+    // Izvēlamies aktuālo waiting worker, ja pa šo laiku
+    // fonā sagatavota vēl jaunāka versija.
+    const worker = (swRegistration && swRegistration.waiting) ||
+      (waitingWorker && waitingWorker.state === "installed" ? waitingWorker : null);
+
+    if (worker) {
       console.log("Sūtām SKIP_WAITING jaunajam Service Worker.");
-
-      waitingWorker.postMessage({
-        type: "SKIP_WAITING"
-      });
-
-      return;
-    }
-
-    if (swRegistration && swRegistration.waiting) {
-      console.log("Sūtām SKIP_WAITING reģistrācijas waiting worker.");
-
-      swRegistration.waiting.postMessage({
-        type: "SKIP_WAITING"
-      });
-
+      worker.postMessage({ type: "SKIP_WAITING" });
       return;
     }
 

@@ -1,8 +1,6 @@
 "use strict";
 
 // Versija tiek ņemta no viena kopīga faila.
-// /js/version.js satur:
-// self.BREVIARS_VERSION = "2.280";
 importScripts("js/version.js");
 
 const ver = self.BREVIARS_VERSION;
@@ -10,7 +8,7 @@ const CACHE_NAME = "breviars-v" + ver;
 const vs = "" + ver;
 
 if (!ver) {
-  console.error("BREVIARS_VERSION nav definēts. Pārbaudi /js/version.js.");
+  throw new Error("BREVIARS_VERSION nav definēts.");
 }
 
 // Faili, kas tiek saglabāti offline lietošanai.
@@ -61,18 +59,15 @@ const urlsToCache = [
 	"src/EBGaramond12-Regular.ttf"
 ];
 
-// Šie faili vienmēr vispirms jāmēģina ņemt no tīkla,
-// lai versijas un vadības loģika nenovecotu.
-const networkFirstPaths = [
-  "/",
-  "/index.html",
-  "/js/version.js",
-  "/js/app-loader.js",
-  "/js/pwa-controller.js",
-  "/service-worker.js",
-  "/manifest.json"
-];
+// Visi sagatavotie faili pieder vienai konkrētai versijai.
+const appUrls = new Set(urlsToCache.map(function (path) {
+  return new URL(path, self.registration.scope).href;
+}));
+const homeUrl = new URL("./", self.registration.scope);
+const indexUrl = new URL("index.html", self.registration.scope);
 
+// Pārlūka Service Worker atjauninājuma pārbaude notiek atsevišķi
+// no lapas failu ielādes (updateViaCache: "none").
 // Install – saglabājam aplikācijas pamata failus cache.
 // Šeit neliekam automātisku self.skipWaiting(),
 // jo atjaunošanu kontrolē poga “Atjaunot!” no pwa-controller.js.
@@ -82,7 +77,24 @@ self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(function (cache) {
-        return cache.addAll(urlsToCache);
+        // Jaunā versija tiek sagatavota fonā, nepārrakstot aktīvo cache.
+        // Nelietojam novecojušas HTTP cache kopijas instalācijas laikā.
+        return cache.addAll(urlsToCache.map(function (path) {
+          return new Request(new URL(path, self.registration.scope), {
+            cache: "reload"
+          });
+        })).then(async function () {
+          const cachedVersion = await cache.match(
+            new URL("js/version.js", self.registration.scope).href
+          );
+          const versionText = cachedVersion && await cachedVersion.text();
+          const match = versionText && versionText.match(
+            /BREVIARS_VERSION\s*=\s*["']([^"']+)["']/
+          );
+          if (!match || match[1] !== ver) {
+            throw new Error("Instalācijas laikā mainījusies lietotnes versija.");
+          }
+        });
       })
       .then(function () {
         console.log("App shell cached:", CACHE_NAME);
@@ -129,107 +141,45 @@ self.addEventListener("activate", function (event) {
   );
 });
 
-// Fetch stratēģija:
-// 1) HTML un vadības failiem – network first.
-// 2) CSS/JS ar ?v=, attēliem un fontiem – cache first.
-// 3) Ārējos resursus, piemēram Google Analytics, neaiztiekam.
+// Aktīvās versijas HTML, JS, CSS un pārējie sagatavotie faili
+// vienmēr tiek ņemti no aktīvās versijas cache.
+// Jaunais Service Worker savus failus gatavo atsevišķi.
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") return;
 
-  const requestUrl = new URL(event.request.url);
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
 
-  // Neapstrādājam ārējos pieprasījumus.
-  if (requestUrl.origin !== self.location.origin) {
+  // Sākumlapa ar vai bez query parametriem izmanto to pašu HTML.
+  // Piemēram, datuma parametrs saglabājas pašas lapas URL.
+  if (event.request.mode === "navigate" &&
+      (url.pathname === homeUrl.pathname || url.pathname === indexUrl.pathname)) {
+    event.respondWith(fromAppCache(indexUrl.href));
     return;
   }
 
-  // HTML navigācijas vienmēr mēģinām no tīkla.
-  if (event.request.mode === "navigate") {
-    event.respondWith(networkFirst(event.request, event));
+  if (appUrls.has(url.href)) {
+    event.respondWith(fromAppCache(url.href));
     return;
   }
 
-  // Vadības faili – network first.
-  if (networkFirstPaths.includes(requestUrl.pathname)) {
-    event.respondWith(networkFirst(event.request, event));
-    return;
-  }
-
-  // Pārējie statiskie faili – cache first.
-  event.respondWith(cacheFirst(event.request, event));
+  // Atjauninājuma pārbaudi un citus nesagatavotus resursus
+  // atstājam pārlūka parastajai tīkla/HTTP cache apstrādei.
 });
 
-// Cache Storage ierakstiem paturam fetch eventu dzīvu līdz saglabāšanai.
-// Neaizkavējam atbildes nosūtīšanu lietotājam.
-function saveToCurrentCache(event, request, response) {
-  const responseCopy = response.clone();
-  const saving = caches.open(CACHE_NAME)
-    .then(function (cache) {
-      return cache.put(request, responseCopy);
-    })
-    .catch(function (error) {
-      console.warn("Neizdevās atjaunināt cache:", request.url, error);
-    });
-
-  event.waitUntil(saving);
-}
-
-// Network first: vispirms jaunākā kopija no servera, offline – savs cache.
-function networkFirst(request, event) {
-  return fetch(request, { cache: "reload" })
-    .then(function (networkResponse) {
-      if (isValidResponse(networkResponse)) {
-        saveToCurrentCache(event, request, networkResponse);
-      }
-      return networkResponse;
-    })
-    .catch(async function (error) {
-      const cache = await caches.open(CACHE_NAME);
-      const cachedResponse = await cache.match(request);
-      if (cachedResponse) return cachedResponse;
-
-      if (request.mode === "navigate") {
-        // Promise vērtības nevar savienot ar || bez await!
-        const home = await cache.match("/") || await cache.match("/index.html");
-        if (home) return home;
-      }
-
-      console.warn("Neizdevās ielādēt failu, arī cache nav:", request.url, error);
-      return new Response("Nav pieejams bez interneta savienojuma.", {
-        status: 503,
-        headers: { "Content-Type": "text/plain; charset=utf-8" }
-      });
-    });
-}
-
-// Cache first: statiskiem failiem ar ?v= vispirms savs cache.
-function cacheFirst(request, event) {
-  return caches.open(CACHE_NAME)
-    .then(function (cache) {
-      return cache.match(request);
-    })
-    .then(function (cachedResponse) {
-      if (cachedResponse) return cachedResponse;
-
-      return fetch(request).then(function (networkResponse) {
-        if (isValidResponse(networkResponse)) {
-          saveToCurrentCache(event, request, networkResponse);
-        }
-        return networkResponse;
-      });
-    })
-    .catch(function (error) {
-      console.warn("Neizdevās ielādēt failu:", request.url, error);
-      return new Response("Resurss nav pieejams.", {
-        status: 503,
-        headers: { "Content-Type": "text/plain; charset=utf-8" }
-      });
-    });
-}
-
-// Derīga atbilde cache saglabāšanai.
-function isValidResponse(response) {
-  return response &&
-         response.status === 200 &&
-         response.type === "basic";
+// Neaizvietojam aktīvās versijas failus ar cita laidiena failiem
+// no servera, ja kāds sagatavotais fails vairs nav pieejams.
+async function fromAppCache(url) {
+  try {
+    const cache = await caches.open(CACHE_NAME);
+    const response = await cache.match(url);
+    if (response) return response;
+    console.warn("Aktīvās versijas cache trūkst faila:", url);
+  } catch (error) {
+    console.warn("Neizdevās nolasīt aktīvās versijas cache:", error);
+  }
+  return new Response("Resurss nav pieejams. Atjaunini lietotni.", {
+    status: 503,
+    headers: { "Content-Type": "text/plain; charset=utf-8" }
+  });
 }
