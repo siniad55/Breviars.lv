@@ -353,7 +353,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 						"lasijumstext": "Tāpat kā Svētais, kurš jūs aicināja, topiet arī jūs svēti visā savā dzīves veidā; jo ir rakstīts: “Esiet svēti, jo es esmu svēts.”",
 						"atb1": "Tavi priesteri lai taisnīgumā tērpjas.",
 						"atb2": "Un Tavi svētie lai gavilē.",
-						"lugsimies": "Visvarenais un žēlsirdīgais Dievs, kas dienas vidū dod mums atelpas brīdi, uzlūko labvēlīgi mūsu iesāktos darbus un, izlabojot to, ko esam izdarījuši nepareizi, noved tos līdz Tev patīkamam iznākumam. " + noslegums1
+						"lugsimies": "Visvarenais un žēlsirdīgais Dievs, Tu dienas vidū dod mums atelpas brīdi, uzlūko labvēlīgi mūsu iesāktos darbus un, izlabojot to, ko esam izdarījuši nepareizi, noved tos līdz Tev patīkamam iznākumam. " + noslegums1
 					},
 					9: {
 						"himna": "hinmaDienas_9",
@@ -408,7 +408,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"lasijumstitle": "LASĪJUMS Is 66, 1-2",
 				"lasijumstext": "Tā saka Kungs: “Debesis ir mans tronis, un zeme ir manu kāju pamesls. Kur gan būtu tāds nams, ko jūs man varētu celt, un kur būtu tāda vieta, kas man derētu par atpūtas vietu? Visu pasaules visumu taču ir radījusi mana roka un tā ir cēlies viss, kas pasaulē pastāv,” saka Kungs, “bet es uzlūkoju nabagu un to, kam sagrauzts gars un kas manu vārdu bīstas.”",
 				"atbilde": "responsorijs",
-				"atb1": "Es saucu no visas sirds:* Kungs, uzklausi mani!",
+				"atb1": "No visas sirds es saucu:* Kungs, uzklausi mani!",
 				"atb2": "Es ievērošu Tavus noteikumus.*",
 				"atb3": "Kungs, uzklausi mani!",
 				"magbenant": "Kalposim Kungam svētumā, un Viņš mūs atbrīvos no mūsu ienaidniekiem.",
@@ -481,7 +481,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Kungs, mūsu Dievs, Tu noslēdzi ar savu tautu mūžīgu derību, dari, lai mēs vienmēr atcerētos Tavus lieliskos darbus.",
 					"lugums2": "Pilnveido visu garīgo kārtu Tavā mīlestībā, un uzturi ar miera saiti savus ticīgos gara vienotībā.",
 					"lugums3": "Dari, ka mūsu laicīgo valsti mēs vienmēr būvētu kopā ar Tevi, lai nebūtu veltīgas tās cēlāju pūles.",
-					"lugums4": "Sūti strādniekus savā pļaujā, lai Tavs vārds tiktu slavēts starp tautām.",
+					"lugums4": "Sūti strādniekus savā pļaujā, lai Tavs vārds tiktu slavēts visās tautās.",
 					"lugums5": "Pieskaiti savu svēto pulkam mūsu mirušos tuviniekus un labdarus, un, kad pienāks laiks, pievieno arī mūs svētlaimīgo saimei."
 				},
 				"lugsimies": "Dievs, Tu izgaismo nakti un liec pēc tumsības uzaust gaismai, sniedz mums žēlastību pārlaist šo nakti bez padošanās sātana kārdinājumiem un rīta stundā paust Tev savu pateicību. "+ noslegums1
@@ -856,7 +856,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums2": "Sargā mūsu pāvestu N. un bīskapu N., stiprini viņus ar savu spēku.",
 					"lugums3": "Iepriecini tos, kas meklē sev pienācīgu darbu, lai viņi varētu priecīgi un droši dzīvot.",
 					"lugums4": "Kungs, esi nabagu aizstāvis un viņu atbalsts grūtībās.",
-					"lugums5": "Mēs Tev uzticam visus tos, kuriem viņu dzīves laikā biji uzticējis svēto kalpošanu, lai viņi bez apstājas slavētu Tevi debesu valstībā."
+					"lugums5": "Mēs Tev uzticam visus tos, kuriem viņu dzīves laikā biji uzticējis svēto kalpošanu, lai viņi bez mitas slavētu Tevi debesu valstībā."
 				},
 				"lugsimies": "Visvarenais Dievs, Tu šodien stiprināji savus nederīgos kalpus viņu darbos, pieņem šo mūsu vakara slavas upuri, ko Tev sniedzam kā pateicību par dāvanām, ko esam saņēmuši no Tevis. "+ noslegums1
 			}
@@ -1025,7 +1025,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"ps1": "psalms62",
 				"ps2": "psalms67",
 				"ps3": "kol1",
-				"ant1": "Mēs gaidām uz mūsu cerību svētlaimīgu piepildīšanos un mūsu Pestītāja godības atnākšanu.",
+				"ant1": "Gaidīsim, līdz piepildīsies svētā cerība un parādīsies mūsu Pestītāja godība.",
 				"ant2": "Dieva vaigs pār mums lai gaiši atmirdz, un mūs svētī.",
 				"ant3": "Viņā ir radīts viss, un viss pastāv Viņā.",
 				"lasijumstitle": "LASĪJUMS 1 Pēt 5, 5b-7",
@@ -1041,7 +1041,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Mūžīgais Dievs, Tev tūkstoš gadu ir kā vakarējā diena, kas aizgājusi, dari, lai mēs atcerētos, ka dzīve ir kā zieds, kas no rīta uzzied, bet vakarā novīst.",
 					"lugums2": "Dod saviem ļaudīm mannu, lai tie nesalkst, un dzīvo ūdeni, lai viņiem nemūžam neslāptu.",
 					"lugums3": "Dari, lai Tavi ticīgie tiektos pēc debesu lietām un tās izprastu, kā arī veltītu Tavam godam savus laicīgos darbus un atpūtu.",
-					"lugums4": "Kungs, dod mums labvēlīgu laiku, lai mēs bagātīgi saņemtu zemes augļus.",
+					"lugums4": "Kungs, dod mums labvēlīgus laika apstākļus, lai mēs bagātīgi saņemtu zemes augļus.<br><span class='note'>vai no oktobra līdz aprīlim </span><br>Kungs, atbrīvo mūs no ikvienas samaitāšanas, un izlej svētības pārpilnību pār mūsu mājām.",//maijs-sept un no okt-aprīlim 
 					"lugums5": "Dāvā mirušajiem žēlastību skatīt Tavu vaigu, un ļauj iemantot šo svētlaimi arī mums."
 				},
 				"lugsimies": "Dievs, Tavs vārds ir svēts un Tavu žēlsirdību slavē visas paaudzes, pieņem savas tautas pazemīgās lūgšanas un gādā, lai tā nepārstātu skandēt slavas dziesmas Tavam godam. "+ noslegums1
@@ -1154,9 +1154,9 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"lasijumstitle": "LASĪJUMS Ef 2, 13-16",
 				"lasijumstext": "Tagad Kristū Jēzū jūs, kas citkārt bijāt tālu, esat kļuvuši tuvi, pateicoties Kristus asinīm. Jo Viņš ir mūsu miers. Viņš abas cilvēces daļas savienoja vienā un nojauca šķirošo mūra sienu – ienaidu. Savā miesā Viņš atcēla baušļu Likumu, kas izpaudās priekšrakstos, lai divus cilvēku veidus sevī pārveidotu vienā jaunā cilvēkā, nodibinot mieru, un lai vienus un otrus vienā miesā samierinātu ar Dievu caur krustu, nonāvēdams sevī ienaidu.",
 				"atbilde": "responsorijs",
-				"atb1": "Es piesaukšu visaugsto Kungu,* kas man ir darījis labu.",
+				"atb1": "Es piesaukšu visaugsto Kungu,* Viņš man ir darījis labu.",
 				"atb2": "Viņš sūtīs no debesīm palīdzību un mani izglābs.*",				
-				"atb3": "Kas man ir darījis labu.",
+				"atb3": "Viņš man ir darījis labu.",
 				"magbenant": "Mūsu Dieva lielās žēlsirdības dēļ mūs ir apmeklējusi Gaisma no augstumiem.",
 				"lugumi": "Pielūgsim Kristu, kas ar savām asinīm Svētajā Garā sevi upurēja Tēvam, lai mazgātu mūsu sirdsapziņu no nāves darbiem, un ar skaidru sirdi atzīsim:",
 				"resplugums": "- Tava griba dod mums mieru, Kungs!",
@@ -1217,7 +1217,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"lasijumstitle": "LASĪJUMS 1 Kor 2, 7-10a",
 				"lasijumstext": "Mēs sludinām Dieva gudrības noslēpumu, apslēpto gudrību, ko Dievs pirms mūžiem ir paredzējis mūsu godam. To nav sapratis neviens no šīs pasaules valdniekiem. Jo taču, ja viņi būtu to sapratuši, tad nebūtu piesituši krustā godības Kungu. Bet mēs sludinām, kā tas ir rakstīts, to, “ko acs nav redzējusi, ne auss ir dzirdējusi, ne cilvēka sirdī ir nācis, kādas lietas Dievs ir sagatavojis tiem, kas Viņu mīl.” Un Dievs mums to ir atklājis ar savu Garu.",
 				"atbilde": "responsorijs",
-				"atb1": "Kristus mūsu grēku dēļ miris,* lai mūs aizvestu pie Dieva.",
+				"atb1": "Kristus mūsu grēku dēļ ir miris,* lai mūs aizvestu pie Dieva.",
 				"atb2": "Nonāvēts gan miesā, bet atdzīvināts Garā.*",
 				"atb3": "Lai mūs aizvestu pie Dieva.",
 				"magbenant": "Kungs, atceries savu žēlsirdību, ko Tu apsolīji mūsu tēviem.",
@@ -1243,7 +1243,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"ps3": "psalms8",
 				"ant1": "Tavu žēlsirdību vēstījam agri no rīta, Kungs, un naktī – Tavu uzticību.",
 				"ant2": "Atzīstiet mūsu Dieva lielumu!",
-				"ant3": "Cik brīnišķīgs ir Tavs vārds, Kungs, visā zemē.",
+				"ant3": "Kungs, cik brīnišķīgs ir Tavs vārds visā zemē.",
 				"lasijumstitle": "LASĪJUMS Rom 12, 14-16a",
 				"lasijumstext": "Svētījiet tos, kas jūs vajā; svētījiet un nelādiet! Priecājieties ar priecīgajiem, raudiet ar raudošajiem. Esiet vienprātīgi savā starpā. Neesiet augstprātīgi, bet gan palieciet ar pazemīgajiem.",
 				"atbilde": "responsorijs",
@@ -1757,7 +1757,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					9: {
 						"himna": "hinmaDienas_9",
 						"lasijumstitle": "LASĪJUMS Est 10, 3f (LXX F, 6)",
-						"lasijumstext": "Izraēļa tauta ir tie, kas piesauca Dievu un tika glābti. Kungs izglāba savu tautu un pasargāja mūs no visiem šiem ļaunumiem. Un Dievs darīja zīmes un lielus brīnumus, kas nav noticis pie pagāniem.",
+						"lasijumstext": "Izraēļa tauta ir tie, kas piesauca Kungu. Un Kungs izglāba savu tautu un pasargāja mūs no visiem šiem ļaunumiem, un darīja lielas un varenas zīmes, kādas Viņš nav darījis pie pagāniem.",
 						"atb1": "Es Tev pateicos, Kungs, jo Tu mani uzklausīji.",
 						"atb2": "Tu kļuvi mans glābiņš.",
 						"lugsimies": "Kungs, mēs Tevi lūdzam, dod mums žēlastību sekot Tava Viendzimušā Dēla pacietības paraugam un būt izturīgiem ciešanās. " + noslegums1
@@ -1889,7 +1889,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 		6: {
 			"laudes": {
 				"title": "Sestdienas Laudes (3.nedēļa)",
-				"ievdant": "Kunga ir zeme un viss, kas to piepilda, nāciet Viņu pielūgsim!",
+				"ievdant": "Kungam pieder zeme un viss, kas to piepilda, nāciet Viņu pielūgsim!",
 				"himna": "hinmaLaudes_1_6",
 				"ps1": "psalms119XIX",
 				"ps2": "gudr9",
@@ -2209,7 +2209,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 						"lasijumstitle": "LASĪJUMS 1 Jņ 3, 17-18",
 						"lasijumstext": "Ja kādam ir laicīgā manta un viņš redz savu brāli trūkumu ciešam, bet noslēdz viņam savu sirdi, kā tad viņā var palikt Dieva mīlestība? Bērni, mīlēsim ne ar vārdiem un ne ar mēli, bet gan darbos un patiesībā.",
 						"atb1": "Krietns ir vīrs, kas apžēlojas un aizdod.",
-						"atb2": "Taisnīgais, mūžam piemiņā paliks.",
+						"atb2": "Taisnīgais mūžam piemiņā paliks.",
 						"lugsimies": "Visvarenais, mūžīgais Dievs, Tu dienas trešajā stundā apustuļos ielēji savu Svēto Garu, Iepriecinātāju, sūti arī mūsos šo mīlestības Garu, lai mēs visu priekšā uzticīgi liecinātu par Tevi. " + noslegums1
 					},
 					6: {
@@ -2459,9 +2459,9 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"lasijumstitle": "LASĪJUMS Gal 2, 19b-20",
 				"lasijumstext": "Līdz ar Kristu es esmu piesists krustā, tādējādi dzīvoju vairs ne es, bet manī dzīvo Kristus. Bet tagad, dzīvojot miesā, es dzīvoju ticībā Dieva Dēlam, kas iemīlēja mani un par mani atdeva pats sevi.",
 				"atbilde": "responsorijs",
-				"atb1": "Es piesaukšu visaugsto Kungu,* kas man ir darījis labu.",
+				"atb1": "Es piesaukšu visaugsto Kungu,* Viņš man ir darījis labu.",
 				"atb2": "Viņš sūtīs no debesīm palīdzību un mani izglābs.*",
-				"atb3": "Kas man ir darījis labu.",
+				"atb3": "Viņš man ir darījis labu.",
 				"magbenant": "Mūsu Dieva lielās žēlsirdības dēļ mūs apmeklēja Gaisma no augstumiem.",
 				"lugumi": "Paļāvībā uz Dievu, kas rūpējas par visiem, kurus ir radījis un atpestījis caur savu Dēlu, lūgsimies:",
 				"resplugums": "- Kungs, nostiprini to, ko esi paveicis mūsos!",
@@ -2522,7 +2522,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"lasijumstitle": "LASĪJUMS Rom 8, 1-2",
 				"lasijumstext": "Tagad tiem, kas ir Kristū Jēzū, vairs nav pazudināšanas. Jo Gara likums, kas dod dzīvi Kristū Jēzū, ir atbrīvojis tevi no grēka un nāves likuma.",
 				"atbilde": "responsorijs",
-				"atb1": "Kristus mūsu grēku dēļ miris,* lai mūs aizvestu pie Dieva.",
+				"atb1": "Kristus mūsu grēku dēļ ir miris,* lai mūs aizvestu pie Dieva.",
 				"atb2": "Nonāvēts gan miesā, bet atdzīvināts Garā.*",
 				"atb3": "Lai mūs aizvestu pie Dieva.",
 				"magbenant": "Kungs, atceries savu žēlsirdību, ko Tu apsolīji mūsu tēviem.",

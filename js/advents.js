@@ -679,7 +679,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"ant2": "Lūk, Kungs nāks un visi Viņa svētie līdz ar Viņu, un tajā dienā atspīdēs spoža gaisma, alleluja.",
 				"ant3": "Kungs nāks ar lielu spēku, un ikviens dzīvais redzēs Viņu.",
 				"lasijumstitle": "LASĪJUMS 1 Tes 5, 23-24",
-				"lasijumstext": "Pats miera Dievs lai jūs svētī visā pilnībā, tā ka jūsu gars, dvēsele un miesa tiktu saglabāta bez vainas mūsu Kunga Jēzus Kristus atnākšanai. Tas, kas jūs aicina ir uzticīgs un to Viņš izdarīs.",
+				"lasijumstext": "Pats miera Dievs lai jūs svētī visā pilnībā, tā ka jūsu gars, dvēsele un miesa tiktu saglabāta bez vainas mūsu Kunga Jēzus Kristus atnākšanai. Tas, kas jūs aicina, ir uzticīgs un to Viņš izdarīs.",
 				"atbilde": "responsorijs",
 				"atb1": "Kungs, rādi mums* savu žēlsirdību.",
 				"atb2": "Un dāvā mums savu pestīšanu.*",
