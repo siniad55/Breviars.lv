@@ -343,7 +343,7 @@ officium.advents = {
 				"lasijumstitle": "No svētā Kirila no Jeruzalemes, bīskapa, katehēzēm",
 				"lasijumaRef": "(Cat. 15, 1-3: PG 33, 870-874)" + ai('no latīņu val.'),
 				"lasijumsNos": "Par Jēzus Kristus divām atnākšanām",
-				"lasijumstext": "<p class='paragr'>Mēs pasludinām Kristus atnākšanu, ne tikai pirmo, bet arī otro, kas ir daudz krāšņāka par pirmo. Jo pirmā atklāja Viņa pacietību, bet otrajā Viņš nesīs dievišķās valstības diadēmu.</p><p class='paragr'>Jo mūsu Kungā Jēzū Kristū gandrīz viss ir divējāds. Divas piedzimšanas: viena no Dieva pirms visiem mūžiem, otra no Jaunavas laiku piepildījumā; divas nonākšanas: viena nemanāma, kā lietus uz vilnas, otra redzama, kas vēl ir gaidāma.</p><p class='paragr'>Pirmajā atnākšanā Viņš bija autos ietīts un guldīts silē; otrajā Viņš ietērpsies gaismā kā drānās. Pirmajā Viņš pacieta krustu, nicinādams kaunu; otrajā Viņš atnāks godībā, eņģeļu karapulka ieskauts.</p><p class='paragr'>Tāpēc mēs neapmierināmies tikai ar pirmo atnākšanu, bet gaidām arī otro. Un, kā pirmajā atnākšanā sacījām: „Slavēts, kas nāk Kunga vārdā,” tā to pašu sacīsim arī otrajā, lai kopā ar eņģeļiem, sagaidot un pielūdzot Kungu, sauktu: „Slavēts, kas nāk Kunga vārdā!”</p><p class='paragr'>Pestītājs atnāks nevis tādēļ, lai atkal tiktu tiesāts, bet lai tiesātu tos, kuri Viņu nodeva tiesai. Viņš, kurš agrāk, tiesāts būdams, klusēja, atgādinās ļaundariem, kas uzdrošinājās pret Viņu pastrādāt briesmu darbus, piesizdami Viņu krustā, un sacīs: „To tu darīji, bet es klusēju.”</p><p class='paragr'>Toreiz Viņš saskaņā ar žēlsirdīgo pestīšanas nodomu atnāca, lai mācītu cilvēkus ar lēnprātīgu pārliecināšanu, bet tad viņiem, gribot vai negribot, būs jāpakļaujas Viņa valdīšanai.</p><p class='paragr'>Par abām šīm atnākšanām runā pravietis Malahijs: „Un pēkšņi savā templī atnāks Kungs, kuru jūs meklējat.” Lūk, pirmā atnākšana.</p><p class='paragr'>Savukārt par otro viņš saka: „Un Derības eņģelis, kuru jūs meklējat. Lūk, atnāks visvarenais Kungs. Bet kas izturēs Viņa atnākšanas dienu un kas pastāvēs, kad Viņš parādīsies? Jo Viņš nāk kā kausētāja uguns un kā veļas mazgātāju sārms; Viņš sēdēs, kausēdams un šķīstīdams.”</p><p class='paragr'>Arī Pāvils, rakstīdams Titam, norāda uz abām šīm atnākšanām ar šādiem vārdiem: „Dieva pestījošā žēlastība ir parādījusies visiem cilvēkiem, mācīdama mūs atteikties no bezdievības un pasaulīgām kārībām, lai mēs šajā pasaulē dzīvotu atturīgi, dievbijīgi un taisnīgi, gaidīdami svētlaimīgo cerību un mūsu lielā Dieva un Pestītāja Jēzus Kristus godības atklāšanos.” Vai redzi, kā viņš runā par pirmo atnākšanu, par kuru pateicas, un par otro, kuru mēs gaidām?</p><p class='paragr'>Tāpēc mums ir nodota šāda ticības apliecība, lai mēs ticētu Tam, kurš „uzkāpa debesīs, sēž pie Tēva labās rokas un atkal godībā atnāks tiesāt dzīvos un mirušos, un Viņa valdīšanai nebūs gala.”</p><p class='paragr'>Tātad mūsu Kungs Jēzus Kristus atnāks no debesīm. Viņš atnāks godībā šīs pasaules beigās, pēdējā dienā. Jo šī pasaule sasniegs savu noslēgumu, un radītā pasaule tiks atjaunota.</p>",
+				"lasijumstext": "<p class='paragr'>Mēs pasludinām Kristus atnākšanu, ne tikai pirmo, bet arī otro, kas ir daudz krāšņāka par pirmo. Jo pirmā atklāja Viņa pacietību, bet otrajā Viņš nesīs dievišķās valstības diadēmu.</p><p class='paragr'>Jo mūsu Kungā Jēzū Kristū gandrīz viss ir divkāršs. Divas piedzimšanas: viena no Dieva pirms visiem mūžiem, otra no Jaunavas laiku piepildījumā; divas nonākšanas: viena nemanāma, kā lietus uz vilnas, otra redzama, kas vēl ir gaidāma.</p><p class='paragr'>Pirmajā atnākšanā Viņš bija autos ietīts un guldīts silē; otrajā Viņš ietērpsies gaismā kā drānās. Pirmajā Viņš pacieta krustu, nicinādams kaunu; otrajā Viņš atnāks godībā, eņģeļu karapulka ieskauts.</p><p class='paragr'>Tāpēc mēs neapmierināmies tikai ar pirmo atnākšanu, bet gaidām arī otro. Un, kā pirmajā atnākšanā sacījām: „Slavēts, kas nāk Kunga vārdā,” tā to pašu sacīsim arī otrajā, lai kopā ar eņģeļiem, sagaidot un pielūdzot Kungu, sauktu: „Slavēts, kas nāk Kunga vārdā!”</p><p class='paragr'>Pestītājs atnāks nevis tādēļ, lai atkal tiktu tiesāts, bet lai tiesātu tos, kuri Viņu nodeva tiesai. Viņš, kurš agrāk, tiesāts būdams, klusēja, atgādinās ļaundariem, kas uzdrošinājās pret Viņu pastrādāt briesmu darbus, piesizdami Viņu krustā, un sacīs: „To tu darīji, bet es klusēju.”</p><p class='paragr'>Toreiz Viņš saskaņā ar žēlsirdīgo pestīšanas nodomu atnāca, lai mācītu cilvēkus ar lēnprātīgu pārliecināšanu, bet tad viņiem, gribot vai negribot, būs jāpakļaujas Viņa valdīšanai.</p><p class='paragr'>Par abām šīm atnākšanām runā pravietis Malahijs: „Un pēkšņi savā templī atnāks Kungs, kuru jūs meklējat.” Lūk, pirmā atnākšana.</p><p class='paragr'>Savukārt par otro viņš saka: „Un Derības eņģelis, kuru jūs meklējat. Lūk, atnāks visvarenais Kungs. Bet kas izturēs Viņa atnākšanas dienu un kas pastāvēs, kad Viņš parādīsies? Jo Viņš nāk kā kausētāja uguns un kā veļas mazgātāju sārms; Viņš sēdēs, kausēdams un šķīstīdams.”</p><p class='paragr'>Arī Pāvils, rakstīdams Titam, norāda uz abām šīm atnākšanām ar šādiem vārdiem: „Dieva pestījošā žēlastība ir parādījusies visiem cilvēkiem, mācīdama mūs atteikties no bezdievības un pasaulīgām kārībām, lai mēs šajā pasaulē dzīvotu atturīgi, dievbijīgi un taisnīgi, gaidīdami svētlaimīgo cerību un mūsu lielā Dieva un Pestītāja Jēzus Kristus godības atklāšanos.” Vai redzi, kā viņš runā par pirmo atnākšanu, par kuru pateicas, un par otro, kuru mēs gaidām?</p><p class='paragr'>Tāpēc mums ir nodota šāda ticības apliecība, lai mēs ticētu Tam, kurš „uzkāpa debesīs, sēž pie Tēva labās rokas un atkal godībā atnāks tiesāt dzīvos un mirušos, un Viņa valdīšanai nebūs gala.”</p><p class='paragr'>Tātad mūsu Kungs Jēzus Kristus atnāks no debesīm. Viņš atnāks godībā šīs pasaules beigās, pēdējā dienā. Jo šī pasaule sasniegs savu noslēgumu, un radītā pasaule tiks atjaunota.</p>",
 				"atbildesReference":"sal. Ps 49, 3; 80, 2; 24, 7.9",
 				"responsorijs": "<p>\
 					<span class='redbold'>℣. </span>Raugoties no tālienes, lūk, es redzu nākam Dieva spēku un mākoni, kas apklāj visu zemi.<br>\
@@ -360,46 +360,46 @@ officium.advents = {
 		},
 		1:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "1, 21-27; 2, 1-5",
+					"lasijumsNos": "Sionas tiesa un glābšana. Tautu sapulcināšana",
+					"lasijumstext": "<p class='paragr'>Kā gan par netikli kļuvusi uzticīgā pilsēta, taisnības pilnā?! Tur nakšņoja taisnība, bet tagad – slepkavas! Tavs sudrabs kļuvis par sārņiem, tavs vīns ar ūdeni jaukts! Tavi augstmaņi ir dumpinieki un biedri zagļiem! Visi kukuļus mīl un dāvanām pakaļ skrien! Bāreni taisnīgi netiesā un atraitni nepārstāv strīdā!</p><p class='paragr'>Tādēļ Kungs, Pulku Kungs, Israēla Varenais, saka: “Ai! Es atgūšos no saviem naidniekiem, es atriebšos saviem naidniekiem! Es vērsīšu savu roku pret tevi, es tavus sārņus krāsnī pārkausēšu, nošķiršu nost visu svinu, es došu tev tādus tiesnešus kā iepriekš un padomdevējus kā sākumā, tad tevi sauks par taisnības pilsētu un uzticamo pilsētu!” Siona ar tiesu tiks izpirkta, un tie, kas atgriezīsies, – ar taisnību!</p><p class='paragr'>Šis ir Jesajas, Āmoca dēla, redzējums par Jūdu un Jeruzālemi.</p><p class='paragr'>Tā notiks nākamajās dienās – pār kalnu virsotnēm Kunga nama kalns sliesies, tas pacelsies pār augstienēm, un tecēs pie tā visas tautas, daudzas tautas nāks un teiks: “Iesim, kāpsim Kunga kalnā, uz Jēkaba Dieva namu, lai viņš mums māca savus ceļus, un mēs iesim viņa takās!” – jo no Sionas nāks bauslība un Kunga vārds no Jeruzālemes!</p><p class='paragr'>Viņš tiesās ļaudis, spriedīs par daudzām tautām, tad tie pārkals savus zobenus arklos un savus šķēpus ecēšās – tauta pret tautu vairs zobenu necels un karot vairs nemācīsies. Jēkaba nams! Nāc, iesim Kunga gaismā!</p>",
+					"atbildesReference":"Mih 4, 2; Jņ 4, 25",
+					"vers1": "Nāciet, kāpsim Kunga kalnā un Jēkaba Dieva namā!",
+					"resp": "Viņš mums mācīs savus ceļus, un mēs staigāsim Viņa takās.",
+					"vers2": "Nāks Mesija, kuru sauc par Kristu; kad Viņš nāks, Viņš mums visu pasludinās."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā bīskapa Kārļa Boromeja pastorālajām vēstulēm",
+				"lasijumaRef": "(Acta Ecclesiæ Mediolanensis, t. 2, Lugduni, 1683, 916-917)" + ai(),
+				"lasijumsNos": "Par Adventa laiku",
+				"lasijumstext": "<p class='paragr'>Lūk, vismīļie, tik ļoti godinātais un svinīgais laiks, kā saka Svētais Gars, labvēlīgais laiks, pestīšanas, miera un izlīgšanas diena. Šo laiku senie patriarhi un pravieši tik dedzīgi ilgojās sagaidīt ar daudzām lūgšanām un nopūtām, taisnīgais Simeons to beidzot ieraudzīja ar neizsakāmu prieku, un Baznīca to vienmēr ir tik svinīgi godinājusi. Arī mums šis laiks jāpavada ar dievbijīgu sirdi, slavējot mūžīgo Tēvu un nemitīgi pateicoties Viņam par šajā noslēpumā parādīto žēlsirdību. Jo savā neizmērojamajā mīlestībā pret mums, grēciniekiem, Viņš sūtīja savu viendzimušo Dēlu, lai Tas mūs atbrīvotu no velna tirānijas un varas, aicinātu uz debesīm, ievestu debesu mājokļos, atklātu mums pašu patiesību, mācītu dzīvot taisnīgi, dāvātu mums tikumu sēklas, bagātinātu mūs ar savas žēlastības dārgumiem un visbeidzot savā Dēlā darītu mūs par saviem bērniem un mūžīgās dzīves mantiniekiem.</p><p class='paragr'>Ik gadu svinot šo noslēpumu, Baznīca mums atgādina, ka piemiņa par tik lielu mums parādīto mīlestību ir nemitīgi jāatjauno. Tā mums arī māca, ka Kristus atnākšana ir nesusi labumu ne tikai tiem, kuri dzīvoja Pestītāja laikā, bet ka tās spēks vēl aizvien tiek dāvāts mums visiem, ja ar svētās ticības un sakramentu palīdzību vēlamies saņemt žēlastību, kuru Viņš mums ir nopelnījis, un saskaņā ar to veidot savu dzīvi paklausībā Viņam.</p><p class='paragr'>Baznīca vēlas, lai mēs saprastu, ka, tāpat kā Kristus reiz miesā ienāca pasaulē, Viņš ir gatavs ik stundu un ik mirkli atkal nākt pie mums, ja vien mēs no savas puses novēršam šķēršļus, lai garīgi mājotu mūsu dvēselēs ar savu žēlastību pārpilnību.</p><p class='paragr'>Tāpēc Baznīca kā vismīlošākā māte, kas dedzīgi rūpējas par mūsu pestīšanu, šajā laikā ar himnām, dziedājumiem, citiem Svētā Gara iedvesmotiem vārdiem un ritiem māca mūs, kā ar pateicīgu sirdi pieņemt tik lielu labvēlību un bagātināties ar tās augļiem, lai mēs sagatavotu savu sirdi Kunga Kristus atnākšanai ar ne mazāku rūpību, kā tad, ja Viņš vēl tikai nāktu pasaulē. To pašu mums ar saviem vārdiem un piemēriem ir mācījuši arī Vecās Derības tēvi, lai mēs viņiem līdzinātos.</p>",
+				"atbildesReference":"sal. Jl 2, 15; Is 62, 11; Jer 4, 5",
+				"vers1": "Pūtiet tauri Sionā, sasauciet tautas, pasludiniet tautām un sakiet:",
+				"resp": "Redzi, Dievs, mūsu Glābējs, nāks!",
+				"vers2": "Pasludiniet un dariet to zināmu, stāstiet un sauciet!"
 			}
 		},
 		2:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "2, 6-22; 4, 2-6",
+					"lasijumsNos": "Dieva tiesa",
+					"lasijumstext": "<p class='paragr'>Tu atmeti savus ļaudis, Jēkaba namu, jo tos austrumi pārņēmuši, tie zīlē tāpat kā filistieši, svešinieku bērnu papilnam! Tiem zeme ir pilna sudraba, zelta, bez gala tur dārgumu, tiem zeme pilna ar zirgiem, bez gala tur ratu, pilna tiem zeme ar dievekļiem, tie klanās tiem, ko pašu rokām darinājuši, ko pašu pirkstiem taisījuši!</p><p class='paragr'>To priekšā līkst cilvēks un pieplok vīrs! Nepiedod viņiem! Lien klintī un putekļos slēpies no Kunga šausmām, no Viņa augstības goda!</p><p class='paragr'>Cilvēka acu lepnība nolīks, un vīra iedomība nonīks, vienīgi Kungs paaugstināsies tajā dienā! Tā būs Pulku Kunga diena pret visiem, kas lepni un iedomīgi, it visi, kas augstu kāpuši, – kritīs! Un pret visiem Lebanona ciedriem, augstajiem, slaikajiem, un pret visiem Bāšānas ozoliem, un pret visiem augstajiem kalniem, un pret visām dižajām augstienēm, un pret visiem augstajiem torņiem, un pret visiem stiprajiem mūriem, un pret visiem Taršīšas kuģiem, un pret visiem jaukajiem acu kārumiem!</p><p class='paragr'>Cilvēka lepnība nolīks, un vīra iedomība nonīks, vienīgi Kungs paaugstināsies tajā dienā! Ar dievekļiem tad būs cauri! Lien klinšu plaisās un zemes alās no Kunga šausmām, no Viņa augstības goda, kad Viņš celsies šausmināt zemi!</p><p class='paragr'>Tajā dienā cilvēki aizmetīs savus sudraba dievekļus, savus zelta dievekļus, ko bija taisījuši, lai zemotos žurkām un sikspārņiem! Lien akmeņu spraugās un klinšu aizās no Kunga šausmām, no Viņa augstības goda, kad Viņš celsies šausmināt zemi! Atstājieties no cilvēka, kam dvaša nāsīs, – jo kas gan viņš ir?!</p><p class='paragr'>Tajā dienā Kunga atvase būs rota, krāšņums un lepnums un zemes augļi – lepnums un krāšņums Izraēļa glābtajiem! Tie, kas būs atlikuši Sionā, palikuši Jeruzālemē, tiks saukti par Viņa svētajiem – katrs, kas pierakstīts dzīvot Jeruzālemē!</p><p class='paragr'>Kad Kungs nomazgās Sionas meitu netīrību un Jeruzālemes asinis noskalos ar tiesas garu un dedzinošas svelmes garu, tad Kungs radīs mākoni visapkārt Sionas vaļņiem, un pār visām tās sapulcēm – mākoni dienā un liesmainu uguns spozmi naktī – visu, kas godājams, apsegs, Viņš būs pajumte, kas dienā noēno karstumu, patvērums un slēptuve negaisā un lietū!</p>",
+					"atbildesReference":"Is 2, 11; Mt 24, 30",
+					"vers1": "Cilvēka acu lepnība nolīks, un vīra iedomība nonīks:",
+					"resp": "Un vienīgi Kungs tiks paaugstināts tajā dienā.",
+					"vers2": "Un viņi redzēs Cilvēka Dēlu nākam debesu mākoņos ar spēku un lielu godību."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Gregora no Nazianzas, bīskapa, runām",
+				"lasijumaRef": "(Or. 45, 9.22.26.28: PG 36, 634-635.654.658-659.662)" + ai(),
+				"lasijumsNos": "Ak, brīnišķīgā apmaiņa",
+				"lasijumstext": "<p class='paragr'>Pats Dieva Dēls, kas pastāv pirms visiem mūžiem, neredzamais, neaptveramais, bezmiesīgais, Iesākums no Iesākuma, Gaisma no Gaismas, dzīvības un nemirstības Avots, pirmtēla atveids, nemainīgais zīmogs, visā līdzīgais attēls, Tēva būtības izteiksme un Vārds, Viņš, es saku, nāk pie sava attēla, pieņem miesu miesas dēļ un savienojas ar saprātīgu dvēseli manas dvēseles dēļ, lai ar līdzīgo šķīstītu līdzīgo, un uzņemas visu cilvēcisko, izņemot grēku. Viņš tika ieņemts no Jaunavas, kuras dvēseli un miesu Gars jau iepriekš bija šķīstījis (jo pienācās godināt gan dzemdēšanu, gan augstāk vērtēt jaunavību). Viņš nāca pasaulē kā Dievs, kas pieņēmis cilvēka dabu, sevī vienodams divas savstarpēji pretējas lietas – miesu un garu, no kuriem viens dāvāja dievišķību, bet otrs to saņēma.</p><p class='paragr'>Viņš, kas citus dara bagātus, pats kļūst nabags, jo uzņemas manas miesas nabadzību, lai es iemantotu Viņa dievišķības bagātības. Viņš, kurā ir pilnība, sevi iztukšo, jo uz īsu laiku atsakās no savas godības, lai es kļūtu par Viņa pilnības līdzdalībnieku.</p><p class='paragr'>Kādas gan ir šīs labestības bagātības? Kāds gan ir šis noslēpums attiecībā uz mani? Es saņēmu Dieva attēlu, bet to nesaglabāju. Viņš pieņem manu miesu, lai attēlam dāvātu pestīšanu, bet miesai – nemirstību. Viņš no jauna stājas sadraudzībā ar mums, kas ir daudz brīnišķīgāka par iepriekšējo.</p><p class='paragr'>Caur Dieva pieņemto cilvēka dabu cilvēkam vajadzēja saņemt svētumu, lai Dievs, ar spēku uzvarējis tirānu, mūs atbrīvotu un caur Vidutāju, savu Dēlu, atvestu atpakaļ pie sevis. Dēls to visu īstenoja par godu Tēvam, kuram, kā redzams, Viņš visā pakļaujas.</p><p class='paragr'>Labais Gans, kas atdod savu dzīvību par avīm, devās meklēt nomaldījušos avi kalnos un pakalnos, kur tika nesti upuri. Viņš atrada nomaldījušos avi, pacēla to uz tiem pašiem pleciem, uz kuriem nesa krusta koku, un aizveda to atpakaļ uz debesu dzīvi.</p><p class='paragr'>Priekšā ejošajam gaismeklim seko visspožākā Gaisma, balsij – Vārds, līgavaiņa draugam – Līgavainis. Līgavaiņa draugs sagatavo Kungam izredzētu tautu un ar ūdeni to šķīstī, sagatavodams Garam.</p><p class='paragr'>Mums bija vajadzīgs Dievs, kas pieņemtu miesu un mirtu, lai mēs dzīvotu. Mēs nomirām kopā ar Viņu, lai tiktu šķīstīti; mēs augšāmcēlāmies kopā ar Viņu, jo kopā ar Viņu nomirām; mēs tikām pagodināti kopā ar Viņu, jo kopā ar Viņu augšāmcēlāmies.</p>",
+				"atbildesReference":"sal. Gal 4, 4-5; Ef 2, 4; Rom 8, 3",
+				"vers1": "Lūk, jau ir piepildījies laiks, kurā Dievs sūtīja savu Dēlu uz zemi, dzimušu no Jaunavas, pakļautu Likumam.",
+				"resp": "Lai izpirktu tos, kas bija zem Likuma varas.",
+				"vers2": "Savas lielajās mīlestības dēļ, ar kuru Dievs mūs mīlēja, Viņš sūtīja savu Dēlu grēcīgas miesas izskatā."
 			}
 		},
 		3:{
