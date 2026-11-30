@@ -1320,7 +1320,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Vismīļais Tēvs, mēs Tevi lūdzam par mūsu pāvestu N. un mūsu bīskapu N., aizsargā viņus un svētdari ar savu spēku.",
 					"lugums2": "Dod žēlastību slimajiem justies līdzdalīgiem Kristus ciešanās un vienmēr saņemt no Viņa mierinājumu.",
 					"lugums3": "Uzlūko savā žēlsirdībā bezpajumtniekus, lai viņi spētu atrast dzīvei pienācīgas mājvietas.",
-					"lugums4": "Lūdzu, dod un uzturi zemei augļus, lai visi saņemtu dienišķo maizi.",
+					"lugums4": "Lūdzu, dod un uzturi zemei augļus, lai visi saņemtu dienišķo maizi.<br><span class='note'>vai no oktobra līdz aprīlim </span><br>Pasargā savā labvēlībā mūsu tautu no ļaunā, lai tā baudītu Tavu mieru un laimi.",//maijs-sept un no okt-aprīlim",
 					"lugums5": "Kungs, uzlūko visžēlsirdīgi tos, kas ir beiguši šīszemes gaitas, sniedz viņiem pajumti debesu mājokļos."
 				},
 				"lugsimies": " "+ noslegums1

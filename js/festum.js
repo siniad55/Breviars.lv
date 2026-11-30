@@ -174,7 +174,7 @@ var himnaLaurencijsLaudes = '<p class="psalms1">Kad mocīts tika Laurencijs,<br>
 var himnaDoctorMultiVesperes = himnaGaniMultiVesperes; */
 }
 {// Metropole
-var himnaMetropoleVesperes = '<p class="psalms1">Svēta vieta, miera pilna,<br>jaunā Jeruzaleme,<br>uzcelta kas Debesīs no<br>dzīviem, svētiem akmeņiem,<br>kronējuši eņģeļi to<br>tā kā jaunu līgavu,</p><p class="psalms2">kas no pašām debesīm nāk,<br>draudzenes to pavada,<br>šķīsta, tīra, gatava tā<br>būt par Kunga laulāto.<br>Viņas ielas, viņas mūri<br>ir no zelta tīrākā.</p><p class="psalms1">Pērlēm izrotāti vārti<br>svētnīcai, kas atvērta<br>visiem tiem, kas tikumīgi<br>savu mūžu dzīvoja,<br>vajāšanas pasaulē šai<br>cieta Kristus Vārda dēļ.</p><p class="psalms2">Ļoti smalki apstrādāti,<br>nopulēti akmeņi,<br>kurus, katru savā vietā,<br>ieliek viedais amatnieks,<br>lai tie mūžam stiprinātu<br>Dieva svēto Baznīcu.</p><p class="psalms1">Gods un cieņa lai tiek dota<br>Dievam visuaugstajam,<br>Dievam Tēvam, Dievam Dēlam<br>Svētā Gara vienībā,<br>Viņu slava, vara un spēks<br>pastāv vienmēr, mūžīgi. Āmen.</p>';
+var himnaMetropoleVesperes = '<p class="psalms1">Svēta vieta, miera pilna,<br>jaunā Jeruzaleme,<br>uzcelta kas Debesīs no<br>dzīviem, svētiem akmeņiem,<br>kronējuši eņģeļi to<br>tā kā jaunu līgavu,</p><p class="psalms2">Kas no pašām debesīm nāk,<br>draudzenes to pavada,<br>šķīsta, tīra, gatava tā<br>būt par Kunga laulāto.<br>Viņas ielas, viņas mūri<br>ir no zelta tīrākā.</p><p class="psalms1">Pērlēm izrotāti vārti<br>svētnīcai, kas atvērta<br>visiem tiem, kas tikumīgi<br>savu mūžu dzīvoja,<br>vajāšanas pasaulē šai<br>cieta Kristus Vārda dēļ.</p><p class="psalms2">Ļoti smalki apstrādāti,<br>nopulēti akmeņi,<br>kurus, katru savā vietā,<br>ieliek viedais amatnieks,<br>lai tie mūžam stiprinātu<br>Dieva svēto Baznīcu.</p><p class="psalms1">Gods un cieņa lai tiek dota<br>Dievam visuaugstajam,<br>Dievam Tēvam, Dievam Dēlam<br>Svētā Gara vienībā,<br>Viņu slava, vara un spēks<br>pastāv vienmēr, mūžīgi. Āmen.</p>';
 var himnaMetropoleLaudes = '<p class="psalms1">Alleluja jau skan,<br>slava un Dieva gods,<br>ļaudis Debesīs dzied<br>vienmēr bez apstājas –<br>mūžīgu Alleluja!</p><p class="psalms2">Dziesmu priecīgo dzird<br>eņģeļi Debesīs,<br>gaismā līksmo un sauc,<br>gavilē korī tie –<br>mūžīgu Alleluja!</p><p class="psalms1">Dieva pilsēta skan<br>dziesmās un gavilēs,<br>jūsu līksmība trauc,<br>atbalso tālu tā –<br>mūžīgu Alleluja!</p><p class="psalms2">Lielais Radītāj, Tu,<br>klausies, kā arī mēs<br>slavu, pieder kas Tev,<br>dziedam un līksmojam –<br>mūžīgu Alleluja!</p><p class="psalms1">Kristu slavējam mēs<br>dziesmās un gavilēs,<br>Tev, Visvarenais Dievs,<br>saucam bez apstājas –<br>mūžīgu Alleluja! Āmen.</p>';
 }
 {// Eņģeļi
@@ -186,9 +186,8 @@ var himnaSargengeluVesperes = '<p class="psalms1">Lai teicam eņģeļus, kas sar
 
 }
 {// Visi svētie
-var himnaVisiSvetieLaudes = '<p class="psalms1">Ak, Jēzu, visu Pestītāj,<br>nāc atpirktajiem palīgā<br>un, Dieva Māte žēlīgā,<br>lūdz grēciniekiem glābiņu.</p><p class="psalms2">Jūs, visi Dieva eņģeļi<br>un patriarhu vienības,<br>kā arī svētie pravieši<br>mums žēlastību izlūdziet.</p><p class="psalms1">Gan brālēns Jānis, priekšgājējs,<br>gan debess vārtu Sargātājs,<br>ar apustuļiem pārējiem<br>no ļauna lai mūs atbrīvo.</p> <p class="psalms2">Lai varonīgie mocekļi<br>un uzticīgie priesteri<br>ar sirdskaidrajām jaunavām<br>no grēkiem mazgā tīrus mūs.</p><p class="psalms1">Lai svēto mūku aizlūgums,<br>kam visi svētie piebalso,<br>nāk mūsu lūgsnām palīgā<br>un dod mums dzīvi mūžībā.</p><p class="psalms2">Tev, Kristu, vienmēr gods lai tiek<br>ar Tēvu, Garu kopā dots,<br>par Jūsu gaismu brīnišķo<br>jau līksmo svētie debesīs. Āmen.</p>';
-var himnaVisiSvetieVesperes = '<p class="psalms1">Ak, Kristu, visu Pestītāj,<br>Visvētākajai Jaunavai<br>un visiem svētiem aizbilstot,<br>mūs žēlastībā uzturi.</p><p class="psalms2">Jūs, debess gari svētīgie,<br>no visa ļauna glābiet mūs,<br>gan bijušā, gan esošā,<br>gan tā, kas uzbruks nākotnē.</p><p class="psalms1">Jūs, taisnā Kunga pravieši,<br>un apustuļi dedzīgie,<br>mēs lūdzam nāciet palīgā,<br>mums pestīšanu iemantot.</p><p class="psalms2">Jūs, svētie Dieva mocekļi<br>un liecinieki izcilie<br>ar pastāvīgām lūgšanām<br>uz debesīm mūs aiznesiet.</p><p class="psalms1">Jūs, mūki, svētās jaunavas<br>un visi svētie Debesīs,<br>jel palīdziet mums arī kļūt<br>par Kristus saimes locekļiem.</p><p class="psalms2">Lai Trīsvienībai gods tiek dots,<br>jūs savas balsis pielieciet,<br>lai pienācīgo slavu mēs<br>Tam kopā teiktu priecīgi. Āmen.</p>';
-// var himnaVisiSvetieVesperesII = '<p class="psalms1">Tu svētības dāvinātājs,<br>Palīdzi mums, ak Pestītāj!<br>Tu Jaunava mīļsirdīgā,<br>Lūdz par mums Dievu, žēlīga!</p><p class="psalms2">Jūs, debess gari spēcīgie<br>Un patriarhi cienīgie<br>Jūs pravieši, nemitieties<br>Mums piedošanu izlūgties!</p><p class="psalms1">Svētais Jāni, Kunga priekšteci,<br>Debesu sargs, svētais Pēteri,<br>Jūs apustuļi svētīgie<br>Lūdziet par mums nemitīgi!</p><p class="psalms2">Ticībā stiprie mocekļi,<br>Un dievbijīgie priesteri,<br>Jaunavas šķīstās, palīdziet<br>Svētumā jums līdzināties.</p>'; // Vecā vesperu
+var himnaVisiSvetieLaudes = '<p class="psalms1">Ak, Jēzu, visu Pestītāj,<br>nāc atpirktajiem palīgā<br>un, Dieva Māte žēlīgā,<br>lūdz grēciniekiem glābiņu.</p><p class="psalms2">Jūs, visi Dieva eņģeļi<br>un patriarhu vienības,<br>kā arī svētie pravieši,<br>mums žēlastību izlūdziet.</p><p class="psalms1">Gan brālēns Jānis, priekšgājējs,<br>gan debess vārtu Sargātājs<br>ar apustuļiem pārējiem<br>no ļauna lai mūs atbrīvo.</p> <p class="psalms2">Lai varonīgie mocekļi<br>un uzticīgie priesteri<br>ar sirdskaidrajām jaunavām<br>par grēkiem palīdz gandarīt.</p><p class="psalms1">Lai svēto mūku aizlūgums,<br>kam visi svētie piebalso,<br>nāk mūsu lūgsnām palīgā<br>un dod mums dzīvi mūžīgo.</p><p class="psalms2">Tev, Kristu, vienmēr gods lai tiek<br>ar Tēvu, Garu kopā dots,<br>par Jūsu gaismu brīnišķo<br>jau līksmo svētie debesīs. Āmen.</p>';
+var himnaVisiSvetieVesperes = '<p class="psalms1">Ak, Kristu, visu Pestītāj,<br>Visvētākajai Jaunavai<br>un visiem svētiem aizbilstot,<br>mūs žēlastībā uzturi.</p><p class="psalms2">Jūs, debess gari svētīgie,<br>no visa ļauna glābiet mūs,<br>gan bijušā, gan esošā,<br>gan tā, kas uzbruks nākotnē.</p><p class="psalms1">Jūs, taisnā Kunga pravieši<br>un apustuļi dedzīgie,<br>mēs lūdzam, nāciet palīgā<br>mums pestīšanu iemantot.</p><p class="psalms2">Jūs, svētie Dieva mocekļi<br>un liecinieki izcilie,<br>ar nemitīgām lūgšanām<br>uz debesīm mūs aiznesiet.</p><p class="psalms1">Jūs, mūki, svētās jaunavas<br>un visi svētie Debesīs,<br>jel palīdziet mums arī kļūt<br>par Kristus saimes locekļiem.</p><p class="psalms2">Lai Trīsvienībai gods tiek dots,<br>jūs savas balsis pielieciet,<br>lai pienācīgo slavu mēs<br>Tam kopā teiktu priecīgi. Āmen.</p>';
 }
 {// Mirušo
 var himnaDveselesLaudes = '<p class="psalms1">Ak, Kristu, mūsu cerība,<br>lai saņemtu mēs glābiņu –<br>uz Tevi acis paceļam,<br>kad nāves stunda nomāc mūs.</p><p class="psalms2">Pats arī pieredzēji reiz,<br>ko cilvēks nāves stundā cieš,<br>un Tēvam, galvu noliecot,<br>Tu savu garu atdevi.</p><p class="psalms1">Patiesi! Biji uzņēmies<br>Tu visus mūsu vājumus –<br>ļauj mums ar Tevi kopā ciest<br>un Tēva mājās kopā būt.</p><p class="psalms2">Uz krusta, rokām izplestām,<br>pie savas sirds velc caurdurtās<br>tos, ko pirms nāves nomoka<br>gan bēdas, raizes, slimības.</p><p class="psalms1">Tu elles varu satrieci<br>un debess vārtus atvēri,<br>mūs stiprini, kad ciešam mēs,<br>un dzīvini, kad nomirsim.</p><p class="psalms2">Un brāļi, kuru miesas nu<br>ir nāves miegā grimušas,<br>jau Tevi vaigā uzlūko,<br>ar slavas dziesmām cildina. Āmen.</p>';
@@ -885,9 +884,9 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugumi": "Brāļi, lūgsim Kristu Karali, kurš ir pirms visa un kurā viss pastāv, saucot:",
 				"resplugums": "- Kungs, lai atnāk Tava valstība!",
 				"lugums": {
-					"lugums1": "Kristu, mūsu Ķēniņš un Gans, sapulcini savas avis no visām zemes malām, un baro tās savās zaļajās un auglīgajās ganībās.",
-					"lugums2": "Mūsu Ceļvedis un Glābējs, apvieno visus savā tautā; dziedini slimos, meklē pazudušos, sargā stipros, atsauc atpakaļ tos, kas ir tālu, sapulcini izklīdušos, iedrošini bezcerīgos.",
-					"lugums3": "Mūžīgais Tiesnesis, kad Tu nodosi savu valstību Dievam Tēvam, noliec mūs pie savas labās rokas un dari, lai mēs iemantotu valstību, kas mums ir sagatavota no pasaules radīšanas.",
+					"lugums1": "Kristu, mūsu Ķēniņ un Gans, sapulcini savas avis no visām zemes malām, un baro tās savās zaļajās un auglīgajās ganībās.",
+					"lugums2": "Mūsu Ceļvedi un Glābēj, apvieno visus savā tautā; dziedini slimos, meklē pazudušos, sargā stipros, atsauc atpakaļ tos, kas ir tālu, sapulcini izklīdušos, iedrošini bezcerīgos.",
+					"lugums3": "Mūžīgais Tiesnesi, kad Tu nodosi savu valstību Dievam Tēvam, noliec mūs pie savas labās rokas un dari, lai mēs iemantotu valstību, kas mums ir sagatavota no pasaules radīšanas.",
 					"lugums4": "Miera valdniek, iznīcini kara ieročus un pasludini tautām savu mieru.",
 					"lugums5": "Visu tautu mantiniek, sapulcini cilvēci ar visām tās vērtībām savā Baznīcas valstībā, ko Tēvs Tev ir devis, lai visi atzītu Tevi par Galvu Svētā Gara vienotībā.",
 					"lugums6": "Kristu, pirmdzimtais no mirušajiem un pirmais, kas augšāmcēlies no miega, uzņem mirušos savā augšāmcelšanās godībā."
@@ -905,11 +904,11 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"ant2": "Viņa slava aizsniegsies līdz pat zemes robežām, un Viņš pats būs miers.",
 				"ant3": "Kungs deva Viņam spēku, godu un valstību; un visas tautas, ciltis un valodas Viņam kalpos.",
 				"lasijumstitle": "LASĪJUMS Ef 4, 15-16",
-				"lasijumstext": "Turēdamies pie patiesības mīlestībā, augsim visās lietās līdz tam, kas ir Galva, līdz Kristum. No Viņa visa Miesa, vienota un sasaistīta kopā, pateicoties visādām katru locekli stiprinošām saitēm, attiecīgi viņa darbības mēram, aug augumā, būvēdama sevi mīlestībā.",
+				"lasijumstext": "Mīlestībā turēdamies pie patiesības, augsim visās lietās līdz Viņam, kas ir Galva – Kristus, no kura visa Miesa, vienota un sasaistīta kopā visādām, katru locekli stiprinošām saitēm, atbilstoši katra darbības mēram, aug augumā, būvēdama sevi mīlestībā.",
 				"atbilde": "responsorijs",
-				"atb1": "Lai Tavi svētie, Kungs,* sludina Tavas valstības godību.",
-				"atb2": "Un stāsta par Tavu varenību.*",
-				"atb3": "Lai sludina Tavas valstības godību.",
+				"atb1": "Kungs, lai Tavi svētie,* sludina Tavas valstības godību.",
+				"atb2": "Lai stāsta par Tavu varenību.*",
+				"atb3": "Sludina Tavas valstības godību.",
 				"magbenant": "Kristus, mirušo pirmdzimtais un zemes ķēniņu Valdnieks, padarīja mūs par valstību savam Dievam un Tēvam, alleluja.",
 				"lugumi": "Brāļi, lūgsim Kristu Karali, kurš ir pirms visa un kurā viss pastāv, saucot:",
 				"resplugums": "- Kungs, lai atnāk Tava valstība!",
@@ -990,9 +989,9 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugumi": "Brāļi, lūgsim Kristu Karali, kurš ir pirms visa un kurā viss pastāv, saucot:",
 				"resplugums": "- Kungs, lai atnāk Tava valstība!",
 				"lugums": {
-					"lugums1": "Kristu, mūsu Ķēniņš un Gans, sapulcini savas avis no visām zemes malām, un baro tās savās zaļajās un auglīgajās ganībās.",
-					"lugums2": "Mūsu Ceļvedis un Glābējs, apvieno visus savā tautā; dziedini slimos, meklē pazudušos, sargā stipros, atsauc atpakaļ tos, kas ir tālu, sapulcini izklīdušos, iedrošini bezcerīgos.",
-					"lugums3": "Mūžīgais Tiesnesis, kad Tu nodosi savu valstību Dievam Tēvam, noliec mūs pie savas labās rokas un dari, lai mēs iemantotu valstību, kas mums ir sagatavota no pasaules radīšanas.",
+					"lugums1": "Kristu, mūsu Ķēniņ un Gans, sapulcini savas avis no visām zemes malām, un baro tās savās zaļajās un auglīgajās ganībās.",
+					"lugums2": "Mūsu Ceļvedi un Glābēj, apvieno visus savā tautā; dziedini slimos, meklē pazudušos, sargā stipros, atsauc atpakaļ tos, kas ir tālu, sapulcini izklīdušos, iedrošini bezcerīgos.",
+					"lugums3": "Mūžīgais Tiesnesi, kad Tu nodosi savu valstību Dievam Tēvam, noliec mūs pie savas labās rokas un dari, lai mēs iemantotu valstību, kas mums ir sagatavota no pasaules radīšanas.",
 					"lugums4": "Miera valdniek, iznīcini kara ieročus un pasludini tautām savu mieru.",
 					"lugums5": "Visu tautu mantiniek, sapulcini cilvēci ar visām tās vērtībām savā Baznīcas valstībā, ko Tēvs Tev ir devis, lai visi atzītu Tevi par Galvu Svētā Gara vienotībā.",
 					"lugums6": "Kristu, pirmdzimtais no mirušajiem un pirmais, kas augšāmcēlies no miega, uzņem mirušos savā augšāmcelšanās godībā."
@@ -1791,7 +1790,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -1816,7 +1815,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 						"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-						"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+						"atb1" : "Tā saka Kungs: ““Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 						"lugsimies": ""
 					}
@@ -2608,9 +2607,9 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lasijumstitle": "LASĪJUMS Rom 12, 1-2",
 				"lasijumstext": "Dieva žēlsirdības dēļ es jūs lūdzu, brāļi, lai jūs uzupurētu savu miesu kā dzīvu, svētu, Dievam patīkamu upuri un lai tā ir jūsu apzinātā kalpošana! Un nepielāgojieties šai pasaulei, bet pārveidojiet sevi, atjaunodamies garā, lai jūs varētu saprast, kāda ir Dieva griba: kas ir labs, kas Viņam patīkams un kas pilnīgs.",
 				"atbilde": "responsorijs",
-				"atb1": "Dievs viņai palīdzēs* ar sava vaiga gaismu.",
-				"atb2": "Dievs ir tās vidū, viņa netiks satriekta.*",
-				"atb3": "Dievs viņai palīdzēs.",
+				"atb1": "Dievs viņai palīdzēs* ar savu klātbūtni.",
+				"atb2": "Viņa netiks satriekta, Dievs ir tās vidū.*",
+				"atb3": "Ar savu klātbūtni.",
 				"magbenant": "Debesu valstība ir pielīdzināma tirgotājam, kas meklē labas pērles. Un atradis vienu ļoti vērtīgu pērli, viņš aizgāja un pārdeva visu, kas viņam bija, un nopirka to<span class='Lieldienas'>, alleluja</span>.",
 				"lugumi": "Brāļi, kopā ar visām svētajām sievietēm slavēsim mūsu Pestītāju un sauksim:",
 				"resplugums": "- Nāc, Kungs Jēzu!",
@@ -2699,10 +2698,10 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugsimies": " " + noslegums1
 			}
 		},
-		"SvSievietesSvetki" : {
+/* 		"SvSievietesSvetki" : {
 			"laudes": {
 				"title": "<span id='N'>Sv. N.</span>, Laudes",
-				"ievdant": "Slavēsim mūsu Dievu svētās <span id='G'>N.</span> piemiņas dienā.",
+				"ievdant": "Slavēsim mūsu Dievu svētās <span id='G'>N.</span> svētkos.",
 				"himna": "himnaSievietesLaudes",
 				"ps1": "",
 				"ps2": "",
@@ -2909,6 +2908,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugsimies": " " + noslegums1
 			}
 		},
+ */
 		"Virgins" : {
 			"laudes" :{
 				"title": "<span id='N'>Sv. N.</span>, Laudes",
@@ -3099,7 +3099,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 						"ps2": "psalms124",
 						"ps3": "psalms125",
 						"lasijumstitle": "LASĪJUMS 2 Kor 6, 16b",
-						"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: Es viņos mājošu un starp viņiem staigāšu, un Es būšu viņu Dievs, un viņi būs Mana tauta.",
+						"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: “Es viņos mājošu un starp viņiem staigāšu, un Es būšu viņu Dievs, un viņi būs mana tauta.”",
 						"atb1" : "Lūdziet Jeruzalemei mieru.",
 						"atb2" : "Lai tiem labi klājas, kas mīl tevi!",
 						"lugsimies": ""
@@ -3111,7 +3111,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 						"ps2": "psalms127",
 						"ps3": "psalms128",
 						"lasijumstitle": "LASĪJUMS Jer 7, 2b.4-5a.7a",
-						"lasijumstext": "Klausieties Kunga vārdu, jūs visi no Jūdas, kas ieejat pa šiem vārtiem, lai pielūgtu Kungu. Neuzticieties melu vārdiem, kas saka: “Kunga svētnīca, Kunga svētnīca, tā ir Kunga svētnīca!” Jo tad, kad jūs nopietni izlabosit savu ceļu un savus darbus, tad Es jums ļaušu dzīvot šai vietā.",
+						"lasijumstext": "Klausieties Kunga vārdu, jūs visi, kas ieejat pa šiem vārtiem, lai pielūgtu Kungu. Nepaļaujieties uz melīgām runām, sacīdami: “Kunga svētnīca, Kunga svētnīca, tā ir Kunga svētnīca!” Jo tikai tad, ja jūs patiesi izlabosiet savus ceļus un savus darbus, Es jums ļaušu dzīvot šai vietā.",
 						"atb1" : "Ejiet Viņa vārtos ar pateicības dziesmām.",
 						"atb2" : "Ar himnām – Viņa pagalmos.",
 						"lugsimies": ""
@@ -3254,6 +3254,64 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 		},
 	}
 }
+
+const p = festum[0].SvSievietes;
+festum[0].SvSievietesSvetki = {
+    ...p,
+    laudes: {
+        ...p.laudes,
+		ievdant: "Slavēsim mūsu Dievu svētās <span id='G'>N.</span> svētkos.",
+        ant1: "Mana dvēsele Tev piekļaujas. Tava labā roka atbalsta mani<span class='Lieldienas'>, alleluja</span>.",
+        ant2: "Kunga roka tevi ir darījusi stipru, un tu būsi svētīta uz mūžiem<span class='Lieldienas'>, alleluja</span>.",
+        ant3: "Es gavilēšu un līksmošos Tavā žēlsirdībā, Kungs<span class='Lieldienas'>, alleluja</span>."
+    },
+    dienas: {
+        ...p.dienas,
+        stunda: {
+            ...p.dienas.stunda,
+            3: {
+                ...p.dienas.stunda[3],
+                lasijumstitle: "LASĪJUMS Gal 6, 7b-8",
+                lasijumstext: "Ko cilvēks būs iesējis, to arī pļaus, – kas sēj savā miesā, tas no miesas pļaus iznīcību, bet kas sēj Garā, tas no Gara pļaus mūžīgo dzīvi.",
+                atb1: "Svētīgi tie, kas neaptraipīti ir savās gaitās.",
+                atb2: "Kas dzīvo pēc Kunga likuma."
+            },
+            6: {
+                ...p.dienas.stunda[6],
+                lasijumstitle: "LASĪJUMS 1 Kor 9, 26-27a",
+                lasijumstext: "Es arī tāpat skrienu, taču ne bezmērķīgi, un tāpat cīkstos, taču ne jau kā gaisu kuldams, bet gan šaustu savu miesu un pakļauju to kalpībā.",
+                atb1: "Es sastapu to, kuru mana dvēsele mīl.",
+                atb2: "Es satvēru viņu un nelaidu vaļā."
+            },
+            9: {
+                ...p.dienas.stunda[9],
+                lasijumstitle: "LASĪJUMS Flp 4, 8.9b",
+                lasijumstext: "Brāļi, visu, kas vien ir patiess, kas ir godājams, kas taisnīgs, kas šķīsts, kas patīkams, kam ir laba slava un kas vien ir tikumīgs un kas vien slavējams, to paturiet prātā, – un miera Dievs būs ar jums.",
+                atb1: "Tev, Kungs, es dziedāšu.",
+                atb2: "Es dziedāšu un apdomāšu skaidrības ceļu."
+            }
+        }
+    },
+    vesperes: {
+        ...p.vesperes,
+        ant1: "Kungs, Tava kalpone priecājas par Tavu palīdzību<span class='Lieldienas'>, alleluja</span>.",
+        ant2: "Kā pamati, kas mūžīgi stāv uz klints, tā Dieva baušļi svētas sievietes sirdī<span class='Lieldienas'>, alleluja</span>.",
+        ant3: "Kunga roka viņu ir darījusi stipru, tādēļ viņa būs svētīta uz mūžiem<span class='Lieldienas'>, alleluja</span>."
+    }
+};
+festum[0].SvSievietesZelsird = {
+    ...p,
+    laudes: {
+        ...p.laudes,
+        magbenant: "No tā visi pazīs, ka jūs esat Mani mācekļi, ja jums būs mīlestība vienam pret otru."
+    },
+    vesperes: {
+        ...p.vesperes,
+        lasijumstext: "Mēs zinām, ka tiem, kas mīl Dievu, viss nāk par labu, tiem, kas saskaņā ar Viņa lēmumu ir aicināti. Jo kurus Viņš iepriekš pazina, tos arī iepriekš nozīmēja kļūt līdzīgiem sava Dēla attēlam, lai Viņš būtu pirmdzimtais starp daudziem brāļiem. Bet kurus Viņš iepriekš nozīmēja, tos arī aicināja; un kurus aicināja, tos arī attaisnoja; bet kurus attaisnoja, tos arī pagodināja.",
+        magbenant: "Patiesi Es jums saku: ko jūs esat darījuši vienam no Maniem vismazākajiem brāļiem, to jūs esat Man darījuši. Nāciet, Mana Tēva svētītie, iemantojiet valstību, kas jums ir sagatavota no pasaules radīšanas."
+    }
+};
+
 // festum turpinājums
 festum[1] ={
 		6: { // KUNGA EPIFĀNIJA
@@ -4455,7 +4513,7 @@ festum[5]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -4560,7 +4618,7 @@ festum[5]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -4585,8 +4643,8 @@ festum[5]={
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 						"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-						"atb1" : "Tā saka Kungs: “Līksmojiet un priecājieties”<span class='Lieldienas'>, alleluja</span>.",
-						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.",
+						"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 						"lugsimies": ""
 					}
 				},
@@ -5143,7 +5201,7 @@ festum[7]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -5168,8 +5226,8 @@ festum[7]={
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 						"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-						"atb1" : "Tā saka Kungs: līksmojiet un priecājieties<span class='Lieldienas'>, alleluja</span>.",
-						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.",
+						"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 						"lugsimies": ""
 					}
 				},
@@ -5564,7 +5622,7 @@ festum[7]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -5589,8 +5647,8 @@ festum[7]={
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 						"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-						"atb1" : "Tā saka Kungs: līksmojiet un priecājieties<span class='Lieldienas'>, alleluja</span>.",
-						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.",
+						"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 						"lugsimies": ""
 					}
 				},
@@ -6834,7 +6892,7 @@ festum[9]={
 					"ps2": "",
 					"ps3": "",
 					"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-					"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+					"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 					"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 					"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 					"lugsimies": ""
@@ -6859,8 +6917,8 @@ festum[9]={
 					"ps3": "",
 					"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 					"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-					"atb1" : "Tā saka Kungs: līksmojiet un priecājieties<span class='Lieldienas'>, alleluja</span>.",
-					"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.",
+					"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+					"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 					"lugsimies": ""
 				}
 			},
@@ -7573,7 +7631,7 @@ festum[10]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -7658,8 +7716,8 @@ festum[11]={
 					"lugums1": "Visgudrais Dievs, Tu apustuļus caur Kristu esi izveidojis par Baznīcas pamatu, palīdzi saviem ticīgajiem vienmēr pildīt viņu mācību.",
 					"lugums2": "Tu devi mocekļiem drosmi liecināt par ticību līdz pat asinsizliešanai, dari kristiešus par uzticīgiem Tava Dēla lieciniekiem.",
 					"lugums3": "Tu devi svētajām jaunavām izcilu dāvanu – atdarināt Kristus jaunavību, dari, lai viņas Tev veltīto jaunavību atpazītu kā īpašu Dieva valstības zīmi.",
-					"lugums4": "Tu caur svētajiem visiem atklāj savu klātbūtni, labvēlību un mācību, dari, lai ticīgie, godinot svētos, tuvotos Tev.",
-					"lugums5": "Dāvā mirušajiem mūžīgo dzīvi kopā ar Vissvētāko Jaunavu Mariju, svētlaimīgo Jāzepu un visiem svētajiem, un ar viņu aizbildnību palīdzi arī mums nokļūt šajā debesu sadraudzībā."
+					"lugums4": "Tu caur visiem svētajiem atklāj savu klātbūtni, labvēlību un mācību, dari, lai ticīgie, godinot svētos, tuvotos Tev.",
+					"lugums5": "Dāvā mirušajiem mūžīgo dzīvi kopā ar Vissvētāko Jaunavu Mariju, svēto  Jāzepu un visiem svētajiem, un ar viņu aizbildnību palīdzi arī mums nokļūt šajā debesu sadraudzībā."
 				},
 				"lugsimies": " " + noslegums1
 			},
@@ -7681,7 +7739,7 @@ festum[11]={
 				"atb3": "Un gavilējiet taisnīgie.",
 				"magbenant": "Taisnīgie spīdēs kā saule sava Tēva valstībā, alleluja.",
 				"lugumi": "Priecīgi lūgsim Dievu, visu svēto balvu:",
-				"resplugums": "- Ar svēto aizbildnību glāb mūs, Kungs!",
+				"resplugums": "- Svētajiem aizbilstot, glāb mūs, Kungs!",
 				"lugums": {
 					"lugums1": "Dievs, svētuma avots, Tu svētajos liki atmirdzēt Tavas daudzveidīgās žēlastības brīnumiem; lauj mums, viņus godinot, svinēt Tavu diženumu.",
 					"lugums2": "Mūžīgais Dievs, kas esi nepārspējams savā apredzībā, Tu ar svēto palīdzību mums atklāji arvien pilnīgāku sava Dēla attēlu; dari, lai ar viņu palīdzību mēs arvien vairāk būtu vienoti ar Kristu.",
@@ -7749,7 +7807,7 @@ festum[11]={
 				"ant2": "Dievs viņus ir pārbaudījis un atradis par sevis cienīgiem; tāpēc viņi saņems brīnišķīgu kroni no Kunga rokām.",
 				"ant3": "Kungs Dievs, savās asinīs Tu atguvi mūs no visām ciltīm un valodām, un tautām, un tautībām un padarīji mūs Dievam par valstību.",
 				"lasijumstitle": "LASĪJUMS 2 Kor 6, 16b; 7, 1",
-				"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: es viņos mājošu un starp viņiem staigāšu, un es būšu viņu Dievs, un viņi būs mana tauta. Vismīļie, tā kā mums ir tādi apsolījumi, tīrīsimies no katra miesas un gara traipa un Dieva bijībā sekmēsim savu svēttapšanu!",
+				"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: “Es viņos mājošu un starp viņiem staigāšu, un Es būšu viņu Dievs, un viņi būs mana tauta.” Vismīļie, tā kā mums ir tādi apsolījumi, attīrīsimies no katra miesas un gara traipa un Dieva bijībā sekmēsim savu svēttapšanu!",
 				"atbilde": "responsorijs",
 				"atb1": "Svētie un taisnīgie,* priecājieties Kungā.",
 				"atb2": "Dievs jūs ir izvēlējis sev par īpašumu.*",
@@ -7761,8 +7819,8 @@ festum[11]={
 					"lugums1": "Visgudrais Dievs, Tu apustuļus caur Kristu esi izveidojis par Baznīcas pamatu, palīdzi saviem ticīgajiem vienmēr pildīt viņu mācību.",
 					"lugums2": "Tu devi mocekļiem drosmi liecināt par ticību līdz pat asinsizliešanai, dari kristiešus par uzticīgiem Tava Dēla lieciniekiem.",
 					"lugums3": "Tu devi svētajām jaunavām izcilu dāvanu – atdarināt Kristus jaunavību, dari, lai viņas Tev veltīto jaunavību atpazītu kā īpašu Dieva valstības zīmi.",
-					"lugums4": "Tu caur svētajiem visiem atklāj savu klātbūtni, labvēlību un mācību, dari, lai ticīgie, godinot svētos, tuvotos Tev.",
-					"lugums5": "Dāvā mirušajiem mūžīgo dzīvi kopā ar Vissvētāko Jaunavu Mariju, svētlaimīgo Jāzepu un visiem svētajiem, un ar viņu aizbildnību palīdzi arī mums nokļūt šajā debesu sadraudzībā."
+					"lugums4": "Tu caur visiem svētajiem atklāj savu klātbūtni, labvēlību un mācību, dari, lai ticīgie, godinot svētos, tuvotos Tev.",
+					"lugums5": "Dāvā mirušajiem mūžīgo dzīvi kopā ar Vissvētāko Jaunavu Mariju, svēto  Jāzepu un visiem svētajiem, un ar viņu aizbildnību palīdzi arī mums nokļūt šajā debesu sadraudzībā."
 				},
 				"lugsimies": " " + noslegums1
 			}
@@ -7958,7 +8016,7 @@ festum[11]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 6, 16b",
-						"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: Es viņos mājošu un starp viņiem staigāšu, un Es būšu viņu Dievs, un viņi būs Mana tauta.",
+						"lasijumstext": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka: “Es viņos mājošu un starp viņiem staigāšu, un Es būšu viņu Dievs, un viņi būs mana tauta.”",
 						"atb1" : "Lūdziet Jeruzalemei mieru.",
 						"atb2" : "Lai tiem labi klājas, kas mīl tevi!",
 						"lugsimies": ""
@@ -7970,7 +8028,7 @@ festum[11]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Jer 7, 2b.4-5a.7a",
-						"lasijumstext": "Klausieties Kunga vārdu, jūs visi no Jūdas, kas ieejat pa šiem vārtiem, lai pielūgtu Kungu. Neuzticieties melu vārdiem, kas saka: “Kunga svētnīca, Kunga svētnīca, tā ir Kunga svētnīca!” Jo tad, kad jūs nopietni izlabosit savu ceļu un savus darbus, tad Es jums ļaušu dzīvot šai vietā.",
+						"lasijumstext": "Klausieties Kunga vārdu, jūs visi, kas ieejat pa šiem vārtiem, lai pielūgtu Kungu. Nepaļaujieties uz melīgām runām, sacīdami: “Kunga svētnīca, Kunga svētnīca, tā ir Kunga svētnīca!” Jo tikai tad, ja jūs patiesi izlabosiet savus ceļus un savus darbus, Es jums ļaušu dzīvot šai vietā.",
 						"atb1" : "Ejiet Viņa vārtos ar pateicības dziesmām.",
 						"atb2" : "Ar himnām – Viņa pagalmos.",
 						"lugsimies": ""
@@ -8156,7 +8214,7 @@ festum[11]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS 2 Kor 5, 19b-20",
-						"lasijumstext": "Dievs mums ir uzticējis izlīguma vārdus. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Izlīgstiet ar Dievu!”",
+						"lasijumstext": "Dievs mums ir uzticējis samierināšanas vārdu. Tātad mēs izpildām sūtību Kristus vietā, it kā Dievs runātu caur mums. Mēs lūdzam Kristus vietā: „Samierinieties ar Dievu!”",
 						"atb1" : "Pa visu zemi ir izgājusi to vēsts<span class='Lieldienas'>, alleluja</span>.",
 						"atb2" : "Un to vārdi – līdz pasaules robežām<span class='Lieldienas'>, alleluja</span>.",
 						"lugsimies": ""
@@ -8181,8 +8239,8 @@ festum[11]={
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 41-42",
 						"lasijumstext": "Apustuļi no Augstās Padomes aizgāja priecādamies, jo bija atzīti par cienīgiem Jēzus vārda dēļ ciest negodu. Un viņi nemitējās mācīt ik dienas svētnīcā un mājās un sludināt Evaņģēliju par Kristu – Jēzu.",
-						"atb1" : "Tā saka Kungs: līksmojiet un priecājieties<span class='Lieldienas'>, alleluja</span>.",
-						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.",
+						"atb1" : "Tā saka Kungs: “Priecājieties un gavilējiet<span class='Lieldienas'>, alleluja</span>.",
+						"atb2" : "Jo jūsu vārdi ir ierakstīti Debesīs<span class='Lieldienas'>, alleluja</span>.”",
 						"lugsimies": ""
 					}
 				},
