@@ -60,7 +60,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 						"lasijumstitle": "LASĪJUMS Gal 6, 8 ",
 						"lasijumstext": "Ko cilvēks sēs, to arī pļaus. Kas sēj savā miesā, tas no miesas pļaus iznīcību, bet kas sēj garā, tas no gara pļaus mūžīgo dzīvi.",
 						"atb1": "Kungs, Tavs Vārds uz mūžiem.",
-						"atb2": "Tava uzticamība – uz audžu audzēm."
+						"atb2": "Tava uzticamība – uz paaudžu paaudzēm."
 					},
 					9: {
 						"himna": "hinmaDienas_9",
