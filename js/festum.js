@@ -7287,7 +7287,7 @@ festum[10]={
 				"atb1": "Esi sveicināta, Marija, žēlastības pilnā,* Kungs ir ar Tevi.",
 				"atb2": "Tu esi svētīta starp sievietēm un svētīts ir Tavas miesas auglis.*",
 				"atb3": "Kungs ir ar Tevi.",
-				"magbenant": "Svētā Māte un neskartā Jaunava, godības pilnā pasaules Karaliene, Tavu palīdzību saņem visi, kas svin Tavus svētos svētkus.",
+				"magbenant": "Svētā Māte un neskartā Jaunava, godības pilnā pasaules Karaliene, lai saņem Tavu palīdzību visi, kas dievbijīgi svin Tavu piemiņas dienu.",
 				"lugumi": "Godinot mūsu Pestītāju, kurš ir dzimis no Jaunavas Marijas, lūdzoties teiksim:",
 				"resplugums": "- Kungs, Tava Māte lai aizlūdz par mums!",
 				"lugums": {

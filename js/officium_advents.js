@@ -53,31 +53,18 @@ officium.advents = {
 			},
 			1:{ // pirmdiena
 				...officium.psalmodijs[1][1],
-				"ant1": "Kungs, savas žēlsirdības dēļ atpestī mani.",
-				"ant2": "Kungs ir patvērums nabagiem ciešanu laikā.",	
-				"ant3": "Es pasludināšu Tavu slavu Sionas meitas vārtos.",
 				"atb1": "Savu žēlsirdību mums rādi, Kungs.",
 				"atb2": "Un dāvā mums savu pestīšanu!"
 			},
 			2:{ // otrdiena
-				"ant1": "Kungs tiesās nabagus pēc taisnības.",
-				"ps1": "psalms10I",
-				"ant2": "Tu, Kungs, redzi ciešanas un bēdas.",	
-				"ps2": "psalms10II",
-				"ant3": "Kunga vārdi ir tīri, kā ugunī pārbaudīts sudrabs.",
-				"ps3": "psalms12",
-				"atb1": "Lēnprātīgos Kungs vadīs taisnībā.",
-				"atb2": "Pazemīgajiem mācīs savus ceļus."
+				...officium.psalmodijs[1][2],
+				"atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
+				"atb2": "Taisnas dariet mūsu Dieva takas!"
 			},
 			3:{ // trešdiena
-				"ant1": "Es mīlu Tevi, Kungs, mans spēks!",
-				"ps1": "psalms18I",
-				"ant2": "Kungs izglāba mani, jo Viņš mīlēja mani.",	
-				"ps2": "psalms18II",
-				"ant3": "Tu, Kungs, aizdedz manu lāpu; Tu apgaismosi manu tumsu.",
-				"ps3": "psalms18III",
-				"atb1": "Visi brīnījās par žēlastības vārdiem.",
-				"atb2": "Kas nāca no Viņa mutes."
+				...officium.psalmodijs[1][3],
+				"atb1": "Kungs, mūsu Dievs, atgriez mūs.",
+				"atb2": "Un rādi laipnu savu vaigu, un mēs tiksim izglābti."
 			},
 			4:{ // ceturtdiena
 				"ant1": "Kunga vārds ir vairogs visiem, kas uz Viņu paļaujas.",
@@ -399,29 +386,29 @@ officium.advents = {
 				"atbildesReference":"sal. Gal 4, 4-5; Ef 2, 4; Rom 8, 3",
 				"vers1": "Lūk, jau ir piepildījies laiks, kurā Dievs sūtīja savu Dēlu uz zemi, dzimušu no Jaunavas, pakļautu Likumam.",
 				"resp": "Lai izpirktu tos, kas bija zem Likuma varas.",
-				"vers2": "Savas lielajās mīlestības dēļ, ar kuru Dievs mūs mīlēja, Viņš sūtīja savu Dēlu grēcīgas miesas izskatā."
+				"vers2": "Savas lielās mīlestības dēļ, ar kuru Dievs mūs mīlēja, Viņš sūtīja savu Dēlu grēcīgas miesas izskatā."
 			}
 		},
 		3:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "5, 1-7",
+					"lasijumsNos": "Pret Kunga vīna dārzu",
+					"lasijumstext": "<p class='paragr'>Jel dziedāšu manam mīļajam mana mīļā dziesmu par viņa vīnadārzu!</p><p class='paragr'>Manam mīļajam bija vīnadārzs leknā kalngalā. Viņš to uzraka, akmeņus nolasīja, labiem vīnastādiem apstādīja, vidū uzslēja torni, izcirta vīnspaidu, gaidīja, ka ienāksies vīnogas, bet ienācās skābules!</p><p class='paragr'>Un tagad, Jeruzālemes iemītnieki un Jūdas vīri, spriediet tiesu starp mani un manu vīnadārzu! Ko vēl lai daru savam vīnadārzam, ko neesmu tam darījis?! Es taču cerēju, ka ienāksies vīnogas, bet ienācās skābules?!</p><p class='paragr'>Tagad nu ziniet, ko darīšu savam vīnadārzam! Es tam noņemšu žogu – lai izrij, noplēsīšu mūri – lai izmīda! Par postažu pataisīšu, vairs to ne griezīs, ne cirps, tur sliesies dzelkšņi un ērkšķi, un mākoņiem pavēlēšu nedot tam lietu!</p><p class='paragr'>Pulku Kunga vīnadārzs ir Israēla nams, un Jūdas vīri ir viņa prieka stādi, viņš gaidīja tiesu, un še – asinis, taisnību, un še – brēkšana!</p>",
+					"atbildesReference":"Ps 80 (79), 14.15.3.16.15",
+					"vers1": "Tavu vīnakoku izrakņā meža cūka un lauka zvēri to apgrauž. Redzi, Kungs, un uzmodini savu vareno spēku.",
+					"resp": "Pasargā to, ko iedēstījusi Tava labā roka.",
+					"vers2": "Kungs, debespulku Dievs, paskaties no debesīm, redzi un apmeklē šo vīnakoku."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Bernarda, abata, sprediķiem",
+				"lasijumaRef": "(Sermo 5 in Adventu Domini, 1-3: Opera omnia, Edit. cisterc. 4 [1966], 188-190)" + ai(),
+				"lasijumsNos": "Dieva Vārds nāks pie mums",
+				"lasijumstext": "<p class='paragr'>Mēs zinām, ka Kunga atnākšana ir trīskārša. Starp abām pārējām atnākšanām ir vēl viena – vidējā atnākšana. Abas pārējās ir redzamas, bet šī ir neredzama. Pirmajā atnākšanā Viņš parādījās virs zemes un dzīvoja starp cilvēkiem, kuri, kā Viņš pats liecina, Viņu gan redzēja, gan ienīda. Pēdējā atnākšanā „visa miesa redzēs mūsu Dieva pestīšanu” un „tie raudzīsies uz To, kuru pārdūruši.” Vidējā atnākšana ir apslēpta – tajā vienīgi izredzētie redz Viņu sevī, un viņu dvēseles tiek pestītas. Tātad pirmajā atnākšanā Viņš nāca miesā un nespēkā, vidējā – garā un spēkā, bet pēdējā – godībā un varenībā.</p><p class='paragr'>Šī vidējā atnākšana ir kā ceļš, pa kuru no pirmās atnākšanas nonākam līdz pēdējai. Pirmajā atnākšanā Kristus bija mūsu atpestīšana, pēdējā Viņš atklāsies kā mūsu dzīvība, bet vidējā Viņš ir mūsu atdusa un mierinājums.</p><p class='paragr'>Bet, lai kādam nešķistu, ka tas, ko sakām par šo vidējo atnākšanu, ir izdomāts, klausieties, ko Viņš pats saka: „Ja kas mani mīl, tas ievēros manus vārdus, un mans Tēvs viņu mīlēs, un mēs nāksim pie viņa.” Citviet es lasīju: „Kas bīstas Dieva, darīs labu,” tomēr, manuprāt, par to, kurš mīl, ir sacīts kas vairāk, proti, ka viņš ievēros Viņa vārdus. Kur tad tie ir jāglabā? Bez šaubām, sirdī, kā saka pravietis: „Savā sirdī es glabāju Tavus vārdus, lai negrēkotu pret Tevi.”</p><p class='paragr'>Šādi glabā Dieva vārdu, jo „svētīgi tie, kas to glabā.” Lai tas iespiežas tavas dvēseles dziļumos, lai tas caurstrāvo tavas jūtas un tavu dzīvesveidu. Ēd to, kas labs, un tava dvēsele priecāsies par bagātīgu mielastu. Neaizmirsti ēst savu maizi, lai tava sirds neizkalstu, bet tava dvēsele tiktu bagātīgi paēdināta.</p><p class='paragr'>Ja tu šādi glabāsi Dieva vārdu, nav šaubu, ka arī tas tevi pasargās. Pie tevis nāks Dēls kopā ar Tēvu, nāks lielais Pravietis, kurš atjaunos Jeruzalemi un visu darīs jaunu. Šī atnākšana panāks, ka „tāpat kā esam nesuši zemes cilvēka attēlu, tā nesīsim arī debesu Cilvēka attēlu.” Tāpat kā vecais Ādams bija caurstrāvojis un pārņēmis visu cilvēku, tā tagad lai visu cilvēku pārņem Kristus, kurš viņu visā pilnībā radīja, visā pilnībā atpestīja un visā pilnībā arī pagodinās.</p>",
+				"atbildesReference":"sal. Ps 29 (28), 11; Is 40, 10",
+				"vers1": "Lūk, Kungs nāks, nokāpdams spožumā, un Viņa spēks būs ar Viņu.",
+				"resp": "Lai apmeklētu savu tautu mierā un dāvātu tai mūžīgo dzīvi.",
+				"vers2": "Lūk, mūsu Kungs nāks ar spēku."
 			}
 		},
 		4:{

@@ -1041,7 +1041,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Mūžīgais Dievs, Tev tūkstoš gadu ir kā vakarējā diena, kas aizgājusi, dari, lai mēs atcerētos, ka dzīve ir kā zieds, kas no rīta uzzied, bet vakarā novīst.",
 					"lugums2": "Dod saviem ļaudīm mannu, lai tie nesalkst, un dzīvo ūdeni, lai viņiem nemūžam neslāptu.",
 					"lugums3": "Dari, lai Tavi ticīgie tiektos pēc debesu lietām un tās izprastu, kā arī veltītu Tavam godam savus laicīgos darbus un atpūtu.",
-					"lugums4": "Kungs, dod mums labvēlīgus laika apstākļus, lai mēs bagātīgi saņemtu zemes augļus.<br><span class='note'>vai no oktobra līdz aprīlim </span><br>Kungs, atbrīvo mūs no ikvienas samaitāšanas, un izlej svētības pārpilnību pār mūsu mājām.",//maijs-sept un no okt-aprīlim 
+					"lugums4": "Kungs, dod mums labvēlīgus laika apstākļus, lai mēs bagātīgi saņemtu zemes augļus.<br><span class='note'>Vai arī:</span><br>Kungs, atbrīvo mūs no ikvienas samaitāšanas, un izlej svētības pārpilnību pār mūsu mājām.",//maijs-sept un no okt-aprīlim 
 					"lugums5": "Dāvā mirušajiem žēlastību skatīt Tavu vaigu, un ļauj iemantot šo svētlaimi arī mums."
 				},
 				"lugsimies": "Dievs, Tavs vārds ir svēts un Tavu žēlsirdību slavē visas paaudzes, pieņem savas tautas pazemīgās lūgšanas un gādā, lai tā nepārstātu skandēt slavas dziesmas Tavam godam. "+ noslegums1
@@ -1320,7 +1320,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Vismīļais Tēvs, mēs Tevi lūdzam par mūsu pāvestu N. un mūsu bīskapu N., aizsargā viņus un svētdari ar savu spēku.",
 					"lugums2": "Dod žēlastību slimajiem justies līdzdalīgiem Kristus ciešanās un vienmēr saņemt no Viņa mierinājumu.",
 					"lugums3": "Uzlūko savā žēlsirdībā bezpajumtniekus, lai viņi spētu atrast dzīvei pienācīgas mājvietas.",
-					"lugums4": "Lūdzu, dod un uzturi zemei augļus, lai visi saņemtu dienišķo maizi.<br><span class='note'>vai no oktobra līdz aprīlim </span><br>Pasargā savā labvēlībā mūsu tautu no ļaunā, lai tā baudītu Tavu mieru un laimi.",//maijs-sept un no okt-aprīlim",
+					"lugums4": "Lūdzu, dod un uzturi zemei augļus, lai visi saņemtu dienišķo maizi.<br><span class='note'>Vai arī:</span><br>Pasargā savā labvēlībā mūsu tautu no ļaunā, lai tā baudītu Tavu mieru un laimi.",//maijs-sept un no okt-aprīlim",
 					"lugums5": "Kungs, uzlūko visžēlsirdīgi tos, kas ir beiguši šīszemes gaitas, sniedz viņiem pajumti debesu mājokļos."
 				},
 				"lugsimies": " "+ noslegums1
@@ -1413,7 +1413,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"resplugums": "- Kungs, atjauno savas mīlestības brīnumdarbus!",
 				"lugums": {
 					"lugums1": "Mēs Tev pateicamies, Dievs, ka Tu savu spēku atklāj visā radībā un parādi savu apredzību laika ritējumā.",
-					"lugums2": "Ar Tavu Dēlu, kas sludināja mieru un uzvarēja pie krusta, atbrīvo mūs no nepamatotām bailēm un bezcerības.",
+					"lugums2": "Caur savu Dēlu, kas sludināja mieru un uzvarēja pie krusta, atbrīvo mūs no nepamatotām bailēm un bezcerības.",
 					"lugums3": "Dod žēlastību visiem tiem, kas mīl taisnību un to sargā, lai viņi godprātīgi sadarbotos, būvējot pasauli, kurā pastāv patiess miers.",
 					"lugums4": "Esi līdzās apspiestajiem, atbrīvo ieslodzītos, mierini noskumušos, dod maizi izsalkušajiem un spēku vājajiem, atklāj visiem krusta atnesto uzvaru.",
 					"lugums5": "Tu savu Dēlu pēc nāves un apbedīšanas brīnišķā veidā augšāmcēli godībā, dod žēlastību mirušajiem kopā ar Viņu ieiet dzīvē."
@@ -2253,7 +2253,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 					"lugums1": "Kristu, mūsu spēks, piešķir žēlīgi ticību un pastāvību saviem ticīgajiem, ko esi aicinājis savā patiesībā.",
 					"lugums2": "Kungs, vadi pēc sava sirdsprāta visus tos, kam dota vara pār mums valdīt, virzi viņu prātus tā, lai viņi mūs vestu pa miera ceļu.",
 					"lugums3": "Tu pabaroji ar maizi ļaužu pulkus, pamāci mūs, kā saviem spēkiem palīdzēt badacietējiem.",
-					"lugums4": "Dari, lai valdnieki raizētos ne tikai par saviem piederīgajiem, bet cienītu arī citus cilvēkus un rūpētos par visiem.",
+					"lugums4": "Dari, lai valdnieki rūpētos ne tikai par savu valsti, bet cienītu arī citus un ņemtu vērā visu vajadzības.",
 					"lugums5": "Tad, kad nāksi celt godā visus, kas būs ticējuši Tev, dod mirušajiem ticības brāļiem augšāmcelšanos un svētlaimīgu dzīvi."
 				},
 				"lugsimies": "Lūdzoties Tavā priekšā, Kungs, mēs piesaucam Tavu žēlsirdību, lai mēs savās sirdīs vienmēr pārdomātu to, ko Tev apsolām vārdos. "+ noslegums1
@@ -2550,7 +2550,7 @@ var parastais = { // “”   ,” – saka Kungs, “
 				"ant2": "Es došu jums jaunu sirdi un iedvesīšu jūsos jaunu garu.",
 				"ant3": "No bērnu un zīdaiņu mutes, Kungs, Tu ieguvi slavu.",
 				"lasijumstitle": "LASĪJUMS 2 Pēt 3, 13-15a",
-				"lasijumstext": "Mēs saskaņā ar Viņa apsolījumu gaidām jaunas debesis un jaunu zemi, kurās mājos taisnība. Tādēļ, mīļie, to gaidot, centieties, ka Viņš jūs atrastu mierā – neaptraipītus un nevainojamus, un mūsu Kunga pacietību uzskatiet par glābiņu.",
+				"lasijumstext": "Mēs saskaņā ar Viņa apsolījumu gaidām jaunas debesis un jaunu zemi, kurās mājos taisnība. Tādēļ, mīļotie, to gaidot, centieties, ka Viņš jūs atrastu mierā – neaptraipītus un nevainojamus, un mūsu Kunga pacietību uzskatiet par glābiņu.",
 				"atbilde": "responsorijs",
 				"atb1": "Gavilēs manas lūpas,* kad es Tev dziedāšu.",
 				"atb2": "Mana mēle teiks Tavu taisnību.*",
