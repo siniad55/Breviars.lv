@@ -422,10 +422,10 @@ officium.advents = {
 				"lasijumaRef": "(Cap. 18, 15-17: SCh 121, 325-328)" + ai('no latīņu val.'),
 				"lasijumsNos": "Esiet modri – Viņš nāks atkal",
 				"lasijumstext": "<p class='paragr'>Lai atturētu mācekļus no jautājumiem par savas atnākšanas brīdi, Kristus sacīja: „Par to stundu neviens nezina, nedz eņģeļi, nedz Dēls. Jums nav jāzina laiki vai brīži.” Viņš to apslēpa, lai mēs būtu modri un ikviens no mums domātu, ka tas notiks viņa dzīves laikā. Jo, ja Viņš būtu atklājis, kurā laikā nāks, Viņa atnākšana zaudētu savu pievilcību un pēc tās vairs neilgtos tautas un paaudzes, kuru laikā Viņš parādīsies. Viņš sacīja, ka nāks, bet neteica, kad nāks, un tādēļ visas paaudzes visos laikmetos Viņu dedzīgi gaida.</p><p class='paragr'>Lai gan Kungs ir noteicis savas atnākšanas zīmes, to piepildīšanās laiks tomēr nav skaidri saprotams, jo šīs zīmes dažādos veidos ir parādījušās un pagājušas, turklāt tās vēl aizvien pastāv. Jo Viņa pēdējā atnākšana ir līdzīga pirmajai.</p><p class='paragr'>Tāpat kā taisnīgie un pravieši Viņu gaidīja, domādami, ka Viņš atklāsies viņu dienās, tā arī šodien ikviens ticīgais ilgojas Viņu sagaidīt savā dzīves laikā, jo Viņš nav atklājis savas atnākšanas dienu. Un galvenokārt tādēļ, lai neviens nedomātu, ka Viņš, kura varai un valdīšanai ir pakļauti skaitļi un laiki, pats būtu pakļauts liktenim un noteiktai stundai. Kā gan tas, ko Viņš pats ir noteicis, varētu būt apslēpts Viņam, kurš aprakstījis savas atnākšanas zīmes? Tādējādi ar šiem vārdiem Viņš piešķīra savām zīmēm īpašu nozīmi, lai no tās dienas visas nākamās paaudzes visos laikmetos domātu, ka Viņa atnākšana notiks viņu dzīves laikā.</p><p class='paragr'>Esiet modri, jo, kad miesa guļ, pār mums valda daba, un mūsu darbība notiek nevis pēc mūsu gribas, bet dabas dzinuļu spēka ietekmē. Kad pār dvēseli valda smags miegs, piemēram, mazdūšība vai skumjas, pār to valda ienaidnieks un caur to dara, ko tā nevēlas. Pār dabu valda spēks, bet pār dvēseli – ienaidnieks.</p><p class='paragr'>Tādēļ modrību, ko Kungs pavēlēja, Viņš noteica abām cilvēka daļām: miesai – lai tā sargātos no miegainības, dvēselei – lai tā sargātos no kūtruma un bailīguma, kā arī Raksti saka: „Mostieties, taisnīgie!” un „Es piecēlos un vēl aizvien esmu ar Tevi,” un vēl: „Nezaudējiet drosmi. Tādēļ, saņēmuši šo kalpojumu, mēs nezaudējam drosmi.”</p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"atbildesReference":"Is 55, 3-4; Apd 28, 28",
+				"vers1": "Es noslēgšu ar jums mūžīgu derību, Dāvidam apsolīto žēlsirdību:",
+				"resp": "Redzi, Es viņu iecēlu par liecinieku tautām, par tautu vadoni un pavēlnieku.",
+				"vers2": "Dievs pagāniem sūtījis pestīšanu un tie to dzirdēs."
 			}
 		},
 		5:{
