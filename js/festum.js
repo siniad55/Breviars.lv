@@ -7104,7 +7104,7 @@ festum[10]={
 						"ps2": "",
 						"ps3": "",
 						"lasijumstitle": "LASĪJUMS Apd 5, 17-20",
-						"lasijumstext": "Virspriesteris un visi viņa piekritēji, kas piederēja pie saduceju sektas, cēlās pilni skaudības un apcietināja apustuļus un viņus ieslodzīja publiskajā cietumā. Bet naktī Kunga eņģelis atvēra cietuma durvis un, viņus izvedis, sacīja: “Ejiet un svētnīcā nostājušies sludiniet ļaudīm visus šīs dzīves vārdus.”",
+						"lasijumstext": "Virspriesteris un visi viņa piekritēji, kas piederēja pie saduceju sektas, cēlās pilni skaudības un apcietināja apustuļus un viņus ieslodzīja publiskajā cietumā. Bet naktī Kunga eņģelis atvēra cietuma durvis un, viņus izvedis, sacīja: “Ejiet un svētnīcā nostājušies sludiniet ļaudīm visus mūžīgās dzīves vārdus.”",
 						"atb1" : "Mans Dievs, es dziedāšu Tev eņģeļu priekšā.",
 						"atb2" : "Tavas svētnīcas priekšā kritīšu pie zemes un slavēšu Tavu vārdu.",
 						"lugsimies": ""
@@ -7157,9 +7157,9 @@ festum[10]={
 				"lugums": {
 					"lugums1": "Dievs, Tu iecēli eņģeļus par Tavu brīnumu vēstnešiem, dod, lai mēs, viņiem palīdzot, varētu pasludināt cilvēkiem Tavu varenību.",
 					"lugums2": "Visaugstais Kungs, eņģeļi nemitīgi pasludina Tavu svētumu, dod, lai Tevis slavināšana Baznīcā skan mūžīgi.",
-					"lugums3": "Tu pavēlēji saviem eņģeļiem, lai tie sargātu Tavus kalpus viņu ceļos, dod, lai visi ceļotāji laimīgi kā arī mierīgi un priecīgi atgrieztos savās mājās.",
-					"lugums4": "Tu sūtīji cilvēkiem kā miera vēstnešus eņģeļus, pavēli viņiem, lai tie iedvesmo tautas un to vadītājus vienmēr meklēt mieru.",
-					"lugums5": "Kad Tu izsūtīsi eņģeļus, lai sapulcinātu savus izredzētos no četriem vējiem, liec, lai visi Tavi bērni tiktu pieskaitīti izredzētajiem."
+					"lugums3": "Tu pavēlēji saviem eņģeļiem, lai tie sargātu Tavus kalpus viņu ceļos, dod, lai visi ceļotāji laimīgi, kā arī mierīgi un priecīgi atgrieztos savās mājās.",
+					"lugums4": "Tu sūtīji cilvēkiem kā miera vēstnešus eņģeļus, pavēli viņiem, lai tie iedvesmo tautas un to vadītājus vienmēr rūpēties par mieru.",
+					"lugums5": "Kad Tu izsūtīsi eņģeļus, lai sapulcinātu savus izredzētos no visām debespusēm, liec, lai visi Tavi bērni tiktu pieskaitīti izredzētajiem."
 				},
 				"lugsimies": " " + noslegums1
 			}

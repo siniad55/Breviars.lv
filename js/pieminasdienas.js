@@ -2592,7 +2592,7 @@ var pd = {
 		"G" : "",
 		"Dat" : ""
 		},
-    { // 3.dec. Sv. Francisks Ksavers
+    { // 3.dec. Sv. Francisks Ksaverijs
         "D": "3",
         "M": "12",
         "Type": "piemiņas diena",
@@ -2600,9 +2600,9 @@ var pd = {
         "Colour": "B",
         "vesperesI": false,
         "liturgija": "festum-0-Advents",
-		"lugsana": "Kungs Dievs, Tu ar svētā Franciska Ksavera apustulisko darbību daudzas tautas esi tuvinājis ticībai, dāvā arī mums tādu pašu apustuļa garu, lai Tava svētā Baznīca varētu augt un nostiprināties visā pasaulē. " + noslegums1,
-        "Name": "Sv. Francisks Ksavers, priesteris, piemiņas diena",
-		"N" : "Sv. Francisks Ksavers",
+		"lugsana": "Kungs Dievs, Tu ar svētā Franciska Ksaverija apustulisko darbību daudzas tautas esi tuvinājis ticībai, dāvā arī mums tādu pašu apustuļa garu, lai Tava svētā Baznīca varētu augt un nostiprināties visā pasaulē. " + noslegums1,
+        "Name": "Sv. Francisks Ksaverijs, priesteris, piemiņas diena",
+		"N" : "Sv. Francisks Ksaverijs",
 		"G" : "",
 		"Dat" : ""
 		},

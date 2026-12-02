@@ -67,14 +67,9 @@ officium.advents = {
 				"atb2": "Un rādi laipnu savu vaigu, un mēs tiksim izglābti."
 			},
 			4:{ // ceturtdiena
-				"ant1": "Kunga vārds ir vairogs visiem, kas uz Viņu paļaujas.",
-				"ps1": "psalms18IV",
-				"ant2": "Mani atbalstīja, Kungs, Tava labā roka.",	
-				"ps2": "psalms18V",
-				"ant3": "Lai dzīvo Kungs, lai cildināts ir Dievs, mans Pestītājs!",
-				"ps3": "psalms18VI",
-				"atb1": "Atver, Kungs, manas acis.",
-				"atb2": "Un es redzēšu Tava Likuma brīnumdarbus."
+				...officium.psalmodijs[1][4],
+				"atb1": "Tautas, klausieties Kunga vārdu!",
+				"atb2": "Un pasludiniet to līdz zemes robežām."
 			},
 			5:{ // piekdiena
 				"ant1": "Kungs, celies man palīdzēt.",
@@ -393,7 +388,7 @@ officium.advents = {
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
 					"lasijumaRef": "5, 1-7",
-					"lasijumsNos": "Pret Kunga vīna dārzu",
+					"lasijumsNos": "Pret Kunga vīnadārzu",
 					"lasijumstext": "<p class='paragr'>Jel dziedāšu manam mīļajam mana mīļā dziesmu par viņa vīnadārzu!</p><p class='paragr'>Manam mīļajam bija vīnadārzs leknā kalngalā. Viņš to uzraka, akmeņus nolasīja, labiem vīnastādiem apstādīja, vidū uzslēja torni, izcirta vīnspaidu, gaidīja, ka ienāksies vīnogas, bet ienācās skābules!</p><p class='paragr'>Un tagad, Jeruzālemes iemītnieki un Jūdas vīri, spriediet tiesu starp mani un manu vīnadārzu! Ko vēl lai daru savam vīnadārzam, ko neesmu tam darījis?! Es taču cerēju, ka ienāksies vīnogas, bet ienācās skābules?!</p><p class='paragr'>Tagad nu ziniet, ko darīšu savam vīnadārzam! Es tam noņemšu žogu – lai izrij, noplēsīšu mūri – lai izmīda! Par postažu pataisīšu, vairs to ne griezīs, ne cirps, tur sliesies dzelkšņi un ērkšķi, un mākoņiem pavēlēšu nedot tam lietu!</p><p class='paragr'>Pulku Kunga vīnadārzs ir Israēla nams, un Jūdas vīri ir viņa prieka stādi, viņš gaidīja tiesu, un še – asinis, taisnību, un še – brēkšana!</p>",
 					"atbildesReference":"Ps 80 (79), 14.15.3.16.15",
 					"vers1": "Tavu vīnakoku izrakņā meža cūka un lauka zvēri to apgrauž. Redzi, Kungs, un uzmodini savu vareno spēku.",
@@ -413,20 +408,20 @@ officium.advents = {
 		},
 		4:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 16, 1-5; 17, 4-8",
+					"lasijumsNos": "Siona – moābiešu patvērums. Efraima atgriešanās",
+					"lasijumstext": "<p class='paragr'>Sūtiet jērus zemes valdniekam, no Selas pa tuksnesi uz Sionas meitas kalnu! Kā putnēni lidinās no ligzdas izmesti, tādas būs Moāba meitas Arnonas braslos!</p><p class='paragr'>Dodiet padomu, palīdziet taču – liec savu ēnu kā nakti pusdienas vidū – slēp patriektos, bēguļus nenodod! Lai paliek pie tevis mani Moāba patriektie, esi tiem slēptuve no postītāja vaiga, tak jau uz galu iet apspiedējs, mitējas postītājs, šai zemē pagalam jau apspiedējs. Žēlastībā tiks celts tronis, un ar patiesību Dāvida teltī valdīs soģis, kas taisnīgi tiesā un žigls uz patiesību!</p><p class='paragr'>„Tajā dienā būs tā – izsīks Jēkaba godība, un izdils viņa miesas tauki! Tad būs itin kā pļāvējam, vācot vēl nenobriedušu labību un rokām izberžot graudus, itin kā vārpas lasot Refāiešu ielejā! Kad kratīs olīvkoku, tad atstās paliekam divas trīs olīvas pašā galotnē, četras piecas visaugstākajos zaros!” saka Kungs, Izraēļa Dievs.</p><p class='paragr'>Tajā dienā raudzīsies cilvēks uz savu Radītāju un viņa acis uz Izraēļa svētumu lūkosies! Vairs neskatīsies uz altāriem, kas paša rokām taisīti, uz to, kas paša pirkstiem darināts, nepavērsies – ne uz ašērām, ne uz saules stabiem!</p>",
+					"atbildesReference":"Jer 33, 15.16; Is 16, 5",
+					"vers1": "Es likšu, lai Dāvidam uzplaukst taisnības atvase, un viņš spriedīs tiesu un taisnību virs zemes.",
+					"resp": "Un vārds, kādā to nosauks, ir šis: “Kungs, mūsu taisnība.”",
+					"vers2": "Viņš nostiprinās troni žēlastībā un sēdēs uz tā patiesībā, tiesādams un meklēdams taisnību."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
+				"lasijumstitle": "No svētā Efrēma, diakona, komentāra par Diatesaronu",
+				"lasijumaRef": "(Cap. 18, 15-17: SCh 121, 325-328)" + ai('no latīņu val.'),
+				"lasijumsNos": "Esiet modri – Viņš nāks atkal",
+				"lasijumstext": "<p class='paragr'>Lai atturētu mācekļus no jautājumiem par savas atnākšanas brīdi, Kristus sacīja: „Par to stundu neviens nezina, nedz eņģeļi, nedz Dēls. Jums nav jāzina laiki vai brīži.” Viņš to apslēpa, lai mēs būtu modri un ikviens no mums domātu, ka tas notiks viņa dzīves laikā. Jo, ja Viņš būtu atklājis, kurā laikā nāks, Viņa atnākšana zaudētu savu pievilcību un pēc tās vairs neilgtos tautas un paaudzes, kuru laikā Viņš parādīsies. Viņš sacīja, ka nāks, bet neteica, kad nāks, un tādēļ visas paaudzes visos laikmetos Viņu dedzīgi gaida.</p><p class='paragr'>Lai gan Kungs ir noteicis savas atnākšanas zīmes, to piepildīšanās laiks tomēr nav skaidri saprotams, jo šīs zīmes dažādos veidos ir parādījušās un pagājušas, turklāt tās vēl aizvien pastāv. Jo Viņa pēdējā atnākšana ir līdzīga pirmajai.</p><p class='paragr'>Tāpat kā taisnīgie un pravieši Viņu gaidīja, domādami, ka Viņš atklāsies viņu dienās, tā arī šodien ikviens ticīgais ilgojas Viņu sagaidīt savā dzīves laikā, jo Viņš nav atklājis savas atnākšanas dienu. Un galvenokārt tādēļ, lai neviens nedomātu, ka Viņš, kura varai un valdīšanai ir pakļauti skaitļi un laiki, pats būtu pakļauts liktenim un noteiktai stundai. Kā gan tas, ko Viņš pats ir noteicis, varētu būt apslēpts Viņam, kurš aprakstījis savas atnākšanas zīmes? Tādējādi ar šiem vārdiem Viņš piešķīra savām zīmēm īpašu nozīmi, lai no tās dienas visas nākamās paaudzes visos laikmetos domātu, ka Viņa atnākšana notiks viņu dzīves laikā.</p><p class='paragr'>Esiet modri, jo, kad miesa guļ, pār mums valda daba, un mūsu darbība notiek nevis pēc mūsu gribas, bet dabas dzinuļu spēka ietekmē. Kad pār dvēseli valda smags miegs, piemēram, mazdūšība vai skumjas, pār to valda ienaidnieks un caur to dara, ko tā nevēlas. Pār dabu valda spēks, bet pār dvēseli – ienaidnieks.</p><p class='paragr'>Tādēļ modrību, ko Kungs pavēlēja, Viņš noteica abām cilvēka daļām: miesai – lai tā sargātos no miegainības, dvēselei – lai tā sargātos no kūtruma un bailīguma, kā arī Raksti saka: „Mostieties, taisnīgie!” un „Es piecēlos un vēl aizvien esmu ar Tevi,” un vēl: „Nezaudējiet drosmi. Tādēļ, saņēmuši šo kalpojumu, mēs nezaudējam drosmi.”</p>",
 				"atbildesReference":"",
 				"vers1": "",
 				"resp": "",

@@ -329,7 +329,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"atb1": "Jeruzaleme, pār tevi* uzausīs Kunga gaisma.",
 				"atb2": "Un tevī kļūs redzama Viņa godība.*",
 				"atb3": "Uzausīs Kunga gaisma.",
-				"magbenant": "Pēc manis nāks tas, kurš ir spēcīgāks par mani un kuram es neesmu cienīgs Viņa kurpju siksnas atraisīt.",
+				"magbenant": "Pēc manis nāks Tas, kurš ir spēcīgāks par mani un kuram es neesmu cienīgs Viņa kurpju siksnas atraisīt.",
 				"lugumi": "Dieva Vārds nolēma dzīvot starp mums, lai mēs redzētu Viņa godību. Cerībā gaidot Viņu, sauksim:",
 				"resplugums": "- Ak, Emanuēl, nāc pie mums!",
 				"lugums": {
@@ -404,7 +404,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums2": "Uzticīgais Dievs, piemini visus Abrahama bērnus un izpildi viņu tēviem doto solījumu.",
 					"lugums3": "Uzlūko, vislaipnais Tēvs, visas tautas, lai tās godinātu Tevi par Tavu žēlsirdību.",
 					"lugums4": "Apciemo, mūžīgais Ganītāj, sava ganāmpulka avis un sapulcini visas savās ganībās.",
-					"lugums5": "Piemini arī visus tos, kas Tavā mierā ir aizgājuši no šīs pasaules: ļauj viņiem kopā ar Tavu Dēlu ieiet godībā."
+					"lugums5": "Piemini arī visus tos, kas Tavā mierā ir aizgājuši no šīs pasaules, ļauj viņiem kopā ar Tavu Dēlu ieiet godībā."
 				},
 				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls Jēzus Kristus atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
 			}

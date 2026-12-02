@@ -10490,6 +10490,22 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"vers2": "Šis ir tas, kurš Kristus mīlestības un Viņa likuma dēļ izturēja ciešanas."
 				}
 			}
+		},
+		12:{
+			3:{//Sv. Francisks Ksavers, priesteris, piemiņas diena
+				...ganiem,
+				"himna":ganiem.himnaPriesterim,
+				2:{
+					"lasijumstitle": "No svētā Franciska Ksaverija, priestera, vēstulēm svētajam Ignācijam",
+					"lasijumaRef": "(E Vita Francisci Xavier presbyteri, auctore H. Tursellini, Romæ, 1956, Lib. 4, epist. 4 [1542] et 5 [1544])" + ai('no latīņu val.'),
+					"lasijumsNos": "Bēdas man, ja es nesludināšu Evaņģēliju!",
+					"lasijumstext": "<p class='paragr'>Mēs apmeklējām jaunkristīto ciemus, kuru iedzīvotāji pirms dažiem gadiem bija pieņēmuši kristīgo ticību. Šajā zemē portugāļi nedzīvo, jo tā ir ārkārtīgi neauglīga un nabadzīga. Vietējie kristieši, palikuši bez priesteriem, nezina neko citu kā vien to, ka viņi ir kristieši. Nav neviena, kas viņiem svinētu dievkalpojumu, nav neviena, kas viņiem mācītu Ticības apliecinājumu, Tēvs mūsu un Esi sveicināta, Marija, kā arī Dieva likuma baušļus.</p><p class='paragr'>Kopš ierados šeit, es neesmu mitējies darboties: dedzīgi apstaigāju ciemus un ar svēto ūdeni kristīju visus vēl nekristītos bērnus. Tā es šķīstīju ļoti daudz mazu bērnu, kuri, kā mēdz sacīt, vēl neprata atšķirt labo roku no kreisās. Bērni man neļāva nedz lūgties Stundu liturģiju, nedz paēst, nedz atpūsties, iekams nebiju viņiem iemācījis kādu lūgšanu. Tad es sāku saprast, ka tādiem pieder Debesu valstība.</p><p class='paragr'>Tā kā noraidīt tik dievbijīgu lūgumu nozīmētu rīkoties bezdievīgi, es sāku ar ticības apliecināšanu Tēvam, Dēlam un Svētajam Garam un rūpīgi mācīju viņiem Apustuļu ticības apliecinājumu un lūgšanas Tēvs mūsu un Esi sveicināta, Marija. Es ievēroju viņos lielas dotības un nešaubos, ka tad, ja būtu kāds, kas viņus audzinātu saskaņā ar kristīgās ticības baušļiem, viņi kļūtu par ļoti labiem kristiešiem.</p><p class='paragr'>Daudzi šajās vietās nekļūst par kristiešiem tikai viena iemesla dēļ – trūkst cilvēku, kas viņus darītu par kristiešiem. Man ļoti bieži nāk prātā doma apstaigāt Eiropas augstskolas, it īpaši Parīzes augstskolu, un kā neprātīgam visur skaļi saukt, vēršoties pie tiem, kuriem ir vairāk zināšanu nekā mīlestības, ar šādiem vārdiem: „Ak, cik milzīgs skaits dvēseļu jūsu vainas dēļ zaudē debesis un tiek nogāztas ellē!”</p><p class='paragr'>Kaut jel viņi šīm rūpēm nodotos tikpat dedzīgi kā studijām, lai spētu Dievam dot norēķinu par savām zināšanām un viņiem uzticētajiem talantiem!</p><p class='paragr'>Patiesi, daudzi no viņiem, šīs domas saviļņoti, pārdomājot arī dievišķās lietas, censtos sadzirdēt, ko Kungs viņos runā, un, nolikdami malā savas tieksmes un cilvēciskās rūpes, pilnībā nodotos Dieva gribai un lēmumiem. Viņi no visas sirds sauktu: „Kungs, lūk, es esmu šeit! Ko Tu gribi, lai es daru?” Sūti mani, kur vien Tev tīk, kaut vai līdz pašai Indijai.</p>",
+					"atbildesReference":"Lk 10, 2; Apd 1, 8",
+					"vers1": "Pļaujas lauks ir liels, bet strādnieku maz.",
+					"resp": "Tāpēc lūdziet pļaujas Kungu, lai Viņš sūta strādniekus savā pļaujā.",
+					"vers2": "Jūs saņemsiet varu, kad pār jums nonāks Svētais Gars, un jūs būsiet mani liecinieki līdz pat zemes robežām."
+				}
+			}
 		}
 	}
 }
