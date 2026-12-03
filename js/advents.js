@@ -338,7 +338,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums3": "Tu tiesā nevis pēc tā, kas redzams ārēji, bet uzlūko cilvēka sirdi, aizstāvi savus ļaudis.",
 					"lugums4": "Kad Tu padebešos atkal nāksi lielā varenībā, dari, lai mēs bez apjukuma varētu nostāties Tavā priekšā.",
 				},
-				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls Jēzus Kristus atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
+				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls, Jēzus Kristus, atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
 				
 			},
 			"dienas": {
@@ -379,7 +379,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls Jēzus Kristus atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
+				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls, Jēzus Kristus, atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
 			},
 			"vesperes": {
 				"title": "Trešdienas VESPERES",
@@ -406,7 +406,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums4": "Apciemo, mūžīgais Ganītāj, sava ganāmpulka avis un sapulcini visas savās ganībās.",
 					"lugums5": "Piemini arī visus tos, kas Tavā mierā ir aizgājuši no šīs pasaules, ļauj viņiem kopā ar Tavu Dēlu ieiet godībā."
 				},
-				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls Jēzus Kristus atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
+				"lugsimies": "Kungs, mūsu Dievs, savā dievišķajā visspēcībā sagatavo mūsu sirdis, lai Tavs Dēls, Jēzus Kristus, atnācis atrastu mūs debesu mielasta cienīgus, kurā Viņš pats mums dos mūžīgās dzīvības maizi. " + noslegums1
 			}
 		},
 		4: {

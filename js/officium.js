@@ -72,7 +72,6 @@
 // 15.sep.
 	var himnaLSMarijaSapjuMate = '<p class="psalms1">Māte sāpēs pamirusi,<br>raudāja pie krusta klusi,<br>kurā sists bij’ viņas Dēls.</p><p class="psalms2">Cauri viņas izmocītai<br>Sirdij, dziļās bēdās dzītai,<br>gāja sāpju zobens kvēls.</p><p class="psalms1">Kādā postā neredzētā<br>bija viņa, visusvētā,<br>Viendzimušā Māte tad!</p><p class="psalms2">Ak, cik viņa rūgti cieta,<br>kur bij’ Dēla moku vieta.<br>Kas to izteiktu jebkad!</p><p class="psalms1">Nava cilvēka, kas spētu<br>redzot Kristus Māti svētu<br>tur, tai līdzi neraudot.</p><p class="psalms2">Tāda nav, kas neizjustu<br>Kristus Mātes grūto krustu,<br>viņas Dēlam nomirstot.</p><p class="psalms1">Jāredz tai, kā pāri spēkiem<br>Jēzus cieš par ļaužu grēkiem,<br>nežēlīgi šaustīts tiek.</p><p class="psalms2">Redzēja tā, as’rām birstot,<br>savu mīļo Dēlu mirstot,<br>līdz Viņš garu atdeva.</p><p class="psalms1">Kristu, atstāšu kad zemi,<br>Mātei aizlūdzot, man lem(i)<br>nonākt debess valstībā. Āmen.</p>';
 	
-	var himnaLSJaunavaMocekle = '<p class="psalms1">Ak, Kristu, baltā lilija,<br>mēs Tevi visi slavējam,<br>jo Tu šo svēto jaunavu<br>ar palmu zariem rotājis.</p><p class="psalms2">Šī apdomīgā, spēcīgā, gudrā,<br>atklāti apliecinājusi ticību,<br>nebaidīdamās Tevis dēļ<br>uzņemties briesmīgas mokas.</p><p class="psalms1">Tā, nicinot pasaules valdnieku,<br>viņa, bagātinājusies ar Tavu dāvanu,<br>uzvarēja asiņainā kaujā,<br>saņēma mūžīgu atlīdzību.</p><p class="psalms2">Ar šo nopelnu, ak, Pestītāj,<br>padari mūs par dievbijīgiem līdzdalībniekiem,<br>lai ar tīru prātu mēs varētu<br>baudīt Tavu asiņu augļus.</p><p class="psalms1">Tev, Jēzu, vienmēr gods lai skan,<br>no Jaunavas Tu piedzimis,<br>un Tēvam, Garam Svētajam<br>uz visiem laikiem mūžīgi. Āmen.</p>';
 	//19.marts
 	var himnaLSJazeps = '<p class="psalms1">Vīrs, ko mēs visi godinām ar prieku,<br>par viņa dižām uzvarām nu dziedam:<br>šai dienā Jāzeps ieguvis ir balvu –<br>mūžīgo dzīvi.</p><p class="psalms2">Ak, cik gan laimīgs un cik svētīgs bija,<br>mierīgu sirdi gaidot nāves stundu,<br>jo viņam blakus Jaunava un Kristus<br>nomodā bija.</p><p class="psalms1">No miesas saitēm atbrīvots vīrs taisnīgs,<br>aizmiga saldā mūžīgajā mierā,<br>uz debess mājām devās viņš ar zelta<br>vainagu galvā.</p><p class="psalms2">Lūgsim nu viņu, kas ar Kristu valda,<br>lai nāk mums talkā, izlūdzot no Dieva<br>par mūsu vainām, piedošanu sniedzot,<br>garīgo mieru.</p><p class="psalms1">Dievs Trīsvienīgais, lai Tev gods un slava,<br>kas valdi visu visumu, un dāvā<br>nu zelta kroni kalpam uzticīgam<br>uz mūžu mūžiem. Āmen.</p>';
 	//25.marts
@@ -131,7 +130,8 @@ var lsGaniemVairakiem = '<p class="psalms1">Dum sacerdótum célebrant fidéles<
 	var himnaLSmodeklimVir =  '<p class="psalms1">Ak, svētais Kristus mocekli' + officiumMoceklim;
 	var himnaLSmodeklimSiev = '<p class="psalms1">Ak, svētā Kristus mocekle' + officiumMoceklim;
 
-var himnaLSmodeklimJaunavai;
+var himnaLSmodeklimJaunavai = '<p class="psalms1">Ak, Kristu, baltā lilija,<br>mēs Tevi visi slavējam,<br>jo Tu šo svēto jaunavu<br>ar moceklību rotāji.</p><p class="psalms2">Šī gudrā, stiprā jaunava<br>tā sludināja ticību,<br>ka bezbailīgi Tevis dēļ<br>it visas mokas pacieta.</p><p class="psalms1">Tā pasaulīgo valdnieku<br>ar Tavu spēku uzveica<br>un kaujā asiņainajā<br>sev izcīnīja mūžību.</p><p class="psalms2">Lai Jēzu viņas nopelni<br>mums visiem palīdz svētiem kļūt,<br>ka šķīstu sirdi varētu<br>mēs pestīšanas augļus plūkt.</p><p class="psalms1">Tev, Jēzu, vienmēr gods lai skan,<br>no Jaunavas Tu piedzimis,<br>un Tēvam, Garam Svētajam<br>uz visiem laikiem mūžīgi. Āmen.</p>';
+
 	// vairākiemmocekļiem
 	var himnaLSmocekliem =  '<p class="psalms1">Rex glorióse mártyrum,<br>coróna confiténtium,<br>qui respuéntes térrea<br>perdúcis ad cæléstia,</p><p class="psalms2">Aurem benígnam prótinus<br>appóne nostris vócibus;<br>tropæa sacra pángimus,<br>ignósce quod delíquimus.</p><p class="psalms1">Tu vincis in martýribus<br>parcéndo confessóribus;<br>tu vince nostra crímina<br>donándo indulgéntiam.</p><p class="psalms2">Præsta, Pater piíssime,<br>Patríque compar Unice,<br>cum Spíritu Paráclito<br>regnans per omne sæculum. Amen.</p>';
 
@@ -379,6 +379,7 @@ var mocekliem = {
 	"himna": himnaLSmocekliem,//vairākiem
 	"himnaVir": himnaLSmodeklimVir,
 	"himnaSv": himnaLSmodeklimSiev,
+	"himnaJaunavam": himnaLSmodeklimJaunavai,
 	"ant1": "Visi jūs ienīdīs mana vārda dēļ, bet kas izturēs līdz galam, tas būs izpestīts.",
 	"ps1": "psalms2",
 	"ant2": "Šī laika ciešanas nav salīdzināmas ar nākamo godību, kas mūsos atklāsies.",	
@@ -9175,7 +9176,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			5:{// Sv. Agate, jaunava un mocekle, piemiņas diena
-				'himna' : himnaLSJaunavaMocekle,
+				'himna' : mocekliem.himnaJaunavam,
 				2:{
 					"lasijumstitle": "No svētā bīskapa Metodija no Sicīlijas sprediķa svētās Agatas svētkos",
 					"lasijumaRef": "(Analecta Bollandiana 68, 76-78)" + ai(),
@@ -10442,7 +10443,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 				}
 			},
 			222:{//nav Sv. Cecīlija, jaunava un mocekle, piemiņas diena
-				"himna": mocekliem.himnaSv,
+				"himna": mocekliem.himnaJaunavam,
 				2:{
 					"lasijumstitle": "",
 					"lasijumaRef": "" + ai(),
@@ -10493,8 +10494,7 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 		},
 		12:{
 			3:{//Sv. Francisks Ksavers, priesteris, piemiņas diena
-				...ganiem,
-				"himna":ganiem.himnaPriesterim,
+				// Advents
 				2:{
 					"lasijumstitle": "No svētā Franciska Ksaverija, priestera, vēstulēm svētajam Ignācijam",
 					"lasijumaRef": "(E Vita Francisci Xavier presbyteri, auctore H. Tursellini, Romæ, 1956, Lib. 4, epist. 4 [1542] et 5 [1544])" + ai('no latīņu val.'),

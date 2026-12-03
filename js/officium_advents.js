@@ -72,24 +72,14 @@ officium.advents = {
 				"atb2": "Un pasludiniet to līdz zemes robežām."
 			},
 			5:{ // piekdiena
-				"ant1": "Kungs, celies man palīdzēt.",
-				"ps1": "psalms35I",
-				"ant2": "Iztiesā manu lietu; aizstāvi, jo Tu, Kungs, esi spēcīgs.",	
-				"ps2": "psalms35II",
-				"ant3": "Mana mēle visu dienu paudīs Tavu taisnību.",
-				"ps3": "psalms35III",
+				...officium.psalmodijs[1][5],
 				"atb1": "Mans dēls, iegaumē manus vārdus.",
 				"atb2": "Ievēro manus baušļus, un tu dzīvosi."
 			},
 			6:{ // setdiena
-				"ant1": "Kas pazemosies kā bērns, tas ir lielākais Debesu valstībā.",
-				"ps1": "psalms131",
-				"ant2": "Mans Dievs, savas sirds vienkāršībā es visu upurēju ar prieku.",	
-				"ps2": "psalms132I",
-				"ant3": "Kungs deva Dāvidam patiesu zvērestu: “Es nostiprināšu tavu valstību uz mūžiem.”",
-				"ps3": "psalms132II",
-				"atb1": "Nāciet un skatieties Kunga darbus.",
-				"atb2": "Kādas apbrīnojamas lietas Viņš ir darījis virs zemes."
+				...officium.psalmodijs[1][6],
+				"atb1": "Kungs Jēkabam pasludina savu vārdu.",
+				"atb2": "Izraēlim – savu taisnību un likumus."
 			}
 		},
 		2:{//2/4nedēļa
@@ -429,25 +419,25 @@ officium.advents = {
 			}
 		},
 		5:{
-				1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
+			1:{
+				"lasijumstitle": "No pravieša Isaja grāmatas",
+				"lasijumaRef": "Is 19, 16-25",
+				"lasijumsNos": "Ēģiptiešu un asīriešu atgriešanās nākotnē",
+				"lasijumstext": "<p class='paragr'>Tajā dienā ēģiptieši būs kā sievas un trīcēs bailēs no Pulku Kunga rokas, ko Viņš pret tiem atvēzējis! Tad ēģiptieši baidīsies no Jūdas zemes – ikviens, kam Viņš liks to atcerēties, bīsies Pulku Kunga nodoma, ko Viņš par tiem lēmis.</p><p class='paragr'>Tajā dienā Ēģiptes zemē būs piecas pilsētas, kur runās Kanaānas mēlē un zvērēs Pulku Kungam, – Īrheresa būs viena no tām!</p><p class='paragr'>Tajā dienā Ēģiptes zemes vidū būs altāris Kungam un tā malā uzsliets piemiņas stabs Kungam! Tā būs zīme un liecība Pulku Kungam Ēģiptes zemē, kad brēks uz Kungu apspiedēju dēļ, un Viņš tiem sūtīs glābēju, tas ies strīdā un izglābs viņus! Kungs atklāsies ēģiptiešiem, un ēģiptieši todien pazīs Kungu, un tie kalpos ar upuriem un labības dāvanām un dos Kungam solījumus, un pildīs tos. Un Kungs sitīs Ēģipti – sitīs un dziedinās, un tie atgriezīsies pie Kunga, un Viņš tos uzklausīs un dziedēs.</p><p class='paragr'>Tajā dienā no Ēģiptes uz Asīriju ies lielceļš, un asīrieši nāks uz Ēģipti, un ēģiptieši uz Asīriju, un ēģiptieši kalpos Dievam kopā ar asīriešiem.</p><p class='paragr'>Tajā dienā Izraēlis būs trešais kopā ar Ēģipti un Asīriju par svētību zemei, ko Pulku Kungs svētījis, sacīdams: „Svētīta mana tauta Ēģipte un manu roku darbs Asīrija, un mans mantojums Izraēlis!”</p>",
+				"atbildesReference":"Is 19, 21; Lk 13, 29",
+				"vers1": "Tajā dienā ēģiptieši pazīs Kungu.",
+				"resp": "Un pielūgs Viņu ar upuriem un dāvanām.",
+				"vers2": "Un nāks no austrumiem un rietumiem, no ziemeļiem un dienvidiem un ieņems vietas Dieva valstībā."
+			},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Anselma, bīskapa, grāmatas „Proslogion”",
+				"lasijumaRef": "(Cap. 1: Opera omnia, Edit. Schmitt, Seccovii, 1938, 1, 97-100)" + ai('no latīņu val.'),
+				"lasijumsNos": "Ilgas kontemplēt Dievu",
+				"lasijumstext": "<p class='paragr'>Nāc nu, mazais cilvēk, uz brīdi atstāj savas nodarbes, uz īsu brīdi paslēpies no savu domu kņadas. Noliec malā nomācošās rūpes un atliec savus nogurdinošos darbus. Velti nedaudz laika Dievam un mazliet atpūties Viņā.</p><p class='paragr'>Ieej sava prāta istabā, izslēdz visu, izņemot Dievu un to, kas tev palīdz Viņu meklēt, un, aizvēris durvis, meklē Viņu. Saki tagad, visa mana sirds, saki Dievam: „Es meklēju Tavu vaigu; Tavu vaigu, Kungs, es meklēju.”</p><p class='paragr'>Tad nu Tu, Kungs, mans Dievs, māci manu sirdi, kur un kā Tevi meklēt, kur un kā Tevi atrast.</p><p class='paragr'>Kungs, ja Tu neesi šeit, kur lai es Tevi meklēju, kad Tu esi prom? Bet, ja Tu esi visur, kādēļ es Tevi neredzu klātesošu? Tu taču mājo nepieejamā gaismā. Kur ir šī nepieejamā gaisma un kā lai es tai tuvojos? Kas mani aizvedīs un ievedīs tajā, lai es Tevi tajā redzētu? Pēc kādām zīmēm, pēc kāda vaiga lai es Tevi meklēju? Es nekad neesmu Tevi redzējis, Kungs, mans Dievs, es nepazīstu Tavu vaigu.</p><p class='paragr'>Ko lai dara, visaugstais Kungs, ko lai dara šis Tavs tālumā esošais trimdinieks? Ko lai dara Tavs kalps, kas ilgojas pēc Tevis mīlestībā un ir aizraidīts tālu no Tava vaiga? Viņš alkst Tevi redzēt, bet Tavs vaigs ir tik tālu no viņa. Viņš vēlas Tev tuvoties, bet Tava mājvieta ir nepieejama. Viņš vēlas Tevi atrast, bet nezina Tavu mājvietu. Viņš tiecas Tevi meklēt, bet nepazīst Tavu vaigu.</p><p class='paragr'>Kungs, Tu esi mans Dievs un mans Kungs, bet es nekad neesmu Tevi redzējis. Tu mani radīji un atjaunoji, Tu man dāvāji visus manus labumus, bet es vēl aizvien Tevi nepazīstu. Es taču esmu radīts, lai Tevi redzētu, bet vēl neesmu paveicis to, kam esmu radīts.</p><p class='paragr'>Ak, Kungs, cik ilgi vēl? Cik ilgi, Kungs, Tu mūs aizmirsīsi, cik ilgi novērsīsi no mums savu vaigu? Kad Tu uzlūkosi un uzklausīsi mūs? Kad Tu apgaismosi mūsu acis un parādīsi mums savu vaigu? Kad Tu atkal mums sevi dāvāsi?</p><p class='paragr'>Uzlūko, Kungs, uzklausi, apgaismo mūs, atklāj mums sevi pašu. Atkal dāvā mums sevi, lai mums klātos labi, jo bez Tevis mums klājas tik slikti. Apžēlojies par mūsu pūlēm un centieniem tuvoties Tev, jo bez Tevis mēs neko nespējam.</p><p class='paragr'>Māci man Tevi meklēt un atklāj sevi tam, kas Tevi meklē, jo es nevaru Tevi meklēt, ja Tu mani nemāci, nedz Tevi atrast, ja Tu sevi neatklāj. Lai es Tevi meklēju ilgodamies, ilgojos meklēdams, atrodu mīlēdams un mīlu atrazdams.</p>",
+				"atbildesReference":"Ps 80 (79), 19.20; 106 (105), 4",
+				"vers1": "Mēs neatkāpsimies no Tevis. Tu uzturi mūs dzīvus, un mēs piesauksim Tavu vārdu.",
+				"resp": "Rādi gaišu savu vaigu, un mēs būsim glābti.",
+				"vers2": "Atceries mūs, Kungs, savā labvēlībā pret savu tautu, apmeklē mūs ar savu glābiņu."
 			}
 		},
 		6:{
