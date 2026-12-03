@@ -1939,9 +1939,9 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lasijumstitle": "LASĪJUMS 1 Pēt 4, 13-14",
 				"lasijumstext": "Mīļie, priecājieties, piedaloties Kristus ciešanās, lai jūs varētu gavilēdami priecāties arī tad, kad atklāsies Viņa godība. Svētīgi jūs esat, ja jūs nonievā Kristus vārda dēļ, jo virs jums mīt godības un Dieva Gars.",
 				"atbilde": "responsorijs",
-				"atb1": "Dievs, Tu esi mūs pārbaudījis<span class ='neLieldienas'>* un izvedis mūs brīvībā.</span><span class='Lieldienas'> un izvedis mūs brīvībā.* Alleluja, alleluja.</span>",
-				"atb2": "Tu esi mūs pārbaudījis ar uguni kā pārbauda sudrabu.*",
-				"atb3": "<span class ='neLieldienas'>Un izvedis mūs brīvībā.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
+				"atb1": "Dievs, Tu mūs pārbaudīji<span class ='neLieldienas'>* un tad devi mums atpūtu.</span><span class='Lieldienas'> un tad devi mums atpūtu.* Alleluja, alleluja.</span>",
+				"atb2": "Tu mūs šķīstīji ar uguni, kā sudrabs tiek šķīstīts.*",
+				"atb3": "<span class ='neLieldienas'>Un tad devi mums atpūtu.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
 				"magbenant": "Svēto mājvieta ir Debesu valstībā un viņu atpūtas vieta – mūžībā<span class='Lieldienas'>, alleluja</span>.",
 				"lugumi": "Šai stundā, kad mocekļu Ķēniņš savu dzīvību upurēja vakariņās un atdeva uz krusta, pateiksimies Viņam, sakot:",
 				"resplugums": "- Tevi, Kungs, mēs slavējam!",
@@ -2186,8 +2186,8 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 				"resplugums": "- Kungs, gani savu tautu!",
 				"lugums": {
-					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-					"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+					"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 					"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 					"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 				},
@@ -2264,7 +2264,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 					"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 				},
 				"lugsimies": "Visvarenais Dievs, kas esi mūs stiprinājis ar Vissvētāko Sakramentu, liec, lai mēs, sekojot <span id='G'>N.</span> piemēram, vienmēr godinātu Tevi un ar mīlestību kalpotu visiem cilvēkiem. " + noslegums1
@@ -2291,8 +2291,8 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 				"resplugums": "- Kungs, gani savu tautu!",
 				"lugums": {
-					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-					"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+					"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 					"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 					"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 				},
@@ -2369,7 +2369,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 					"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 				},
 				"lugsimies": "Visvarenais Dievs, kas esi mūs stiprinājis ar Vissvētāko Sakramentu, liec, lai mēs, sekojot <span id='G'>N.</span> piemēram, vienmēr godinātu Tevi un ar mīlestību kalpotu visiem cilvēkiem. " + noslegums1
@@ -2396,8 +2396,8 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 				"resplugums": "- Kungs, gani savu tautu!",
 				"lugums": {
-					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-					"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+					"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 					"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 					"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 				},
@@ -2474,7 +2474,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 					"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 				},
 				"lugsimies": " " + noslegums1
@@ -3977,9 +3977,9 @@ festum[2] ={
 				"lasijumstitle": "LASĪJUMS 1 Pēt 4, 13-14",
 				"lasijumstext": "Mīļie, priecājieties, piedaloties Kristus ciešanās, lai jūs varētu gavilēdami priecāties arī tad, kad atklāsies Viņa godība. Svētīgi jūs esat, ja jūs nonievā Kristus vārda dēļ, jo virs jums mīt godības un Dieva Gars.",
 				"atbilde": "responsorijs",
-				"atb1": "Dievs, Tu esi mūs pārbaudījis<span class ='neLieldienas'>* un izvedis mūs brīvībā.</span><span class='Lieldienas'> un izvedis mūs brīvībā.* Alleluja, alleluja.</span>",
-				"atb2": "Tu esi mūs pārbaudījis ar uguni kā pārbauda sudrabu.*",
-				"atb3": "<span class ='neLieldienas'>Un izvedis mūs brīvībā.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
+				"atb1": "Dievs, Tu mūs pārbaudīji<span class ='neLieldienas'>* un tad devi mums atpūtu.</span><span class='Lieldienas'> un tad devi mums atpūtu.* Alleluja, alleluja.</span>",
+				"atb2": "Tu mūs šķīstīji ar uguni, kā sudrabs tiek šķīstīts.*",
+				"atb3": "<span class ='neLieldienas'>Un tad devi mums atpūtu.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
 				"magbenant": "Kungs, visvarenais Dievs, es Tevi slavēju, jo Tu esi darījis mani cienīgu, lai es ar mocekļiem ņemtu dalību Tava Svaidītā biķerī.",
 				"lugumi": "Šai stundā, kad mocekļu Ķēniņš savu dzīvību upurēja vakariņās un atdeva uz krusta, pateiksimies Viņam, sakot:",
 				"resplugums": "- Tevi, Kungs, mēs slavējam!",
@@ -4279,7 +4279,7 @@ festum[4]={
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu caur svētiem un izvēlētiem mācītajiem, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis."
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm."
 				},
 				"lugsimies": ". " + noslegums1
 			},
@@ -4809,7 +4809,7 @@ festum[6]={
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu caur svētiem un izvēlētiem mācītajiem, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu iesvaidīji savus svētos, lai tie kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis."
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm."
 				},
 				"lugsimies": ". " + noslegums1
 			},
@@ -6012,9 +6012,9 @@ festum[8]={
 				"lasijumstitle": "LASĪJUMS 1 Pēt 4, 13-14",
 				"lasijumstext": "Mīļie, priecājieties, piedaloties Kristus ciešanās, lai jūs varētu gavilēdami priecāties arī tad, kad atklāsies Viņa godība. Svētīgi jūs esat, ja jūs nonievā Kristus vārda dēļ, jo virs jums mīt godības un Dieva Gars.",
 				"atbilde": "responsorijs",
-				"atb1": "Dievs, Tu esi mūs pārbaudījis<span class ='neLieldienas'>* un izvedis mūs brīvībā.</span><span class='Lieldienas'> un izvedis mūs brīvībā.* Alleluja, alleluja.</span>",
-				"atb2": "Tu esi mūs pārbaudījis ar uguni kā pārbauda sudrabu.*",
-				"atb3": "<span class ='neLieldienas'>Un izvedis mūs brīvībā.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
+				"atb1": "Dievs, Tu mūs pārbaudīji<span class ='neLieldienas'>* un tad devi mums atpūtu.</span><span class='Lieldienas'> un tad devi mums atpūtu.* Alleluja, alleluja.</span>",
+				"atb2": "Tu mūs šķīstīji ar uguni, kā sudrabs tiek šķīstīts.*",
+				"atb3": "<span class ='neLieldienas'>Un tad devi mums atpūtu.</span><span class='Lieldienas'> Alleluja, alleluja.</span>",
 				"magbenant": "Svētais Laurencijs teica: “Mana nakts nav tumša, jo viss tajā ir skaidri redzams uguns gaismā.”",
 				"lugumi": "Šai stundā, kad mocekļu Ķēniņš savu dzīvību upurēja vakariņās un atdeva uz krusta, pateiksimies Viņam, sakot:",
 				"resplugums": "- Kungs, mēs Tevi slavinām!",
@@ -6051,7 +6051,7 @@ festum[8]={
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 					"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 				},
 				"lugsimies": "Žēlsirdīgais Dievs, Tu savā gudrībā un mīlestībā iedvesmoji svēto Meinardu ar Evaņģēlija mācību apgaismot mūsu sentēvus un caur viņu šajā zemē nostiprināji savu Baznīcu, dari, lūdzam, lai mēs, kas ar prieku nesam kristiešu vārdu, savu ticību pastāvīgi apliecinātu arī darbos. " + noslegums1
@@ -6076,8 +6076,8 @@ festum[8]={
 				"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 				"resplugums": "- Kungs, gani savu tautu!",
 				"lugums": {
-					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-					"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+					"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 					"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 					"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 				},
@@ -6525,8 +6525,8 @@ festum[9]={
 			"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 			"resplugums": "- Kungs, gani savu tautu!",
 			"lugums": {
-				"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-				"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+				"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+				"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 				"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 				"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 			},
@@ -6603,7 +6603,7 @@ festum[9]={
 				"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 				"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 				"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-				"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+				"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 				"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 			},
 			"lugsimies": " " + noslegums1
@@ -7505,7 +7505,7 @@ festum[10]={
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu caur svētiem un izvēlētiem mācītajiem, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis."
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm."
 				},
 				"lugsimies": ". " + noslegums1
 			},
@@ -8085,8 +8085,8 @@ festum[11]={
 				"lugumi": "Ar pateicību slavēsim Kristu, Labo Ganu, kurš ir atdevis dzīvību par savām avīm, un pazemīgi lūgsim, sakot:",
 				"resplugums": "- Kungs, gani savu tautu!",
 				"lugums": {
-					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu starpniecību, nekad nepārstāj ar viņu starpniecību mums dāvāt savu žēlsirdību.",
-					"lugums2": "Ar savu garīdznieku starpniecību Tu turpini kalpot kā dvēseļu gans, vadi mūs vienmēr ar mūsu ganu palīdzību.",
+					"lugums1": "Kristu, Tu gribēji atklāt savu žēlsirdīgo mīlestību ar savu svēto ganu kalpojumu, nekad nepārstāj caur viņiem mums dāvāt savu žēlsirdību.",
+					"lugums2": "Caur saviem palīgiem Tu turpini kalpot kā dvēseļu gans, – esi vienmēr Tu tas, kas mūs vada caur mūsu ganiem.",
 					"lugums3": "Ar savu svēto, kas ganīja Tavu tautu, starpniecību Tu kalpo kā mūsu miesas un dvēseles ārsts, nekad nepārtrauc mums dāvāt savu dzīvi un svētdarīt mūs.",
 					"lugums4": "Ar svēto ganu gudrību un mīlestību Tu audzināji savu ganāmpulku, palīdzi mums mūsu ganu vadībā pastāvīgi pieaugt svētumā."
 				},
@@ -8163,7 +8163,7 @@ festum[11]={
 					"lugums1": "Tu brīnumainā veidā esi apgaismojis savu Baznīcu ar svētu un izvēlētu vadītāju starpniecību, dari, lai kristieši vienmēr priecājas par šo Baznīcas spožumu.",
 					"lugums2": "Tu piedevi tautas grēkus, kad tās svētie gani līdzīgi kā Mozus Tevi lūdza, viņiem aizbilstot, turpini šķīstīt un svētdarīt savu Baznīcu.",
 					"lugums3": "Tu izvēlējies no ticīgo vidus svētos, lai viņi kalpotu brāļiem, un devi viņiem savu Garu, piepildi ar Svēto Garu visus savas tautas vadītājus.",
-					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj nevienam no tiem, ko Tu esi ieguvis ar savām Asinīm, atkrist no Tevis.",
+					"lugums4": "Tu pats biji svēto ganu mūžīgais mantojums, neļauj atkrist no Tevis nevienam, ko Tu esi atpircis ar savām asinīm.",
 					"lugums5": "Tu caur Baznīcas ganiem dāvā savām avīm mūžīgo dzīvi, neļauj, lai kāds tās izrautu no Tavas rokas, glāb mirušos, par kuriem esi atdevis savu dzīvību."
 				},
 				"lugsimies": "Visvarenais Dievs, kas esi mūs stiprinājis ar Vissvētāko Sakramentu, liec, lai mēs, sekojot <span id='G'>N.</span> piemēram, vienmēr godinātu Tevi un ar mīlestību kalpotu visiem cilvēkiem. " + noslegums1
