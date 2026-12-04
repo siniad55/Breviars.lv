@@ -73,13 +73,18 @@ officium.advents = {
 			},
 			5:{ // piekdiena
 				...officium.psalmodijs[1][5],
-				"atb1": "Mans dēls, iegaumē manus vārdus.",
-				"atb2": "Ievēro manus baušļus, un tu dzīvosi."
+				"atb1": "Kungs, lai nāk pār mani Tava žēlsirdība.",
+				"atb2": "Tava pestīšana saskaņā ar Tavu solījumu."
 			},
-			6:{ // setdiena
-				...officium.psalmodijs[1][6],
+			6:{ // setdiena nav kopīgi kā parastā laikā
+				"ant1": "Dziediet Kungam, pieminiet Viņa brīnumdarbus.",
+				"ant2": "Kungs neatstāja taisnīgo, kurš tika pārdots, bet izglāba viņu no grēciniekiem.",
+				"ant3": "Kungs pieminēja savu svēto solījumu, un izveda savu tautu gavilēs.",
+				"ps1": "psalms105I",
+				"ps2": "psalms105II",
+				"ps3": "psalms105III",
 				"atb1": "Kungs Jēkabam pasludina savu vārdu.",
-				"atb2": "Izraēlim – savu taisnību un likumus."
+				"atb2": "Izraēlim – savu likumus un lēmumus."
 			}
 		},
 		2:{//2/4nedēļa
@@ -442,24 +447,24 @@ officium.advents = {
 		},
 		6:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "21, 6-12",
+					"lasijumsNos": "Sargs pasludina Babilonas krišanu",
+					"lasijumstext": "<p class='paragr'>Tā man teica Kungs: “Ej noliec sargu, lai tas pastāsta, ko redzēs! Un redzēs jātniekus pa pāriem jājam gan uz ēzeļiem, gan uz kamieļiem – lai ieklausās vērīgi jo vērīgi!”</p><p class='paragr'>Kā lauva viņš sauca: sardzē, mans Kungs, es stāvu, vienmēr, caurām dienām, savā sarga vietā es nolikts caurām naktīm! Re, re, nāk jātnieki, pa pāriem jāj! – Un viņš atbildēja: “Kritusi, kritusi Bābele, un visi tās dievekļi guļ zemē satriekti!”</p><p class='paragr'>Tu – mana kultā un vētītā! Ko no Pulku Kunga, Israēla Dieva, dzirdēju, to tev stāstu!</p><p class='paragr'>Pravietojums par Dūmu (Edomu).</p><p class='paragr'>Uz mani no Seīra sauc: “Sargs, cik gara vēl nakts? Sargs, cik gara vēl nakts?” Sargs atteic: “Nāk rīts, bet vēl nakts! Ja gribat zināt, jautājiet vēl!”</p>",
+					"atbildesReference":"Atkl 18, 2.4.5",
+					"vers1": "Eņģelis iesaucās skaļā balsī: “Kritusi lielā Babilona!” Un es dzirdēju citu balsi no debesīm sakām:",
+					"resp": "“Izejiet no tās, mana tauta, lai jūs nebūtu viņas grēku līdzdalībnieki.”",
+					"vers2": "Viņas grēki ir sasnieguši debesis, un Kungs ir atcerējies viņas noziegumus."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Cipriāna, bīskapa un mocekļa, traktāta “Par pacietības labumu”",
+				"lasijumaRef": "(Nn. 13 et 15: CSEL 3, 406-408)" + ai(),
+				"lasijumsNos": "Mēs ceram uz to, ko neredzam",
+				"lasijumstext": "<p class='paragr'>Mūsu Kunga un Mācītāja pestījošais norādījums ir šāds: „Kas izturēs līdz galam, tas tiks izglābts.” Un vēl: „Ja jūs paliksiet manos vārdos, jūs patiesi būsiet mani mācekļi un iepazīsiet patiesību, un patiesība jūs darīs brīvus.”</p><p class='paragr'>Vismīļie brāļi, ir jāiztur un jāpastāv, lai mēs, saņēmuši cerību uz patiesību un brīvību, varētu sasniegt pašu patiesību un brīvību. Jo tas vien, ka esam kristieši, ir ticības un cerības jautājums, bet, lai cerība un ticība varētu nest savus augļus, ir nepieciešama pacietība.</p><p class='paragr'>Mēs taču tiecamies nevis pēc tagadējās, bet gan pēc nākamās godības, kā arī apustulis Pāvils mūs pamāca, sacīdams: „Cerībā mēs esam pestīti. Bet cerība uz to, kas ir redzams, nav cerība, jo kādēļ gan kāds cerētu uz to, ko jau redz? Bet, ja mēs ceram uz to, ko neredzam, tad pacietīgi to gaidām.” Gaidīšana un pacietība ir nepieciešamas, lai mēs pilnībā kļūtu par to, par ko esam sākuši kļūt, un saņemtu to, uz ko ceram un kam ticam, kad Dievs mums to dāvās.</p><p class='paragr'>Citviet tas pats apustulis pamāca taisnīgos, kuri dara labus darbus un ar dievišķā ieguldījuma augļiem krāj sev debesu dārgumus, lai arī viņi būtu pacietīgi, sacīdams: „Tātad, kamēr mums ir laiks, darīsim labu visiem, bet jo īpaši ticības saimes locekļiem. Labu darīdami, nepagursim, jo savā laikā mēs pļausim.”</p><p class='paragr'>Viņš mudina, lai neviens nepacietības dēļ nepagurtu labajos darbos, lai neviens, kārdinājumu novērsts no ceļa vai to uzvarēts, neapstātos pusceļā uz slavu un godību un lai iepriekš paveiktais neietu zudumā tādēļ, ka iesāktais netiek pabeigts.</p><p class='paragr'>Visbeidzot, runādams par mīlestību, apustulis ar to saista izturību un pacietību. Viņš saka: „Mīlestība ir augstsirdīga, mīlestība ir laipna, mīlestība neapskauž, neuzpūšas, neļaujas aizkaitinājumam, nedomā ļaunu, visu mīl, visam tic, uz visu cer, visu panes.” Tādējādi viņš parāda, ka mīlestība spēj nelokāmi pastāvēt, jo tā prot visu panest.</p><p class='paragr'>Un citviet viņš saka: „Paciešot mīlestībā viens otru, centieties uzturēt gara vienību ar miera saitēm.” Viņš parāda, ka nevar saglabāt nedz vienotību, nedz mieru, ja brāļi cits citu neatbalsta savstarpējā iecietībā un ar pacietību nesargā savstarpējās saskaņas saites.</p>",
+				"atbildesReference":"sal. Hab 2, 3; Ebr 10, 37",
+				"vers1": "Viņš parādīsies beigās un neapmānīs.",
+				"resp": "Gaidi Viņu, jo Viņš ātri nāks un nekavēsies.",
+				"vers2": "Vēl pēc neilga, pēc ļoti īsa brīža nāks Tas, kuram jānāk."
 			}
 		}
 	},
