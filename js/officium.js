@@ -111,11 +111,18 @@
 	var himnaLSPeterisPavils = '<p class="psalms1">Felix per omnes festum mundi cárdines<br>apostolórum præpóllet alácriter,<br>Petri beáti, Pauli sacratíssimi,<br>quos Christus almo consecrávit sánguine,<br>ecclesiárum deputávit príncipes.</p><p class="psalms2">Hi sunt olívæ duæ coram Dómino<br>et candelábra luce radiántia,<br>præclára cæli duo luminária;<br>fórtia solvunt peccatórum víncula<br>portásque cæli réserant fidélibus.</p><p class="psalms1">Glória Patri per imménsa sǽcula,<br>sit tibi, Nate, decus et impérium,<br>honor, potéstas Sanctóque Spirítui;<br>sit Trinitáti salus indivídua<br>per infiníta sæculórum sǽcula. Amen.</p>';
 }
 {// himnas Ganiem
-var lsSakums = '<p class="psalms1">Christe, pastórum caput atque princeps,<br>géstiens huius celebráre festum,<br>débitas sacro pia turba psallit<br>cármine laudes,</p>';
-var lsPavestam = '<p class="psalms2">Quas oves Petro déderas, ovíle<br>orbis ut totus fíeret sacrátum,<br>hic tuo nutu pósitus suprémo<br>cúlmine rexit.</p>';
-var lsBiskapam = '<p class="psalms2">Strénuum bello púgilem supérni<br>chrísmatis pleno tuus unxit intus<br>Spíritus dono, posuítque sanctam<br>páscere gentem.</p>';
-var lsPriesterim = '<p class="psalms2">Hunc tibi eléctum fáciens minístrum<br>ac sacerdótem sócians, dedísti<br>dux ut astáret pópulo fidélis<br>ac bonus altor.</p>';
-var lsBeigas  = '<p class="psalms1">Hic gregis ductor fuit atque forma,<br>lux erat cæco, mísero levámen,<br>próvidus cunctis pater omnibúsque<br>ómnia factus.</p><p class="psalms2">Christe, qui sanctis méritam corónam<br>reddis in cælis, dócili magístrum<br>fac sequi vita, similíque tandem<br>fine potíri.</p><p class="psalms1">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
+var lsSakumsLat = '<p class="psalms1">Christe, pastórum caput atque princeps,<br>géstiens huius celebráre festum,<br>débitas sacro pia turba psallit<br>cármine laudes,</p>';
+var lsPavestamLat = '<p class="psalms2">Quas oves Petro déderas, ovíle<br>orbis ut totus fíeret sacrátum,<br>hic tuo nutu pósitus suprémo<br>cúlmine rexit.</p>';
+var lsBiskapamLat = '<p class="psalms2">Strénuum bello púgilem supérni<br>chrísmatis pleno tuus unxit intus<br>Spíritus dono, posuítque sanctam<br>páscere gentem.</p>';
+var lsPriesterimLat = '<p class="psalms2">Hunc tibi eléctum fáciens minístrum<br>ac sacerdótem sócians, dedísti<br>dux ut astáret pópulo fidélis<br>ac bonus altor.</p>';
+var lsBeigasLat  = '<p class="psalms1">Hic gregis ductor fuit atque forma,<br>lux erat cæco, mísero levámen,<br>próvidus cunctis pater omnibúsque<br>ómnia factus.</p><p class="psalms2">Christe, qui sanctis méritam corónam<br>reddis in cælis, dócili magístrum<br>fac sequi vita, similíque tandem<br>fine potíri.</p><p class="psalms1">Æqua laus summum célebret Paréntem<br>teque, Salvátor, pie rex, per ævum;<br>Spíritus Sancti résonet per omnem<br>glória mundum. Amen.</p>';
+
+var lsSakums = '<p class="psalms1">Kristu, Tev, ganu vadonim un galvai,<br>priecīgi svinot svētā gana svētkus,<br>ticīgā tauta dievbijīgā priekā<br>dzied slavas dziesmas, –</p>';
+var lsPavestam = '<p class="psalms2">Avis, ko Pēterim Tu uzticēji,<br>svētdara lai tās visu plašo zemi,<br>liki tam ganīt, nosēdinot viņu<br>pāvesta krēslā.</p>';
+var lsBiskapam = '<p class="psalms2">Garīgā cīņa viņu norūdīja,<br>devi Tu viņam priesterību pilnu,<br>ar Svēto Garu pildīji, lai vada<br>ticīgo tautu.</p>';
+var lsPriesterim = '<p class="psalms2">Kalpot to savā vīnadārzā sauci,<br>priesteru pulkam pievienoji viņu,<br>ticīgai tautai devi to par ganu,<br>garīgo tēvu.</p>';
+var lsBeigas  = '<p class="psalms1">Vadonis ganāmpulkam viņš un paraugs,<br>aklajiem gaisma, atspaids bēdu māktiem,<br>gādīgs tēvs tautai, atbalstot to, kļuvis<br>visiem par visu.</p><p class="psalms2">Kristu, kas svētiem nopelnīto balvu<br>debesīs pasniedz, palīdzi mums sekot<br>šim svētam dzīvē, lai mēs arī varam<br>mūžību sasniegt.</p><p class="psalms1">Slava lai atskan Tēvam – Radītājam,<br>Tev, Pestītājam – Karalim, uz mūžiem;<br>Svētajam Garam tāds pats gods lai dots tiek<br>pasaulē visā. Āmen.</p>';
+
 var lsGaniemPavestam = lsSakums + lsPavestam + lsBeigas;
 var lsGaniemBiskapam = lsSakums + lsBiskapam + lsBeigas;
 var lsGaniemPriesterim = lsSakums + lsPriesterim + lsBeigas;

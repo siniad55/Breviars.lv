@@ -89,14 +89,12 @@ officium.advents = {
 		},
 		2:{//2/4nedēļa
 			0:{ // svētdiena
-				"ant1": "Kungs, mans Dievs, Tu esi ietērpies godībā un krāšņumā, ieģērbies gaismā kā tērpā<span class='alleluja'>, alleluja</span>.",
-				"ps1": "psalms104I",
-				"ant2": "Kungs lika izaugt labībai no tīruma, un vīnam, kas ielīksmo cilvēka sirdi<span class='alleluja'>, alleluja</span>.",
-				"ps2": "psalms104II",
-				"ant3": "Dievs redzēja visu, ko bija radījis, un tas bija ļoti labs<span class='alleluja'>, alleluja</span>.",
-				"ps3": "psalms104III",
-				"atb1": "Svētīgas ir jūsu acis, jo tās redz.",
-				"atb2": "Un jūsu ausis, jo tās dzird."
+				...officium.psalmodijs[2][0],
+				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
+				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
+				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
+				"atb1": "Skatieties un paceliet savas galvas.",
+				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
 				"ant1": "Pievērs man savu ausi, Kungs, steidzies mani izglābt.",
@@ -471,24 +469,24 @@ officium.advents = {
 	2: {
 		0:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "22, 8-23",
+					"lasijumsNos": "Pret Jeruzalemes un Šebnas lepnību",
+					"lasijumstext": "<p class='paragr'>Tad Jūdas pārsegu norāva, todien tu raudzījies pēc biezokņa nama ieročiem, Dāvida pilsēta plaisās, jūs redzējāt, cik to daudz, un palejas dīķa ūdeni vācāt! Jeruzālemes namus jūs skaitījāt – kuru namu vēl noplēst, lai nocietinātu mūri! Jūs ierīkojāt tvertni starp diviem mūriem vecajam dīķa ūdenim – bet uz To, kas tā darījis, jūs nelūkojāties, kas jau izsenis tā bija nolicis, uz To neskatījāties!</p><p class='paragr'>Kungs, Pulku Kungs, todien sasauca uz raudām un sērām, uz skūtiem pauriem un apjoztiem maisiem! Redzi, līksme un prieks – kauj vēršus, slaktē avis, ēd gaļu un dzer vīnu! Ēdīsim un dzersim, jo rīt mēs mirsim! Pulku Kungs man atdarīja ausis: „Šī vaina jums netiks piedota līdz pat nāvei!” teica Kungs, Pulku Kungs.</p><p class='paragr'>Tā teica Kungs, Pulku Kungs: „Ej, dodies pie galminieka, pie Šebnas, kas pārzina namu: kas tev še darāms, kas te ir tavs, ka tu sev kapu tur izcirti – sev augstumos kapu izcirti, sev klintī mājokli iegrebi!? Redzi, Kungs tevi mestin izmetīs, varoni! Blusināt tevi atblusos! Kamolā Viņš tevi ritināt saritinās kā rituli! – tad tiksi plašākā zemē: tur tu mirsi, tur tavi goda rati, tu, sava kunga nama āksts! Es tevi padzīšu no tavas vietas, no tava amata Viņš tevi aizraus!</p><p class='paragr'>Tā būs tajā dienā – es saukšu savu kalpu, Eljākīmu, Hilkijas dēlu, ieģērbšu viņu tavās drēbēs, apjozīšu viņam tavu jostu, viņam es došu tavu valdīšanu, un viņš būs tēvs tiem, kas mīt Jeruzālemē un Jūdas namā! Es likšu Dāvida nama atslēgu viņam plecos – ko viņš atslēgs, to neviens neaizslēgs, ko viņš aizslēgs, to neviens neatslēgs! Es iedzīšu viņu stingri kā vadzi, un viņš būs goda tronis sava tēva namam!”</p>",
+					"atbildesReference":"Atkl 3, 7.8",
+					"vers1": "Tā saka Svētais un Patiesais, kam ir Dāvida atslēga:",
+					"resp": "Lūk, Es atvēru tavā priekšā durvis, kuras neviens nevar aizslēgt.",
+					"vers2": "Tu uzglabāji manu mācību un nenoliedzi manu vārdu."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No Cēzarejas Eizēbija, bīskapa, komentāra par Isaja grāmatu",
+				"lasijumaRef": "(Cap. 40: PG 24, 366-367)" + ai('no latīņu val.'),
+				"lasijumsNos": "Saucēja balss tuksnesī",
+				"lasijumstext": "<p class='paragr'>„Saucēja balss tuksnesī: sagatavojiet Kunga ceļu, dariet taisnas mūsu Dieva takas!” Šie vārdi skaidri norāda, ka pravietojumā pasludinātajam jānotiek nevis Jeruzālemē, bet tuksnesī, proti, tur atklāsies Kunga godība un visi cilvēki iepazīs Dieva pestīšanu.</p><p class='paragr'>Tas vēsturiski un burtiski piepildījās, kad Jānis Kristītājs Jordānas tuksnesī sludināja Dieva pestījošo atnākšanu, kur arī kļuva redzama Dieva pestīšana. Jo tad Kristus un Viņa godība kļuva zināma visiem, kad pēc Viņa kristības atvērās debesis, Svētais Gars baloža veidā nolaidās un palika pār Viņu, un atskanēja Tēva balss, liecinot par Dēlu: „Šis ir mans mīļotais Dēls, klausiet Viņu!”</p><p class='paragr'>Tas tika sacīts tādēļ, ka Dievam bija jānāk tuksnesī, kas kopš seniem laikiem bija necaurejams un nepieejams. Jo pagānu tautas nepazina Dievu, un nevienam no Dieva taisnīgajiem un praviešiem nebija ļauts pie tām vērsties.</p><p class='paragr'>Tādēļ šī balss pavēl sagatavot ceļu Dieva Vārdam un nolīdzināt necaurejamo un nelīdzeno ceļu, lai mūsu Dievs, nākdams, varētu pa to iet. „Sagatavojiet Kunga ceļu!” – tā ir Evaņģēlija sludināšana un jaunais mierinājums, kura mērķis ir, lai visi cilvēki iepazītu Dieva pestīšanu.</p><p class='paragr'>„Kāp augstā kalnā, tu, kas nes labo vēsti Sionai! Spēcīgi pacel savu balsi, tu, kas nes labo vēsti Jeruzalemei!” Šie vārdi ļoti labi saskan ar iepriekš sacītā nozīmi, jo pēc tam, kad runāts par tuksnesī saucēja balsi, tie īstajā vietā piemin evaņģēlistus un pasludina Dieva atnākšanu pie cilvēkiem. Jo pravietojumam par Jāni Kristītāju atbilstoši seko evaņģēlistu pieminēšana.</p><p class='paragr'>Kas gan ir šī Siona, ja ne tā, kuru agrāk sauca par Jeruzalemi? Jo arī tā bija kalns, kā to apliecina Rakstu vārdi: „Šis ir Sionas kalns, kurā Tu mājoji,” un apustulis saka: „Jūs esat tuvojušies Sionas kalnam.” Vai gan ar to nav domāts apustuļu pulks, kas izraudzīts no senās apgraizītās tautas?</p><p class='paragr'>Jo šī ir Siona un Jeruzaleme, kas pieņēmusi Dieva pestīšanu un ir pacelta augstu uz Dieva kalna, proti, uz Viņa viendzimušā Vārda. Tai pavēlēts, uzkāpjot augstajā kalnā, pasludināt pestīšanas vārdu. Bet kas gan sludina Evaņģēliju, ja ne Evaņģēlija sludinātāju pulks? Ko nozīmē sludināt Evaņģēliju? Visiem cilvēkiem un vispirms Jūdas pilsētām pasludināt Kristus atnākšanu pasaulē.</p>",
+				"atbildesReference":"sal. Mt 11, 11.9",
+				"vers1": "Ir atnācis Kunga priekštecis, par kuru liecina:",
+				"resp": "Starp tiem, kas dzimuši no sievietēm, neviens nav lielāks par Jāni Kristītāju.",
+				"vers2": "Jo šis ir pravietis un pat vairāk nekā pravietis, par kuru Pestītājs saka."
 			}
 		},
 		1:{
