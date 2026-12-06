@@ -97,14 +97,9 @@ officium.advents = {
 				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
-				"ant1": "Pievērs man savu ausi, Kungs, steidzies mani izglābt.",
-				"ps1": "psalms31I",
-				"ant2": "Tavs vaigs lai gaiši atmirdz pār Tavu kalpu, Kungs<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms31II",
-				"ant3": "Lai ir slavēts Kungs, jo Viņš man brīnišķīgi parādīja savu žēlsirdību<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms31III",
-				"atb1": "Savā patiesībā, Kungs, mani vadi un māci.",
-				"atb2": "Jo Tu esi Dievs, mans glābējs."
+				...officium.psalmodijs[2][1],
+				"atb1": "Savu žēlsirdību mums rādi, Kungs.",
+				"atb2": "Un dāvā mums savu pestīšanu!"
 			},
 			2:{ // otrdiena
 				"ant1": "Uztici Kungam savu ceļu, un Viņš pats rīkosies<span class='Lieldienas'>, alleluja</span>.",
@@ -491,24 +486,24 @@ officium.advents = {
 		},
 		1:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 24, 1-18",
+					"lasijumsNos": "Kunga atklāšanās Viņa dienā",
+					"lasijumstext": "<p class='paragr'>Redzi, Kungs nopostīs zemi un izdeldēs, izšķobīs tās vaigu un izkliedēs iemītniekus! Tā būs: kā tautai – tā priesteriem, kā vergam – tā viņa kungam, kā verdzenei – tā viņas kundzei, kā pircējam – tā pārdevējam, kā aizņēmējam – tā aizdevējam, kā parādniekam – tā parāda devējam! Deldēt zeme nu izdeldēta – laupīt izlaupīta, jo Kungs šos vārdus ir sacījis!</p><p class='paragr'>Zeme sēro un vīst, kaist un tvīkst zemes virsa, nīkst visi tautas augstākie!</p><p class='paragr'>Zemi sagānījuši tie, kas tur mīt, jo bauslību pārkāpuši, pret likumiem noziegušies, lauzuši mūžīgo derību! Tādēļ zemi aprīs lāsts un vaina – tās iemītniekus! Tādēļ tie, kas uz zemes mīt, tiks izkveldēti – pāri paliks vien daži!</p><p class='paragr'>Sēro jaunvīns, nīkuļo vīns, tagad nopūšas visi, kam bija priecīga sirds.</p><p class='paragr'>Bungas stājušas rībēt, mitējies gaviļu troksnis, stīgu skaņas ir cauri! Vīnu vairs nedzer ar dziesmām, stiprais tā dzērājiem – rūgts!</p><p class='paragr'>Satriekta juku pilsēta, visas mājas aizslēgtas ciet – neviens tur vairs neiet! Ielās klaigā pēc vīna, viss prieks nu projām, zemes līksme patriekta prom! Pilsētā postaža vien palikusi un vārti sagāzti drupās! Tā notiks pašā zemes viducī un tautu starpā – kā kratot olīvkoku, kā aplasot vīnastādu!</p><p class='paragr'>Nu tie sāk līksmē celt balsis – par Kunga varenību tie no rietumiem gavilē!</p><p class='paragr'>Tādēļ austrumos godājiet Kungu un jūras salās – Kunga, Izraēļa Dieva, vārdu! No zemes pamalēm mēs dzirdējām, kā Taisnīgajam dzied slavu.</p><p class='paragr'>Bet es saku: posts, posts un bēdas man! Krāptin tik krāpjas, krāpnieki krāpdamies krāpj! Briesmas, bedre un lamatas tev, zemes iemītniece! Tad būs tā – kas bēgs, izdzirdis briesmas, tas kritīs bedrē, un, kas izkāps no bedres, to gūstīs lamatās – jo debesu logi ir vaļā un zemes pamati trīc!</p>",
+					"atbildesReference":"Is 24, 14.15; Ps 96 (95), 1",
+					"vers1": "Viņi pacels savu balsi, viņi slavēs Kunga varenību.",
+					"resp": "Austrumos pagodiniet Kungu.",
+					"vers2": "Dziediet Kungam jaunu dziesmu, dziediet Kungam, visa zeme!"
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Jāņa no Krusta, priestera, traktāta “Par uzkāpšanu Karmela kalnā”",
+				"lasijumaRef": "(Lib. 2, cap. 22)" + ai('no latīņu val.'),
+				"lasijumsNos": "Kristū Dievs mums ir runājis",
+				"lasijumstext": "<p class='paragr'>Galvenais iemesls, kādēļ Vecās Derības likuma laikā bija atļauts uzdot jautājumus Dievam un kādēļ praviešiem un priesteriem bija nepieciešams lūgt Dievam redzējumus un atklāsmes, bija tas, ka tolaik ticība vēl nebija nostiprināta un Evaņģēlija likums vēl nebija iedibināts. Tādēļ bija nepieciešams jautāt Dievam par dažādām lietām, un Dievs viņiem runāja gan vārdos, gan redzējumos un atklāsmēs, gan tēlos un līdzībās, gan vēl daudzos citos veidos. Jo viss, ko Viņš atbildēja, sacīja un atklāja, bija mūsu svētās ticības noslēpumi vai arī lietas, kas uz tiem attiecās vai uz tiem veda.</p><p class='paragr'>Bet tagad, kad ticība Kristum ir nostiprināta un Evaņģēlija likums ir pasludināts žēlastības laikmetā, vairs nav nepieciešams šādā veidā iztaujāt Dievu, nedz arī Viņam ir iemesls runāt tā, kā Viņš runāja toreiz. Jo, dāvādams mums savu Dēlu, kas ir Viņa vienīgais Vārds, Dievs šajā savā vienīgajā Vārdā mums ir pateicis un atklājis visu vienlaikus un vienā reizē, un Viņam vairs nav nekā, ko sacīt.</p><p class='paragr'>Tāda ir to Rakstu vārdu patiesā nozīme, ar kuriem svētais Pāvils cenšas pārliecināt ebrejus atteikties no agrākajiem Mozus likumā noteiktajiem veidiem, kā vērsties pie Dieva un sarunāties ar Viņu, un pievērst savu skatienu vienīgi Kristum, sacīdams: „Daudzkārt un dažādos veidos Dievs senāk ir runājis uz tēviem caur praviešiem, bet šajās pēdējās dienās Viņš mums ir runājis caur Dēlu.” Ar šiem vārdiem apustulis māca, ka Dievs caur savu Vārdu ir pateicis tik daudz un tik lielas lietas, ka vairs nav nekā, ko vēlēties, jo to, ko agrāk Viņš praviešiem atklāja pa daļām, tagad Viņš mums pilnībā ir pateicis savā Vārdā, dāvādams mums Viņu visā pilnībā, proti, savu Dēlu.</p><p class='paragr'>Tādēļ tas, kurš tagad vēlētos kaut ko iztaujāt no Dieva vai lūgt Viņam kādu redzējumu vai atklāsmi, šķietami aizvainotu Dievu, jo nebūtu pilnībā pievērsis savu skatienu Kristum, bet meklētu kaut ko citu vai jaunu ārpus Viņa.</p><p class='paragr'>Dievs viņam varētu atbildēt šādi: „Šis ir mans mīļotais Dēls, kas man ļoti patīk; klausiet Viņu!” Es jau visu esmu pateicis caur savu Vārdu; pievērs savu skatienu vienīgi Viņam, jo Viņā es tev jau visu esmu pateicis un visu atklājis. Turklāt Viņā tu atradīsi daudz vairāk, nekā spēj vēlēties vai lūgt.</p><p class='paragr'>Es jau kopā ar savu Svēto Garu nonācu pār Viņu Tabora kalnā un sacīju: „Šis ir mans mīļotais Dēls, kas man patīk; klausiet Viņu!” Tev nav iemesla meklēt jaunus mācības un atbilžu saņemšanas veidus. Jo, ja agrāk es runāju, tad tādēļ, lai apsolītu Kristu, bet, ja man kaut ko jautāja, tad šie jautājumi bija vērsti uz Kristus lūgšanu un gaidīšanu, jo Viņā bija atrodami visi labumi, kā to tagad apliecina visa evaņģēlistu un apustuļu mācība.</p>",
+				"atbildesReference":"Mih 4, 2; Jņ 4, 25",
+				"vers1": "Steigsies daudzas tautas un sacīs: “Nāciet, kāpsim Kunga kalnā!”",
+				"resp": "Un Viņš mums mācīs savus ceļus, un mēs staigāsim Viņa takas.",
+				"vers2": "Atnāks Mesija, kuru sauc Kristus. Kad Viņš atnāks, Viņš pasludinās mums visu."
 			}
 		},
 		2:{

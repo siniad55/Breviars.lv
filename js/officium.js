@@ -10512,6 +10512,19 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"resp": "Tāpēc lūdziet pļaujas Kungu, lai Viņš sūta strādniekus savā pļaujā.",
 					"vers2": "Jūs saņemsiet varu, kad pār jums nonāks Svētais Gars, un jūs būsiet mani liecinieki līdz pat zemes robežām."
 				}
+			},
+			7:{//Sv. Ambrozijs, bīskaps un Baznīcas doktors, piemiņas diena
+				// Advents
+				2:{
+					"lasijumstitle": "No svētā Ambrozija, bīskapa, vēstulēm",
+					"lasijumaRef": "(Epist. 2, 1-2. 4-5. 7: PL 16 [edit. 1845], 847-881)" + ai('no latīņu val.'),
+					"lasijumsNos": "Ar savu daiļrunību iekaro cilvēku sirdis",
+					"lasijumstext": "<p class='paragr'>Tu esi uzņēmies priesterības kalpojumu un, sēdēdams Baznīcas kuģa pakaļgalā, vadi kuģi pret viļņiem. Stingri turi ticības stūri, lai pat šīs pasaules spēcīgās vētras nespētu tevi satricināt. Jūra gan ir liela un plaša, tomēr nebīsties, jo Viņš pats „to dibinājis virs jūrām un nostiprinājis virs upēm.”</p><p class='paragr'>Tādēļ ne velti starp tik daudzajiem pasaules jūras šaurumiem Kunga Baznīca paliek nesatricināma, jo tā ir celta uz apustuļa klints un pastāv uz nelokāma pamata pret bangojošās jūras triecieniem. Viļņi to apskalo, bet nesatricina, un, lai gan šīs pasaules stihijas, savstarpēji saduroties, bieži rada lielu dārdoņu, tai tomēr ir visdrošākā pestīšanas osta, kurā uzņemt grūtībās nonākušos. Lai gan tā šūpojas jūrā, tā virzās pa upēm, un, iespējams, tieši pa tām upēm, par kurām sacīts: „Upes ir pacēlušas savu balsi.” Jo tās ir upes, kas plūdīs no tā cilvēka iekšienes, kurš būs saņēmis dzērienu no Kristus un smēlies no Dieva Gara. Tātad šīs upes, pārplūzdamas no garīgās žēlastības, paceļ savu balsi.</p><p class='paragr'>Tāpēc saņem no Kristus, lai arī tava balss atskanētu. Savāc Kristus ūdeni, to ūdeni, kas slavē Kungu. Savāc ūdeni no daudzām vietām, kur to izlej pravietiskie mākoņi.</p><p class='paragr'>Ikviens, kas savāc ūdeni no kalniem, to iegūst sev vai smeļ no avotiem, arī pats izdala rasu kā mākonis. Tādēļ piepildi sava prāta dziļumus, lai tava zeme kļūtu mitra un tiktu veldzēta no taviem iekšējiem avotiem.</p><p class='paragr'>Kas daudz lasa un saprot, tas tiek piepildīts, bet, kas ir piepildīts, tas veldzē citus. Tādēļ Raksti saka: „Kad mākoņi būs pilni, tie izlies lietu pār zemi.”</p><p class='paragr'>Lai tavi vārdi plūst bagātīgi, lai tie ir tīri un skaidri, lai ar pamācībām par tikumīgu dzīvi tu veldzētu ļaužu ausis un ar savu vārdu liegumu iepriecinātu tautu, lai tā labprāt tev sekotu turp, kurp tu to vadi.</p><p class='paragr'>Lai tavi vārdi ir izpratnes pilni. Tādēļ arī Salomons saka: „Gudrā lūpas ir izpratnes ieroči,” un citviet: „Lai tavas lūpas ir saistītas ar saprātu,” tas ir, lai mirdz tavu vārdu skaidrība, lai staro izpratne un lai tavai runai un izklāstam nebūtu vajadzīgs citu apstiprinājums. Lai tava runa pati sevi aizstāv kā ar saviem ieročiem un lai neviens tavs vārds netiktu izteikts veltīgi un bez jēgas.</p>",
+					"atbildesReference":"2 Tim 4, 2; Sīr 48, 4.8",
+					"vers1": "Sludini vārdu, uzstājies laikā un nelaikā, pārliecini, norāj, paskubini.",
+					"resp": "Visā pacietībā un visos mācību veidos.",
+					"vers2": "Kurš gan var lepoties līdzigi tev, tu, kas svaidīji ķēniņus atgriešanai?"
+				}
 			}
 		}
 	}
