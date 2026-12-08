@@ -513,13 +513,16 @@ const rubricella = function() {
 		gads[d].lugsana = "Dievs Tēvs, Tu sūtot pasaulē savu patiesības Vārdu un Svētdarītāju Garu, esi atklājis cilvēkiem Tavas dabas brīnumaino noslēpumu, dari, lai mēs, praktizējot patieso ticību, atzītu mūžīgās Trīsvienības godību un pielūgtu Vienību tās majestātiskajā varenībā.  " + noslegums1
     }
     if (gads[d].datums.valueOf() == cal.karalis.valueOf()) {
-      sunday = "MŪSU KUNGS JĒZUS KRISTUS, VISPASAULES KARALIS, svinības";
-      gads[d].krasa = "white";
-      gads[d].prior = 5;
-      gads[d].svetki = sunday;
-	  gads[d].vesperesI = true;
-	  gads[d].lugsana = "Visvarenais mūžīgais Dievs, Tu vēlies atjaunot visu savā mīļotajā Dēlā, visas pasaules Valdniekā, esi žēlīgs un dod savu svētību, lai visa Tava radība, atbrīvota no ļaunā varas, kalpotu vienīgi Tev un slavētu Tevi mūžam. " + noslegums1;
-	  gads[d].liturgija = "festum-0-Rex";
+		sunday = "MŪSU KUNGS JĒZUS KRISTUS, VISPASAULES KARALIS, svinības";
+		gads[d].mobil = true;
+		gads[d].mobilValue = "Rex";
+		gads[d].krasa = "white";
+		gads[d].prior = 5;
+		gads[d].svetki = sunday;
+		gads[d].vesperesI = true;
+		gads[d].lugsana = "Visvarenais mūžīgais Dievs, Tu vēlies atjaunot visu savā mīļotajā Dēlā, visas pasaules Valdniekā, esi žēlīgs un dod savu svētību, lai visa Tava radība, atbrīvota no ļaunā varas, kalpotu vienīgi Tev un slavētu Tevi mūžam. " + noslegums1;
+		//gads[d].lugsana_I = gads[d].lugsana;
+		gads[d].liturgija = "festum-0-Rex";
     }
     if (gads[d].datums.valueOf() == cal.miesaasins.valueOf()) {
 		sunday = "KRISTUS VISSVĒTĀ MIESA UN ASINIS, obligātās svinības";
@@ -581,24 +584,26 @@ const rubricella = function() {
 			} else {
 			sunday = "VISSV. JAUNAVAS MARIJAS BEZVAINĪGĀ IEŅEMŠANA, svinības"; // 9.decembris
 			}
-	gads[d].krasa = "white";
-	gads[d].prior = 6;
-	gads[d].Type = "svētki";
-	gads[d].svetki = sunday;
-	gads[d].vesperesI = true;
-	gads[d].liturgija ="festum-12-8";
-	gads[d].lugsana = "Kungs Dievs, Tu ar Vissvētākās Jaunavas Marijas bezvainīgo ieņemšanu savam Dēlam sagatavoji cienīgu mājokli, un Jēzus Kristus nopelnu dēļ pasargāji šo Jaunavu no ikviena grēka, esi mums žēlīgs un palīdzi mums, viņas aizbildnībā dzīvojot, ar tīrām sirdīm nonākt pie Tevis. "+ noslegums1;
-	gads[d].N = "V.J.Marijas ieņemšana";
+		gads[d].krasa = "white";
+		gads[d].prior = 6;
+		gads[d].Type = "svētki";
+		gads[d].svetki = sunday;
+		gads[d].vesperesI = true;
+		gads[d].mobil = true;
+		gads[d].liturgija ="festum-12-8";
+		gads[d].lugsana = "Kungs Dievs, Tu ar Vissvētākās Jaunavas Marijas bezvainīgo ieņemšanu savam Dēlam sagatavoji cienīgu mājokli, un Jēzus Kristus nopelnu dēļ pasargāji šo Jaunavu no ikviena grēka, esi mums žēlīgs un palīdzi mums, viņas aizbildnībā dzīvojot, ar tīrām sirdīm nonākt pie Tevis. "+ noslegums1;
+		gads[d].N = "V.J.Marijas ieņemšana";
     }
     if (gads[d].datums.valueOf() == MarijaJazeps("I").valueOf()) { // 25.marts
-      sunday = "KUNGA PASLUDINĀŠANA, svinības"; // 25.marts
-      gads[d].krasa = "white";
-      gads[d].prior = 6;
-	  gads[d].Type = "svētki";
-      gads[d].svetki = sunday;
-	  gads[d].vesperesI = true;
-	  gads[d].liturgija = "festum-3-25";
-	  gads[d].lugsana = "Dievs, Tu vēlējies, lai Tavs Vārds pieņemtu cilvēcisko dabu Jaunavas Marijas klēpī, Tevi lūdzam, dari, lai mēs, kas atzīstam savu Pestītāju par Dievu un cilvēku, kļūtu līdzdalīgi Viņa dievišķajā dabā. "+ noslegums2;
+		sunday = "KUNGA PASLUDINĀŠANA, svinības"; // 25.marts
+		gads[d].krasa = "white";
+		gads[d].prior = 6;
+		gads[d].Type = "svētki";
+		gads[d].svetki = sunday;
+		gads[d].vesperesI = true;
+		gads[d].mobil = true;
+		gads[d].liturgija = "festum-3-25";
+		gads[d].lugsana = "Dievs, Tu vēlējies, lai Tavs Vārds pieņemtu cilvēcisko dabu Jaunavas Marijas klēpī, Tevi lūdzam, dari, lai mēs, kas atzīstam savu Pestītāju par Dievu un cilvēku, kļūtu līdzdalīgi Viņa dievišķajā dabā. "+ noslegums2;
     }
     if (gads[d].datums.valueOf() == MarijaJazeps("J").valueOf()) { //19.marts
 			if (gads[d].datums.valueOf() == new Date(year, 3 - 1, 19).valueOf() ){
@@ -606,13 +611,14 @@ const rubricella = function() {
 			} else {
 			sunday = "SV. JĀZEPS, VISSV. JAUNAVAS MARIJAS LĪGAVAINIS, svinības"; // 19.marts, ja pārceļ nav obligātas
 			}
-      gads[d].krasa = "white";
-      gads[d].prior = 6;
-	  gads[d].Type = "svētki";
-      gads[d].svetki = sunday;
-	  gads[d].vesperesI = true;
-	  gads[d].liturgija = "festum-3-19";
-	  gads[d].lugsana = "Visvarenais Dievs, Tu svētā Jāzepa gādībai biji uzticējis mūsu Pestītāju un viņa Māti Jaunavu Mariju, uzklausi mūs, lai Tava Baznīca, viņam aizbilstot, sekmīgi turpinātu cilvēces atpestīšanas darbu. "+ noslegums1;
+		gads[d].krasa = "white";
+		gads[d].prior = 6;
+		gads[d].Type = "svētki";
+		gads[d].svetki = sunday;
+		gads[d].vesperesI = true;
+		gads[d].mobil = true;
+		gads[d].liturgija = "festum-3-19";
+		gads[d].lugsana = "Visvarenais Dievs, Tu svētā Jāzepa gādībai biji uzticējis mūsu Pestītāju un viņa Māti Jaunavu Mariju, uzklausi mūs, lai Tava Baznīca, viņam aizbilstot, sekmīgi turpinātu cilvēces atpestīšanas darbu. "+ noslegums1;
     }
 /* 	if (gads[d].datums.valueOf() == cal.metro.valueOf()) { // katrai diecēzei savi svētki
 		gads[d].krasa = "white";

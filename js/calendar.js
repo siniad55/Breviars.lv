@@ -1422,12 +1422,30 @@ if (gads[d]?.lieldienas === undefined) {
 	}
 	if ( liturgiskaislaiks == 'gavenis') lasijumaNoslegLugsana = gavenis[psn0][nd].laudes.lugsimies;
 	if ( liturgiskaislaiks == 'lieldienas') lasijumaNoslegLugsana = lieldienas[psn0][nd].laudes.lugsimies;
-	// mēnesis un diena, ja būs svētki
-	var mm = gads[d].datums.getMonth() +1;
-	var dd = gads[d].datums.getDate();
-	console.log("Vai ir svētku liturģija? ", f_ll, "isfestum = ", isfestum, "mēnesis = ", mm, "datums = ", dd);
-	console.log("Mobilie? ", gads[d]?.mobil, gads[d]?.mobilValue);
-	if ( gads[d]?.mobil ) {mm=0; dd=gads[d]?.mobilValue}
+	
+	// Svētku liturģisko tekstu atrašanās vieta
+		var mm = gads[d].datums.getMonth() + 1;
+		var dd = gads[d].datums.getDate();
+
+		if (gads[d]?.mobil) {
+			if (gads[d]?.mobilValue) {
+				// Kustīgie svētki ar nosaukumu
+				mm = 0;
+				dd = gads[d].mobilValue;
+			}
+			else if (f_ll == 'festum') {
+				// Svinības, kuras var tikt pārceltas
+				mm = Number(f_psn);
+				dd = Number(f_nd);
+			}
+		}
+		else if (['3-19', '3-25', '12-8'].includes(mm + '-' + dd)) {
+			// Svinības šajā datumā nenotiek, jo ir pārceltas
+			mm = 0;
+			dd = '';
+		}
+
+console.log("LS svētku teksti:", mm, dd);
 	
 	function lasijums(i, liturgiskaislaiks, psn, nd){ // garo lasījumu ielasīšana
 		document.querySelector('#containerLasijums' + i ).innerHTML = '<hr>\

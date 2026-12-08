@@ -102,24 +102,14 @@ officium.advents = {
 				"atb2": "Un dāvā mums savu pestīšanu!"
 			},
 			2:{ // otrdiena
-				"ant1": "Uztici Kungam savu ceļu, un Viņš pats rīkosies<span class='Lieldienas'>, alleluja</span>.",
-				"ps1": "psalms37I",
-				"ant2": "Novērsies no ļauna un dari labu; taisnīgos Kungs stiprina<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms37II",
-				"ant3": "Gaidi Kungu un ievēro Viņa ceļu<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms37III",
-				"atb1": "Māci man labestību, gudrību un zināšanu.",
-				"atb2": "Jo es uzticos Taviem baušļiem."
+				...officium.psalmodijs[2][2],
+				"atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
+				"atb2": "Dariet taisnas mūsu Dieva takas."
 			},
 			3:{ // trešdiena
-				"ant1": "Mēs paši sevī vaimanājam, gaidīdami mūsu miesas atpestīšanu.",
-				"ps1": "psalms39I",
-				"ant2": "Kungs, uzklausi manu lūgšanu; sadzirdi manu saucienu.",
-				"ps2": "psalms39II",
-				"ant3": "Es vienmēr paļaujos uz Dieva žēlsirdību<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms52",
-				"atb1": "Mana dvēsele paļaujas uz Viņa vārdu.",
-				"atb2": "Mana dvēsele cer uz Kungu."
+				...officium.psalmodijs[2][3],
+				"atb1": "Kungs, mūsu Dievs, atgriez mūs.",
+				"atb2": "Un rādi laipnu savu vaigu, un mēs tiksim izglābti."
 			},
 			4:{ // ceturtdiena
 				"ant1": "Tu izglābi mūs, Kungs, un Tavu vārdu mēs slavēsim uz mūžiem<span class='Lieldienas'>, alleluja</span>.",
@@ -132,14 +122,9 @@ officium.advents = {
 				"atb2": "Tev ir mūžīgās dzīves vārdi."
 			},
 			5:{ // piekdiena
-				"ant1": "Kungs, nepārmāci mani savās dusmās.",
-				"ps1": "psalms38I",
-				"ant2": "Kungs, Tavā priekšā ir visas manas ilgas<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms38II",
-				"ant3": "Es atzīstos Tev savā vainā; neatstāj mani, Kungs, mana pestīšana<span class='Lieldienas'>, alleluja</span>!",
-				"ps3": "psalms38III",
-				"atb1": "Manas acis izdziest ilgās pēc Tavas pestīšanas.",
-				"atb2": "Un Tavas taisnības vārdiem."
+				...officium.psalmodijs[2][5],
+				"atb1": "Kungs, lai nāk pār mani Tava žēlsirdība.",
+				"atb2": "Tava pestīšana saskaņā ar Tavu solījumu."
 			},
 			6:{ // setdiena
 				"ant1": "Vienīgi Kungs darīja lielus brīnumus, Viņa žēlsirdība pastāv mūžam!",
@@ -508,46 +493,46 @@ officium.advents = {
 		},
 		2:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 24, 19 – 25, 5",
+					"lasijumsNos": "Dieva valstība. Pateicība",
+					"lasijumstext": "<p class='paragr'>Tajā dienā zeme bruktin bruks, plaisāt saplaisās zeme, līgot līgosies zeme! Kā dzērājs grīļosies zeme, šūposies kā saslieta pajumte – to nospiedīs tās pārkāpumu nasta, tā bruks un vairs necelsies! Tā notiks tajā dienā – Kungs piemeklēs debesu pulkus augstumos un zemes ķēniņus uz zemes! Tos visus sapulcēs kopā, iemetīs bedrē, ieslodzīs cietumā – un pēc ilga laika tos piemeklēs! Kaunā nobālēs mēness, negodā nosarks saule – jo Pulku Kungs valdīs kā ķēniņš Sionas kalnā un Jeruzalemē, un savu vecajo priekšā – godībā!</p><p class='paragr'>Kungs, Tu esi mans Dievs, es slavēšu Tevi, es godāšu Tavu vārdu, jo Tu dari brīnumus! Jau no senlaikiem Tavi nodomi ir patiesi un uzticami! Tu padarīji pilsētu par gruvešiem, nocietinātu pilsētu par drupu kaudzi, svešinieku pils vairs nav pilsēta, to nekad vairs neuzcels! Par to Tevi slavē stipras tautas, un varmācīgu tautu pilsētas bīstas Tevis. Tu esi bijis kā cietoksnis nabagam, cietoksnis trūkumcietējam nelaimē, patvērums negaisā, ēna karstumā, jo varmāku dvaša ir kā negaiss pret sienu! Kā karstumu izkaltušā zemē Tu apslāpē svešinieku troksni, un, kā karstums mazinās mākoņa ēnā, tā apklust varmāku dziesma!</p>",
+					"atbildesReference":"Is 25, 1.4",
+					"vers1": "Kungs, Tu esi mans Dievs; es Tevi cildināšu un slavēšu Tavu vārdu.",
+					"resp": "Jo Tu darīji brīnumus.",
+					"vers2": "Tu esi bijis kā cietoksnis nabagam, cietoksnis bēdulim nelaimē."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No Vatikāna II koncila dogmatiskās konstitūcijas par Baznīcu “Lumen gentium”",
+				"lasijumaRef": "(Nr. 48)",
+				"lasijumsNos": "Par svētceļojošās Baznīcas eshatoloģisko raksturu",
+				"lasijumstext": "<p class='paragr'>Baznīca, kurā mēs visi esam aicināti Jēzū Kristū un kurā, pateicoties Dieva žēlastībai, iegūstam svētumu, savu piepildījumu sasniegs vienīgi Debesu godībā, kad, laikiem piepildoties, viss tiks atjaunots un kad kopā ar cilvēci arī visa radība, kas ir cieši saistīta ar cilvēku un ar viņa starpniecību virzās uz savu mērķi, Kristū sasniegs savu galīgo pilnību.</p><p class='paragr'>Jo Kristus, pacelts no zemes, visus cilvēkus pievilka pie sevis. Augšāmcēlies no mirušajiem, Viņš sūtīja apustuļiem savu dzīvinošo Garu un ar Tā starpniecību nodibināja savu Mistisko Miesu, tas ir, Baznīcu, kā vispārēju pestīšanas sakramentu. Sēdēdams pie Tēva labās rokas, Viņš nemitīgi darbojas pasaulē, lai cilvēkus vadītu uz Baznīcu, ar tās palīdzību tos arvien ciešāk vienotu ar sevi un, uzturot tos ar savu Miesu un Asinīm, darītu līdzdalīgus savā dzīvē godībā.</p><p class='paragr'>Tādējādi šī apsolītā atjaunotne, kuru gaidām, ir jau iesākusies Kristū, tā attīstās līdz ar Svētā Gara nosūtīšanu un ar Gara starpniecību turpinās Baznīcā, kur mēs ticībā mācāmies saprast arī to, kāda ir mūsu laicīgās dzīves jēga, kamēr, cerot uz nākotnē gaidāmajiem labumiem, paveicam uzdevumu, ko Tēvs mums šajā pasaulē uzticējis, un tādējādi gādājam par savu pestīšanu.</p><p class='paragr'>Tātad mēs jau esam nonākuši līdz laiku beigām, pasaules atjaunotne ir neatgriezeniski nolemta un kaut kādā ziņā tiešām nojaušama jau tagad, jo Baznīcu jau šeit, virs zemes, rotā patiess svētums, kaut arī nepilnīgs.</p><p class='paragr'>Taču līdz laikam, kad būs jaunas debesis un jauna zeme, kur mājos taisnība, svētceļojošā Baznīca savos sakramentos un institūcijās ir piederīga šim laikam, nes pārejošās pasaules atveidu un dzīvo starp radībām, kuras arvien vēl nopūšas un cieš dzemdību sāpes, gaidot Dieva bērnu atklāšanos.</p>",
+				"atbildesReference":"Flp 3, 20b-21; sal. Tit 2, 12-13",
+				"vers1": "Mēs gaidām Pestītāju, Kungu Jēzu Kristu.",
+				"resp": "Kas pārveidos mūsu vājo miesu līdzīgu savai apskaidrotajai miesai.",
+				"vers2": "Dzīvosim apdomīgi, taisnīgi un dievbijīgi šajā laikā, gaidīdami svēto cerību un lielā Dieva godības atnākšanu."
 			}
 		},
 		3:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 25, 6 – 26, 6",
+					"lasijumsNos": "Dieva mielasts. Atpestīto dziesma",
+					"lasijumstext": "<p class='paragr'>Pulku Kungs šajā kalnā sarīkos visām tautām bagātīgu mielastu – mielastu ar izmeklētiem ēdieniem un nobriedušu, dzidru vīnu! Šajā kalnā Viņš saplēsīs apsegu, kas klājas pār visām tautām, apklāju, kas sedz visas ciltis! Uz mūžiem Viņš iznīcinās nāvi, Kungs Dievs noslaucīs asaras no visu vaigiem, visā zemē Viņš izdzēsīs savas tautas kaunu, jo Kungs ir runājis!</p><p class='paragr'>Tajā dienā sacīs: „Redzi, šis ir mūsu Dievs, uz Viņu mēs cerējām, un Viņš mūs glābj. Kungs ir Tas, uz kuru mēs cerējām, līksmosim un priecāsimies par Viņa pestīšanu! Jo Kunga roka dusēs pār šo kalnu.” Moābs tiks samīts uz vietas, kā mēslu bedrē samin salmus! Tas izpletīs savas rokas kā peldētājs peldot, bet viņa lepnība tiks pazemota līdz ar viņa roku pūliņiem. Tavus augstos nocietinājumu mūrus Viņš nogāzīs, sagraus tos līdz zemei, līdz pat putekļiem!</p><p class='paragr'>Šajā dienā Jūdas zemē dziedās šo dziesmu: „Stipra ir mūsu pilsēta, Viņš devis mums aizsardzībai mūrus un vaļņus! Atveriet vārtus, lai ienāk taisnīga tauta, kas sargā ticību! Kas ir nelokāms savā apņēmībā, to Tu sargāsi mierā, jo viņš paļaujas uz Tevi.</p><p class='paragr'>Paļaujieties uz Kungu mūžam, jo Kungs ir mūžīga klints! Viņš pazemojis tos, kas dzīvo augstumos, vareno pilsētu noliecis līdz pašai zemei, nometis pīšļos! Nu to samīdīs kājas – nabagu pēdas un trūkumcietēju soļi!”</p>",
+					"atbildesReference":"Atkl 21, 3; Is 25, 8",
+					"vers1": "Es dzirdēju skaļu balsi runājam no troņa: “Lūk, Dieva mājoklis pie cilvēkiem, un Viņš dzīvos pie tiem.",
+					"resp": "Un tie būs Viņa tauta, un pats Dievs būs pie viņiem – viņu Dievs.",
+					"vers2": "Kungs Dievs satrieks nāvi uz visiem laikiem un noslaucīs asaras no ikviena vaiga."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Augustīna, bīskapa, psalmu skaidrojumiem",
+				"lasijumaRef": "(In ps. 109, 1-3: CCL 40, 1601-1603)" + ai('no latīņu val.'),
+				"lasijumsNos": "Dieva apsolījumi mums tiek doti caur Dēlu",
+				"lasijumstext": "<p class='paragr'>Dievs ir noteicis laiku saviem apsolījumiem un laiku apsolītā piepildīšanai.</p><p class='paragr'>Apsolījumu laiks bija no praviešu laikiem līdz Jānim Kristītājam, bet no viņa laika līdz pat beigām ir apsolījumu piepildīšanās laiks.</p><p class='paragr'>Uzticīgs ir Dievs, kas sevi darījis par mūsu parādnieku, nevis kaut ko no mums saņemdams, bet tik daudz mums apsolīdams. Ar apsolījumu vien Viņam nepietika, Viņš vēlējās sevi saistīt arī rakstiski, it kā izsniegdams mums savu apsolījumu parādzīmi, lai, kad Viņš sāktu pildīt apsolīto, mēs rakstītajos apsolījumos varētu saskatīt to piepildīšanās secību. Tātad pravietojumu laiks, kā jau vairākkārt esam sacījuši, bija apsolījumu iepriekšējas pasludināšanas laiks.</p><p class='paragr'>Viņš apsolīja mūžīgo pestīšanu un svētlaimīgu dzīvi kopā ar eņģeļiem bez gala, neiznīcīgu mantojumu, mūžīgu godību, sava vaiga prieku, savas svētnīcas mājokli debesīs un pēc augšāmcelšanās no mirušajiem – vairs nekādu baiļu no nāves. Šis ir Viņa galīgais apsolījums, uz kuru vērstas visas mūsu ilgas un kuru sasnieguši mēs vairs neko nemeklēsim un neko vairāk neprasīsim. Taču arī to, kādā secībā nonāksim līdz šim galamērķim, Viņš nav noklusējis savos apsolījumos un pravietojumos.</p><p class='paragr'>Jo cilvēkiem Viņš apsolīja līdzdalību dievišķībā, mirstīgajiem – nemirstību, grēciniekiem – attaisnošanu, atstumtajiem – pagodināšanu.</p><p class='paragr'>Tomēr, brāļi, tā kā cilvēkiem šķita neticams tas, ko Dievs apsolīja, proti, ka no šīs mirstības, iznīcības, zemiskuma, nespēka, putekļiem un pelniem cilvēki kļūs līdzīgi Dieva eņģeļiem, Viņš ne tikai rakstiski apliecināja savus apsolījumus cilvēkiem, lai tie ticētu, bet arī iecēla savas uzticības Vidutāju – nevis kādu valdnieku, eņģeli vai erceņģeli, bet savu vienīgo Dēlu, lai caur pašu savu Dēlu mums gan parādītu, gan dāvātu ceļu, pa kuru Viņš mūs aizvedīs līdz apsolītajam galamērķim.</p><p class='paragr'>Jo Dievam nepietika ar to, ka Viņš savu Dēlu darītu par ceļa rādītāju. Viņš darīja pašu Dēlu par Ceļu, lai tu Viņa vadībā ietu pa ceļu, kuru Viņš iet un kas ir Viņš pats.</p><p class='paragr'>Tātad Dieva vienīgajam Dēlam bija jānāk pie cilvēkiem, jāpieņem cilvēka daba un, pateicoties pieņemtajai dabai, jākļūst par cilvēku, jāmirst, jāaugšāmceļas, jāuzkāpj debesīs, jāsēž pie Tēva labās rokas un tautās jāpiepilda apsolītais. Kad Viņš būs piepildījis savus apsolījumus tautās, Viņam būs jāpiepilda arī tas, ka Viņš atkal nāks, prasīs norēķinu par to, ko bija dāvājis, nošķirs dusmu traukus no žēlsirdības traukiem, bezdievīgajiem atmaksās to, ar ko bija tiem draudējis, bet taisnīgajiem dāvās to, ko bija apsolījis.</p><p class='paragr'>Tādēļ par to visu vajadzēja pravietot, to iepriekš pasludināt un darīt zināmu kā gaidāmu notikumu, lai Viņa pēkšņā atnākšana neizraisītu izbailes, bet Viņš tiktu gaidīts ticībā.</p>",
+				"atbildesReference":"Mih 7, 19; Apd 10, 43",
+				"vers1": "Mūsu Dievs atgriezīsies un iežēlosies par mums.",
+				"resp": "Viņš samīs mūsu noziegumus un visus mūsu grēkus iemetīs jūras dziļumos.",
+				"vers2": "Par Viņu liecina visi pravieši, ka ikviens, kas tic Viņam, saņem Viņa vārdā grēku piedošanu."
 			}
 		},
 		4:{

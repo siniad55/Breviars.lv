@@ -2643,7 +2643,7 @@ var pd = {
 		"himnaLaudes" : himnaAmbrozijs,
 		"himnaVesperes" : himnaAmbrozijs,
         "Name": "Sv. Ambrozijs, bīskaps un Baznīcas doktors, piemiņas diena",
-		"lugsana": "Dievs, Tu svēto bīskapu Ambroziju darīji par izcilu katoļu ticības skolotāju un apustuliskās drosmes paraugu, sūti savai Baznīcai Svētā Gara aizdegtus vīrus, kuri To drosmīgi un gudri vadītu. Caur mūsu Kungu Jēzu Kristu, Tavu Dēlu, kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos. " + noslegums1,
+		"lugsana": "Dievs, Tu svēto bīskapu Ambroziju darīji par izcilu katoļu ticības skolotāju un apustuliskās drosmes paraugu, sūti savai Baznīcai Svētā Gara aizdegtus vīrus, kuri To drosmīgi un gudri vadītu. " + noslegums1,
 		"N" : "Sv. Ambrozijs",
 		"G" : "Svētais Ambrozij",
 		"Dat" : ""

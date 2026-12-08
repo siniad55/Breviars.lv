@@ -819,7 +819,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"resplugums": "- Nāc, Kungs Jēzu!",
 				"lugums": {
 				"lugums1": "Kungs, mēs vēstām par Tavu atnākšanu, mazgā mūsu sirdis no tukšības gara.",
-				"lugums2": "Liec, Kungs, lai Tevis dibinātā Baznīca, slavētu Tevi visās tautās.",
+				"lugums2": "Kungs, lai Tevis dibinātā Baznīca slavētu Tevi visās tautās.",
 				"lugums3": "Kungs, lai Tavs Likums, kas ir gaisma mūsu acīm, aizsargā un atbalsta tos, kuri cer uz Tevi.",
 				"lugums4": "Tu savai Baznīcai uzticēji misiju pasludināt Tavas atnākšanas prieku, dāvā  mums žēlastību pieņemt Tevi ar vispilnīgāko sevis veltīšanu Tev."
 				},
@@ -2454,7 +2454,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"resplugums": "- Nāc, Kungs Jēzu!",
 				"lugums": {
 					"lugums1": "Kungs, mēs vēstām par Tavu atnākšanu, mazgā mūsu sirdis no tukšības gara.",
-					"lugums2": "Liec, Kungs, lai Tevis dibinātā Baznīca, slavētu Tevi visās tautās.",
+					"lugums2": "Kungs, lai Tevis dibinātā Baznīca slavētu Tevi visās tautās.",
 					"lugums3": "Kungs, lai Tavs Likums, kas ir gaisma mūsu acīm, aizsargā un atbalsta tos, kuri cer uz Tevi.",
 					"lugums4": "Tu savai Baznīcai uzticēji misiju pasludināt Tavas atnākšanas prieku, dāvā  mums žēlastību pieņemt Tevi ar vispilnīgāko sevis veltīšanu Tev."
 				},
