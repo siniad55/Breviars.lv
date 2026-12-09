@@ -8299,7 +8299,7 @@ festum[12]={
 					"lugums1": "Dievs, brīnumu darītāj, Tu Bezvainīgo Jaunavu Mariju ar miesu un dvēseli esi padarījis par Kristus Debesu godības līdzdalībnieci, iededz ilgas pēc šīs godības arī savu bērnu sirdīs.",
 					"lugums2": "Tu dāvāji Mariju mums par Māti – ar viņas aizbildnību dāvā dziedināšanu slimajiem, mierinājumu sērojošajiem, atgriešanās žēlastību grēciniekiem, kā arī labklājību un mieru visiem. ",
 					"lugums3": "Tu iecēli Mariju par žēlsirdības Māti, ļauj piedzīvot viņas mātišķo mīlestību tiem, kas atrodas briesmās.",
-					"lugums4": "Tu vēlējies, lai Marija būtu pavarda sargātāja Jēzus un Jāzepa mājās, dari, lai ar Viņas aizbildnību visas mātes savās ģimenēs vairotu mīlestību un svētumu.",
+					"lugums4": "Tu vēlējies, lai Marija būtu pavarda sargātāja Jēzus un Jāzepa mājās, dari, lai ar viņas aizbildnību visas mātes savās ģimenēs vairotu mīlestību un svētumu.",
 					"lugums5": "Tu kronēji Mariju par Debesu Karalieni, dari, lai mirušie mūžīgi priecātos kopā ar svēto pulkiem Tavā valstībā."
 				},
 				"lugsimies": ""
@@ -8402,7 +8402,7 @@ festum[12]={
 					"lugums1": "Dievs, brīnumu darītāj, Tu Bezvainīgo Jaunavu Mariju ar miesu un dvēseli esi padarījis par Kristus Debesu godības līdzdalībnieci, iededz ilgas pēc šīs godības arī savu bērnu sirdīs.",
 					"lugums2": "Tu dāvāji Mariju mums par Māti – ar viņas aizbildnību dāvā dziedināšanu slimajiem, mierinājumu sērojošajiem, atgriešanās žēlastību grēciniekiem, kā arī labklājību un mieru visiem. ",
 					"lugums3": "Tu iecēli Mariju par žēlsirdības Māti, ļauj piedzīvot viņas mātišķo mīlestību tiem, kas atrodas briesmās.",
-					"lugums4": "Tu vēlējies, lai Marija būtu pavarda sargātāja Jēzus un Jāzepa mājās, dari, lai ar Viņas aizbildnību visas mātes savās ģimenēs vairotu mīlestību un svētumu.",
+					"lugums4": "Tu vēlējies, lai Marija būtu pavarda sargātāja Jēzus un Jāzepa mājās, dari, lai ar viņas aizbildnību visas mātes savās ģimenēs vairotu mīlestību un svētumu.",
 					"lugums5": "Tu kronēji Mariju par Debesu Karalieni, dari, lai mirušie mūžīgi priecātos kopā ar svēto pulkiem Tavā valstībā."
 				},
 				"lugsimies": ""

@@ -1072,7 +1072,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"atb1": "Nāc mūs atbrīvot,* Kungs, debespulku Dievs.",
 				"atb2": "Rādi mums savu vaigu un mēs būsim pestīti.*",
 				"atb3": "Kungs, debespulku Dievs.",
-				"magbenant": "Siona, Tu tiksi atjaunota, un ieraudzīsi savu taisnīgo nākam pie tevis.",
+				"magbenant": "Siona, tu tiksi atjaunota, un ieraudzīsi savu taisnīgo nākam pie tevis.",
 				"lugumi": "Mīļotie brāļi, pazemīgi lūgsim Jēzu Kristu, kas mūs atbrīvoja no grēku tumsības, un ar ticību sauksim:",
 				"resplugums": "- Nāc, Kungs Jēzu!",
 				"lugums": {

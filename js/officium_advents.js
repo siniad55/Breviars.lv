@@ -112,14 +112,9 @@ officium.advents = {
 				"atb2": "Un rādi laipnu savu vaigu, un mēs tiksim izglābti."
 			},
 			4:{ // ceturtdiena
-				"ant1": "Tu izglābi mūs, Kungs, un Tavu vārdu mēs slavēsim uz mūžiem<span class='Lieldienas'>, alleluja</span>.",
-				"ps1": "psalms44I",
-				"ant2": "Iežēlojies, Kungs, un savu mantojumu nepamet kaunā.",	
-				"ps2": "psalms44II",
-				"ant3": "Celies, Kungs, un savas žēlsirdības dēļ mūs atpestī<span class='Lieldienas'>, alleluja</span>!",
-				"ps3": "psalms44III",
-				"atb1": "Kungs, pie kā lai mēs ejam?",
-				"atb2": "Tev ir mūžīgās dzīves vārdi."
+				...officium.psalmodijs[2][4],
+				"atb1": "Tautas, klausieties Kunga vārdu!",
+				"atb2": "Un pasludiniet to līdz zemes robežām."
 			},
 			5:{ // piekdiena
 				...officium.psalmodijs[2][5],
@@ -537,24 +532,24 @@ officium.advents = {
 		},
 		4:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 26, 7-21",
+					"lasijumsNos": "Taisnīgo dziesma. Augšāmcelšanās apsolījums",
+					"lasijumstext": "<p class='paragr'>Taisnīgā taka ir līdzena, Tu nolīdzini taisnīgā ceļu! Arī ejot pa Tavu spriedumu ceļu, Kungs, mēs ceram uz Tevi, mūsu dvēsele ilgojas pēc Tava vārda un Tavas piemiņas. Mana dvēsele ilgojas pēc Tevis naktī, un mans gars dziļi manī Tevi meklē, jo, kad Tavi spriedumi atklājas virs zemes, pasaules iedzīvotāji mācās taisnību.</p><p class='paragr'>Kaut arī ļaundarim tiek parādīta žēlsirdība, viņš nemācās taisnību, taisnības zemē viņš rīkojas netaisnīgi un neredz Kunga varenību! Kungs, Tava roka ir pacelta, bet viņi to neredz. Lai viņi ierauga Tavu dedzību par savu tautu un paliek kaunā, lai Tavu ienaidnieku uguns aprij viņus pašus!</p><p class='paragr'>Kungs, Tu dāvāsi mums mieru, jo visus mūsu darbus Tu esi paveicis mūsu labā. Kungs, mūsu Dievs, pār mums ir valdījuši arī citi kungi, bet vienīgi Tev mēs uzticamies un pieminam Tavu vārdu! Mirušie vairs neatdzīvosies, mirušo ēnas vairs necelsies, jo Tu viņus sodīji un iznīcināji, Tu izdeldēji visu viņu piemiņu! Tu vairoji tautu, Kungs, Tu vairoji tautu un tiki pagodināts, Tu paplašināji visas zemes robežas!</p><p class='paragr'>Kungs, nelaimē viņi meklēja Tevi, viņi izlēja savas lūgšanas, kad Tu viņus pārmācīji. Kā sieviete, kurai tuvojas dzemdību laiks, lokās un kliedz sāpēs, tādi mēs bijām Tava vaiga priekšā, Kungs! Mēs ieņēmām bērnu, cietām dzemdību sāpes, bet dzemdējām vienīgi vēju. Mēs nenesām zemei pestīšanu, un pasaulē nepiedzima jauni iemītnieki!</p><p class='paragr'>Tavi mirušie atdzīvosies, mani nogalinātie augšāmcelsies! Mostieties un gavilējiet, jūs, kas mītat pīšļos, jo Tava rasa ir gaismas rasa, un zeme atkal cels gaismā savus mirušos!</p><p class='paragr'>Ej, mana tauta, ieej savās istabās un aizver aiz sevis durvis, paslēpies uz īsu brīdi, līdz pāries dusmas. Jo, redzi, Kungs nāk no sava mājokļa, lai sodītu zemes iemītniekus par viņu vainu. Tad zeme atklās uz tās izlietās asinis un vairs neslēps savus nogalinātos.</p>",
+					"atbildesReference":"sal. Is 26, 19; Dan 12, 2",
+					"vers1": "Mostieties un slavējiet jūs, kas guļat putekļos.",
+					"resp": "Jo Kunga rasa ir gaismas rasa.",
+					"vers2": "Daudzi no tiem, kas guļ zemes putekļos, uzmodīsies."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Pētera Hrizologa, bīskapa, sprediķiem",
+				"lasijumaRef": "(Sermo 147: PL 52, 594-595)" + ai('no latīņu val.'),
+				"lasijumsNos": "Mīlestība ilgojas redzēt Dievu",
+				"lasijumstext": "<p class='paragr'>Redzēdams, ka bailes satricina pasauli, Dievs tūlīt sāk darboties, lai mīlestībā to atgrieztu pie sevis, ar žēlastību aicinātu, mīlestībā paturētu un ar maigumu sev piesaistītu.</p><p class='paragr'>Tādēļ Dievs ar soda plūdiem šķīstī ļaunumā dziļi iegrimušo zemi un aicina Noasu kļūt par jaunas pasaules tēvu. Viņš to iedrošina ar laipniem vārdiem, ļauj tam paļauties uz savu tuvību, tēvišķi pamāca par tagadni un ar savu žēlastību mierina par nākotni. Viņš vairs nepavēl, bet, pats piedaloties darbā, kopā ar Noasu vienā šķirstā ietver visas nākamās pasaules aizmetni, lai sadraudzības mīlestība kliedētu verdziskās bailes un kopīgā mīlestībā tiktu saglabāts tas, kas kopīgiem spēkiem bija izglābts.</p><p class='paragr'>Tādēļ Dievs aicina Ābrahamu no pagānu vidus, piešķir viņam diženāku vārdu, dara viņu par ticības tēvu, pavada ceļā, sargā svešinieku vidū, apvelta ar bagātībām, godina ar uzvarām, saista ar apsolījumiem, pasargā no netaisnības, iepriecina ar savu viesmīlību un brīnumainā kārtā dāvā pēcnācēju, uz kuru vairs nebija cerību, lai Ābrahams, saņēmis tik daudz labumu un dievišķās mīlestības salduma pievilkts, mācītos Dievu mīlēt, nevis no Viņa baidīties, un godinātu Viņu mīlestībā, nevis bailēs.</p><p class='paragr'>Tādēļ Dievs mierina bēgošo Jēkabu sapnī, izaicina viņu uz cīņu, kad tas atgriežas, un cieši satver viņu cīkstoņa apskāvienā, lai Jēkabs mīlētu To, kurš viņu aicinājis uz cīņu, nevis baidītos no Viņa.</p><p class='paragr'>Tādēļ Dievs tēva balsī aicina Mozu, uzrunā viņu ar tēvišķu mīlestību un aicina kļūt par savas tautas atbrīvotāju.</p><p class='paragr'>Bet, kad ar visu iepriekš minēto Dievs bija iededzis cilvēku sirdīs dievišķās mīlestības liesmu un Dieva mīlestības reibums bija pārņēmis visas viņu maņas, cilvēki ar mīlestības ievainotu sirdi sāka ilgoties redzēt Dievu paši savām miesas acīm.</p><p class='paragr'>Kā gan ierobežotais cilvēka skatiens varētu aptvert Dievu, kuru nespēj aptvert visa pasaule? Taču mīlestības likums neraugās, kas notiks, kam būtu jānotiek un kas ir iespējams. Mīlestība nevadās pēc spriedumiem, nepakļaujas prāta apsvērumiem un nepazīst robežu. Mīlestību nemierina apziņa, ka kaut kas nav iespējams, un tā nerod atvieglojumu apziņā, ka kaut kas ir grūti sasniedzams.</p><p class='paragr'>Ja mīlestība nesasniedz to, pēc kā ilgojas, tā pazudina mīlētāju. Tādēļ tā dodas turp, kurp to ved, nevis turp, kurp tai vajadzētu doties. Mīlestība dzemdē kāri, uzliesmo kvēlē un savā dedzībā tiecas pat pēc tā, kas nav atļauts. Un ko vēl lai saka?</p><p class='paragr'>Mīlestība nespēj iztikt, neredzot to, ko mīl. Tādēļ visi svētie uzskatīja par mazvērtīgiem visus savus nopelnus, ja vien viņi nevarēja redzēt Kungu.</p><p class='paragr'>Tādēļ mīlestībai, kas ilgojas redzēt Dievu, kaut arī tai trūkst apdomības, tomēr piemīt dievbijīga dedzība.</p><p class='paragr'>Tādēļ Mozus uzdrošinās sacīt: „Ja esmu atradis žēlastību Tavā priekšā, parādi man savu vaigu.”</p><p class='paragr'>Tādēļ arī kāds cits saka: „Parādi savu vaigu.” Visbeidzot, šī paša iemesla dēļ arī pagāni darināja sev dievekļus, lai pat savos maldos savām acīm varētu redzēt to, ko viņi pielūdza.</p><p class='paragr'></p>",
+				"atbildesReference":"sal. Is 66, 13; 1 Ķēn 11, 36; Is 66, 14; 46, 13",
+				"vers1": "Kā māte mierina savus bērnus, tā Es jūs mierināšu, – saka Kungs, – un no Jeruzalemes – pilsētas, ko Es izvēlējos, nāks jums palīdzība.",
+				"resp": "Un jūs to redzēsiet, un jūsu sirds priecāsies.",
+				"vers2": "Es došu Sionai glābiņu, un Izraēlim – savu godību."
 			}
 		},
 		5:{
