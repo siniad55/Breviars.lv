@@ -547,31 +547,31 @@ officium.advents = {
 				"lasijumsNos": "Mīlestība ilgojas redzēt Dievu",
 				"lasijumstext": "<p class='paragr'>Redzēdams, ka bailes satricina pasauli, Dievs tūlīt sāk darboties, lai mīlestībā to atgrieztu pie sevis, ar žēlastību aicinātu, mīlestībā paturētu un ar maigumu sev piesaistītu.</p><p class='paragr'>Tādēļ Dievs ar soda plūdiem šķīstī ļaunumā dziļi iegrimušo zemi un aicina Noasu kļūt par jaunas pasaules tēvu. Viņš to iedrošina ar laipniem vārdiem, ļauj tam paļauties uz savu tuvību, tēvišķi pamāca par tagadni un ar savu žēlastību mierina par nākotni. Viņš vairs nepavēl, bet, pats piedaloties darbā, kopā ar Noasu vienā šķirstā ietver visas nākamās pasaules aizmetni, lai sadraudzības mīlestība kliedētu verdziskās bailes un kopīgā mīlestībā tiktu saglabāts tas, kas kopīgiem spēkiem bija izglābts.</p><p class='paragr'>Tādēļ Dievs aicina Ābrahamu no pagānu vidus, piešķir viņam diženāku vārdu, dara viņu par ticības tēvu, pavada ceļā, sargā svešinieku vidū, apvelta ar bagātībām, godina ar uzvarām, saista ar apsolījumiem, pasargā no netaisnības, iepriecina ar savu viesmīlību un brīnumainā kārtā dāvā pēcnācēju, uz kuru vairs nebija cerību, lai Ābrahams, saņēmis tik daudz labumu un dievišķās mīlestības salduma pievilkts, mācītos Dievu mīlēt, nevis no Viņa baidīties, un godinātu Viņu mīlestībā, nevis bailēs.</p><p class='paragr'>Tādēļ Dievs mierina bēgošo Jēkabu sapnī, izaicina viņu uz cīņu, kad tas atgriežas, un cieši satver viņu cīkstoņa apskāvienā, lai Jēkabs mīlētu To, kurš viņu aicinājis uz cīņu, nevis baidītos no Viņa.</p><p class='paragr'>Tādēļ Dievs tēva balsī aicina Mozu, uzrunā viņu ar tēvišķu mīlestību un aicina kļūt par savas tautas atbrīvotāju.</p><p class='paragr'>Bet, kad ar visu iepriekš minēto Dievs bija iededzis cilvēku sirdīs dievišķās mīlestības liesmu un Dieva mīlestības reibums bija pārņēmis visas viņu maņas, cilvēki ar mīlestības ievainotu sirdi sāka ilgoties redzēt Dievu paši savām miesas acīm.</p><p class='paragr'>Kā gan ierobežotais cilvēka skatiens varētu aptvert Dievu, kuru nespēj aptvert visa pasaule? Taču mīlestības likums neraugās, kas notiks, kam būtu jānotiek un kas ir iespējams. Mīlestība nevadās pēc spriedumiem, nepakļaujas prāta apsvērumiem un nepazīst robežu. Mīlestību nemierina apziņa, ka kaut kas nav iespējams, un tā nerod atvieglojumu apziņā, ka kaut kas ir grūti sasniedzams.</p><p class='paragr'>Ja mīlestība nesasniedz to, pēc kā ilgojas, tā pazudina mīlētāju. Tādēļ tā dodas turp, kurp to ved, nevis turp, kurp tai vajadzētu doties. Mīlestība dzemdē kāri, uzliesmo kvēlē un savā dedzībā tiecas pat pēc tā, kas nav atļauts. Un ko vēl lai saka?</p><p class='paragr'>Mīlestība nespēj iztikt, neredzot to, ko mīl. Tādēļ visi svētie uzskatīja par mazvērtīgiem visus savus nopelnus, ja vien viņi nevarēja redzēt Kungu.</p><p class='paragr'>Tādēļ mīlestībai, kas ilgojas redzēt Dievu, kaut arī tai trūkst apdomības, tomēr piemīt dievbijīga dedzība.</p><p class='paragr'>Tādēļ Mozus uzdrošinās sacīt: „Ja esmu atradis žēlastību Tavā priekšā, parādi man savu vaigu.”</p><p class='paragr'>Tādēļ arī kāds cits saka: „Parādi savu vaigu.” Visbeidzot, šī paša iemesla dēļ arī pagāni darināja sev dievekļus, lai pat savos maldos savām acīm varētu redzēt to, ko viņi pielūdza.</p><p class='paragr'></p>",
 				"atbildesReference":"sal. Is 66, 13; 1 Ķēn 11, 36; Is 66, 14; 46, 13",
-				"vers1": "Kā māte mierina savus bērnus, tā Es jūs mierināšu, – saka Kungs, – un no Jeruzalemes – pilsētas, ko Es izvēlējos, nāks jums palīdzība.",
+				"vers1": "“Kā māte mierina savus bērnus, tā Es jūs mierināšu,” saka Kungs, “un no Jeruzalemes – pilsētas, ko Es izvēlējos, nāks jums palīdzība.”",
 				"resp": "Un jūs to redzēsiet, un jūsu sirds priecāsies.",
 				"vers2": "Es došu Sionai glābiņu, un Izraēlim – savu godību."
 			}
 		},
 		5:{
-				1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
+			1:{
+				"lasijumstitle": "No pravieša Isaja grāmatas",
+				"lasijumaRef": "27, 1-13",
+				"lasijumsNos": "Kunga vīnadārzs atkal tiek kopts",
+				"lasijumstext": "<p class='paragr'>Tajā dienā Kungs ar savu smago, lielo un stipro zobenu piemeklēs leviatānu, žiglo čūsku, leviatānu, līkumaino čūsku, un nonāvēs jūras nezvēru!</p><p class='paragr'>Tajā dienā dziediet par jauko vīnadārzu! Es, Kungs, to sargāju, ik brīdi to laistu, lai neviens tam nenodarītu pāri, es to sargāju dienu un nakti.</p><p class='paragr'>Manī nav dusmu! Ja tur sadīgtu dadži un ērkšķi, es dotos pret tiem cīņā un tos visus sadedzinātu, ja vien tie nemeklētu patvērumu pie manis, lai noslēgtu mieru ar mani, lai noslēgtu mieru ar mani!</p><p class='paragr'>Nākamajās dienās Jēkabs laidīs saknes, Izraēlis ziedēs un plauks, un visa zeme pildīsies augļiem! Vai Kungs viņu sita tā, kā sita tos, kas viņu sita? Vai viņš tika nokauts tāpat kā tie, kas viņu kāva? Ar mēru Tu viņu sodīji, viņu padzīdams, Tu viņu aizdzini ar savu bargo vēju dienā, kad pūta austrumvējš!</p><p class='paragr'>Tādēļ Jēkaba vaina tiks piedota, un viņa grēka dzēšanas auglis būs šāds: visus altāra akmeņus viņš sadrupinās kā kaļķakmeņus, un vairs netiks uzslietas ašēras un saules stabi!</p><p class='paragr'>Nocietinātā pilsēta nu ir vientuļa, mājvieta atstāta un pamesta kā tuksnesis. Tur ganās teļi, tur tie atguļas un apgrauž zarus! Kad zari nokalst, tos nolauž, un sievietes nāk tos dedzināt. Jo šī ir tauta bez saprašanas, tādēļ tās Radītājs to nežēlos, un Tas, kurš to veidojis, nebūs tai žēlsirdīgs!</p><p class='paragr'>Tā būs tajā dienā – Kungs izkuls vārpas no Eifratas līdz Ēģiptes strautam, un jūs tiksiet sapulcināti pa vienam vien, Izraēļa dēli!</p><p class='paragr'>Tā būs tajā dienā – atskanēs varena raga skaņa, tad atgriezīsies Asīrijas zemē zudušie un Ēģiptes zemē izklīdinātie un pielūgs Kungu svētajā kalnā Jeruzalemē!</p>",
+				"atbildesReference":"sal. Mt 24, 31; Is 27, 13",
+				"vers1": "Kungs izsūtīs savus eņģeļus ar varenu bazūnes skaņu.",
+				"resp": "Un eņģeļi sapulcinās Viņa izredzētos no četriem vējiem, no vienas debesu malas līdz otrai.",
+				"vers2": "Un tie nāks un pielūgs Kungu svētajā kalnā Jeruzalemē."
+			},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Ireneja, bīskapa, traktāta „Pret herēzijām”",
+				"lasijumaRef": "(Lib. 5, 19, 1; 20, 2; 21, 1: SCh 153, 248-250. 260-264)" + ai('no latīņu val.'),
+				"lasijumsNos": "Par Ievu un Mariju",
+				"lasijumstext": "<p class='paragr'>Kungs redzamā veidā nāca savā radībā, un Viņu nesa paša radība, kuru Viņš pats uztur. Ar savu paklausību pie krusta koka Viņš izlaboja nepaklausību pie paradīzes koka. Maldināšanu, kurai bija padevusies jaunava Ieva, jau būdama saderināta ar vīru, atcēla patiesība, ko eņģelis kā Labo vēsti pasludināja Jaunavai Marijai, kura jau bija saistīta ar vīru.</p><p class='paragr'>Jo, tāpat kā Ieva ar eņģeļa vārdiem tika pievilta, lai bēgtu no Dieva, pārkāpdama Viņa vārdu, tā Marija ar eņģeļa vārdiem saņēma Labo vēsti, lai nestu Dievu, paklausīdama Viņa vārdam. Un, tāpat kā Ieva tika pamudināta nepaklausīt Dievam, tā Marija tika pārliecināta paklausīt Dievam, lai Jaunava Marija kļūtu par jaunavas Ievas aizstāvi.</p><p class='paragr'>Tātad Kristus visu apvienoja sevī, kļūdams par visa Galvu. Viņš pieteica karu mūsu ienaidniekam, satrieca to, kurš iesākumā Ādamā mūs bija sagūstījis, un samina tā galvu, kā lasām Radīšanas grāmatā, kur Dievs saka čūskai: „Es celšu ienaidu starp tevi un sievieti, starp tavu dzimumu un viņas dzimumu; viņš samīs tev galvu, bet tu iekodīsi viņam papēdī.”</p><p class='paragr'>Jau toreiz tika pasludināts, ka čūskas galvu samīs Tas, kuram bija jāpiedzimst no Jaunavas sievietes Ādama līdzībā. Viņš ir tas pēcnācējs, par kuru apustulis vēstulē galatiešiem saka, ka darbu likums tika dots, līdz nāktu pēcnācējs, kuram bija dots apsolījums.</p><p class='paragr'>Vēl skaidrāk apustulis to izsaka tajā pašā vēstulē, sacīdams: „Kad piepildījās laiks, Dievs sūtīja savu Dēlu, dzimušu no sievietes.” Jo ienaidnieks nebūtu taisnīgi uzvarēts, ja Tas, kurš viņu uzvarēja, nebūtu no sievietes dzimis cilvēks. Tieši caur sievieti ienaidnieks iesākumā ieguva varu pār cilvēku, nostādamies pret viņu.</p><p class='paragr'>Tādēļ arī Kungs sevi sauc par Cilvēka Dēlu, sevī apvienodams to pirmo cilvēku, no kura tika veidota sieviete, lai, tāpat kā caur uzvarēto cilvēku mūsu cilvēce nonāca nāvē, tā caur cilvēku, kurš guva uzvaru, mēs atkal paceltos dzīvībā.</p>",
+				"atbildesReference":"sal. Lk 1, 26.27.30.31.32",
+				"vers1": "Eņģelis Gabriēls tika sūtīts pie Jaunavas Marijas, kas bija saderināta ar Jāzepu, lai paziņotu viņai vēsti; un Jaunava izbijās no gaismas. “Nebīsties, Marija, jo Tu esi atradusi žēlastību pie Kunga!”",
+				"resp": "Redzi, Tu ieņemsi un dzemdēsi, un Viņu sauks par Visaugstā Dēlu.",
+				"vers2": "Kungs Dievs dos Viņam Viņa tēva Dāvida troni, un Viņš valdīs pār Jēkaba namu mūžīgi."
 			}
 		},
 		6:{

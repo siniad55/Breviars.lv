@@ -1111,7 +1111,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums3": "Dari, lai mūsu zeme, Tava Dēla atnākšanas saviļņota, piedzīvo Tavu prieku pilnībā.",
 					"lugums4": "Savā žēlsirdībā dari, lai mēs dievbijīgi un prātīgi dzīvotu šajā pasaulē, gaidot svētās cerības piepildīšanos un Kristus godpilno atnākšanu."
 				},
-				"lugsimies": "Kungs, pamudini mūsu sirdis sagatavot ceļu Tavam viendzimušajam Dēlam, lai, Viņam atnākot, mēs tīrām dvēselēm Tev kalpotu. " + noslegums1
+				"lugsimies": "Kungs, pamudini mūsu sirdis sagatavot ceļu Tavam viendzimušajam Dēlam, lai, Viņam atnākot, mēs tīrām dvēselēm kalpotu Tev. " + noslegums1
 			},
 			"dienas": {
 				"title": "Ceturtdienas Dienas vidus",
@@ -1151,7 +1151,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Kungs, pamudini mūsu sirdis sagatavot ceļu Tavam viendzimušajam Dēlam, lai, Viņam atnākot, mēs tīrām dvēselēm Tev kalpotu. " + noslegums1
+				"lugsimies": "Kungs, pamudini mūsu sirdis sagatavot ceļu Tavam viendzimušajam Dēlam, lai, Viņam atnākot, mēs tīrām dvēselēm kalpotu Tev. " + noslegums1
 			},
 			"vesperes": {
 				"title": "Ceturtdienas VESPERES",
@@ -1178,7 +1178,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums4": "Jēzu Kristu, Tu visos laikos esi bagātīgi dāvājis savu labvēlību un žēlsirdību, dari, ka mēs saņemtu nevīstošo godības kroni.",
 					"lugums5": "Mēs Tev uzticam, Kungs, to dvēseles, kas ir atbrīvoti par dzīvības cenu, lai viņi, miruši pasaulei, Tevī iegūst mūžīgo dzīvi."
 				},
-				"lugsimies": "Parādi, Kungs, savu vareno spēku un palīdzi mums, lai ar Tavu žēlastību tiktu novērstas mūsu grēku sekas. " + noslegums1
+				"lugsimies": "Kungs, pamudini mūsu sirdis sagatavot ceļu Tavam viendzimušajam Dēlam, lai, Viņam atnākot, mēs tīrām dvēselēm kalpotu Tev. " + noslegums1
 			}
 		},
 		5: {
