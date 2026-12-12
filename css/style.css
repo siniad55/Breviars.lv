@@ -344,6 +344,13 @@ hr {
 	line-height: var(--line-height-unit);
 }
 
+#menesis {
+    display: inline-block;
+    width: 10em;
+    text-align: center;
+    white-space: nowrap;
+}
+
 /* Sākums = Izvēršamās pogas= */
 
 #main-menu {
