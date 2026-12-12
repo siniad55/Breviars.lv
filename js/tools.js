@@ -9,7 +9,36 @@
 
 
 let bookMarkObserver = null;
+let uzAugsuObserver = null;
+
 const bookMark = function (stunda) {
+
+    // Atgriešanās pogas redzamība
+    const uzAugsuPoga = document.getElementById("uzAugsu");
+    const svetiba = document.getElementById("svetiba");
+
+    if (uzAugsuObserver !== null) {
+        uzAugsuObserver.disconnect();
+        uzAugsuObserver = null;
+    }
+
+    if (uzAugsuPoga) {
+        uzAugsuPoga.classList.remove("redzama");
+
+        if (svetiba) {
+            uzAugsuObserver = new IntersectionObserver(
+                function (entries) {
+                    uzAugsuPoga.classList.toggle(
+                        "redzama",
+                        entries[0].isIntersecting
+                    );
+                },
+                { threshold: 0 }
+            );
+
+            uzAugsuObserver.observe(svetiba);
+        }
+    }
     const stundasNosaukums =
         stunda === "vesperesI" ? "I vesperes" : stunda;
 
