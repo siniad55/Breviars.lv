@@ -447,3 +447,38 @@ hr {
 .zoompercent {
 	font-size: 50%;
 }
+
+/* Peldošā atgriešanās poga */
+#uzAugsu {
+	position: fixed;
+	right: 12px;
+	bottom: 25%;
+	z-index: 100;
+
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	border: none;
+
+	background-color: rgba(0, 0, 0, 0.25);
+	color: white;
+	font-size: 30px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	cursor: pointer;
+	transition: background-color 0.2s;
+
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s, visibility 0.3s;
+}
+#uzAugsu.redzama {
+    opacity: 1;
+    visibility: visible;
+}
+#uzAugsu:active {
+    background-color: rgba(0, 0, 0, 0.55);
+}
