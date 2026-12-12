@@ -29,9 +29,10 @@ const bookMark = function (stunda) {
             uzAugsuObserver = new IntersectionObserver(
                 function (entries) {
                     uzAugsuPoga.classList.toggle(
-                        "redzama",
-                        entries[0].isIntersecting
-                    );
+					"redzama",
+					entries[0].isIntersecting ||
+					entries[0].boundingClientRect.bottom <= 0
+				);
                 },
                 { threshold: 0 }
             );
