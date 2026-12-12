@@ -469,7 +469,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_9",
 						"ant" : "Marija sacīja: “Kas tas par sveicienu? Jo mana dvēsele ir satraukta, tāpēc ka es dzemdēšu Ķēniņu, kurš neskars manu jaunavību.”",
 						"lasijumstitle": "LASĪJUMS Mal 3, 20.21d (pēc Vulgātas)",
-						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā nobaroti teļi,” saka debespulku Kungs.",
+						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā no aizgalda izlaisti teļi,” saka debespulku Kungs.",
 						"atb1": "Nāc, Kungs, nekavējies.",
 						"atb2": "Atbrīvo savu tautu no tās grēkiem.",
 						"lugsimies": ""
@@ -652,7 +652,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_6",
 						"ant" : "Eņģelis Gabriels sacīja Marijai: “Esi sveicināta, žēlastības pilnā! Kungs ir ar Tevi; Tu esi svētīta starp sievietēm.”",
 						"lasijumstitle": "LASĪJUMS Is 4, 3",
-						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābsies Jeruzalemē, tiks saukts par svētu, ikviens, kas ierakstīts dzīvei Jeruzalemē.",
+						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābies Jeruzalemē, tiks saukts par svētu: ikviens, kas ierakstīts dzīvei Jeruzalemē.",
 						"atb1": "Kungs, atceries mūs, jo Tev patīk Tava tauta.",
 						"atb2": "Nāc pie mums ar savu palīdzību.",
 						"lugsimies": ""
@@ -1145,7 +1145,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_9",
 						"ant" : "Marija sacīja: “Kas tas par sveicienu? Jo mana dvēsele ir satraukta, tāpēc ka es dzemdēšu Ķēniņu, kurš neskars manu jaunavību.”",
 						"lasijumstitle": "LASĪJUMS Mal 3, 20.21d (pēc Vulgātas)",
-						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā nobaroti teļi,” saka debespulku Kungs.",
+						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā no aizgalda izlaisti teļi,” saka debespulku Kungs.",
 						"atb1": "Nāc, Kungs, nekavējies.",
 						"atb2": "Atbrīvo savu tautu no tās grēkiem.",
 						"lugsimies": ""
@@ -1328,7 +1328,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_6",
 						"ant" : "Eņģelis Gabriels sacīja Marijai: “Esi sveicināta, žēlastības pilnā! Kungs ir ar Tevi; Tu esi svētīta starp sievietēm.”",
 						"lasijumstitle": "LASĪJUMS Is 4, 3",
-						"lasijumstext": "Tad Sionā pāri palikušie un Jeruzālemē savu dzīvību paglābušie tiks nosaukti: Viņa svētie, visi, kas Jeruzālemē uz dzīvi pierakstīti.",
+						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābies Jeruzalemē, tiks saukts par svētu: ikviens, kas ierakstīts dzīvei Jeruzalemē.",
 						"atb1": "Kungs, atceries mūs, jo Tev patīk Tava tauta.",
 						"atb2": "Nāc pie mums ar savu palīdzību.",
 						"lugsimies": ""
@@ -1819,7 +1819,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_9",
 						"ant" : "Marija sacīja: “Kas tas par sveicienu? Jo mana dvēsele ir satraukta, tāpēc ka es dzemdēšu Ķēniņu, kurš neskars manu jaunavību.”",
 						"lasijumstitle": "LASĪJUMS Mal 3, 20.21d (pēc Vulgātas)",
-						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā nobaroti teļi,” saka debespulku Kungs.",
+						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā no aizgalda izlaisti teļi,” saka debespulku Kungs.",
 						"atb1": "Nāc, Kungs, nekavējies.",
 						"atb2": "Atbrīvo savu tautu no tās grēkiem.",
 						"lugsimies": ""
@@ -2316,7 +2316,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "himnaAdventsDienas6",
 						"ant" : "Eņģelis Gabriels sacīja Marijai: “Esi sveicināta, žēlastības pilnā! Kungs ir ar Tevi; Tu esi svētīta starp sievietēm.”",
 						"lasijumstitle": "LASĪJUMS Is 4, 3",
-						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābsies Jeruzalemē, tiks saukts par svētu, ikviens, kas ierakstīts dzīvei Jeruzalemē.",
+						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābies Jeruzalemē, tiks saukts par svētu: ikviens, kas ierakstīts dzīvei Jeruzalemē.",
 						"atb1": "Kungs, atceries mūs, jo Tev patīk Tava tauta.",
 						"atb2": "Nāc pie mums ar savu palīdzību.",
 						"lugsimies": ""
@@ -2741,7 +2741,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "himnaAdventsDienas9",
 						"ant" : "Marija sacīja: “Kas tas par sveicienu? Jo mana dvēsele ir satraukta, tāpēc ka es dzemdēšu Ķēniņu, kurš neskars manu jaunavību.”",
 						"lasijumstitle": "LASĪJUMS Mal 3, 20.21d (pēc Vulgātas)",
-						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā nobaroti teļi,” saka debespulku Kungs.",
+						"lasijumstext": "“Jums, kas manu Vārdu bīstaties, uzlēks taisnības saule un dziedinās ar saviem stariem; un jūs iziesiet un lēkāsiet kā no aizgalda izlaisti teļi,” saka debespulku Kungs.",
 						"atb1": "Nāc, Kungs, nekavējies.",
 						"atb2": "Atbrīvo savu tautu no tās grēkiem.",
 						"lugsimies": ""
@@ -2905,7 +2905,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"himna": "hinmaDienas_6",
 						"ant" : "Eņģelis Gabriels sacīja Marijai: “Esi sveicināta, žēlastības pilnā! Kungs ir ar Tevi; Tu esi svētīta starp sievietēm.”",
 						"lasijumstitle": "LASĪJUMS Is 4, 3",
-						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābsies Jeruzalemē, tiks saukts par svētu, ikviens, kas ierakstīts dzīvei Jeruzalemē.",
+						"lasijumstext": "Ikviens, kas būs palicis Sionā un paglābies Jeruzalemē, tiks saukts par svētu: ikviens, kas ierakstīts dzīvei Jeruzalemē.",
 						"atb1": "Kungs, atceries mūs, jo Tev patīk Tava tauta.",
 						"atb2": "Nāc pie mums ar savu palīdzību.",
 						"lugsimies": ""

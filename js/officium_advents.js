@@ -48,7 +48,7 @@ officium.advents = {
 				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
 				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
 				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim – jo, lūk, Viņš nāks un nekavēsies.",
-				"atb1": "Skatieties un paceliet savas galvas.",
+				"atb1": "Paceliet savas galvas un skatieties.",
 				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
@@ -93,7 +93,7 @@ officium.advents = {
 				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
 				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
 				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
-				"atb1": "Skatieties un paceliet savas galvas.",
+				"atb1": "Paceliet savas galvas un skatieties.",
 				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
@@ -122,26 +122,25 @@ officium.advents = {
 				"atb2": "Tava pestīšana saskaņā ar Tavu solījumu."
 			},
 			6:{ // setdiena
-				"ant1": "Vienīgi Kungs darīja lielus brīnumus, Viņa žēlsirdība pastāv mūžam!",
-				"ps1": "psalms136I",
-				"ant2": "No Ēģiptes Viņš izveda Izraēli, ar varenu roku un izstieptu delmu.",	
-				"ps2": "psalms136IIa",
-				"ant3": "Pateicieties debesu Dievam, Viņš mūs atbrīvoja no mūsu ienaidniekiem.",
-				"ps3": "psalms136IIIa",
-				"atb1": "Kungs, parādi man savus ceļus.",
-				"atb2": "Un iemāci man staigāt Tavas takas."
+				...officium.psalmodijs[2][6],
+				"ant1": "Kungs, atceries mūs, apmeklē mūs ar savu glābiņu.",
+				"ant2": "Sargieties, ka neaizmirstat Kunga, sava Dieva, derību.",
+				"ant3": "Atpestī mūs, Kungs, un pulcini mūs kopā no tautām.",
+				"ps1": "psalms106I",
+				"ps2": "psalms106II",
+				"ps3": "psalms106III",
+				"atb1": "Kungs Jēkabam pasludina savu vārdu.",
+				"atb2": "Izraēlim – savu likumus un lēmumus."
 			}
 		},
 		3:{//3/4nedēļa
 			0:{ // svētdiena
-				"ant1": "Katru dienu es cildināšu Tevi, Kungs<span class='Lieldienas'>, alleluja</span>.",
-				"ps1": "psalms145Ia",
-				"ant2": "Tava valstība, Kungs, ir valstība uz visiem mūžiem<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms145IIa",
-				"ant3": "Kungs ir uzticīgs visos savos vārdos un svēts ir visos savos darbos<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms145IIIa",
-				"atb1": "Mans dēls, klausies manus vārdus.",
-				"atb2": "Un pieliec savu ausi maniem vārdiem."
+				...officium.psalmodijs[3][0],
+				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
+				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
+				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
+				"atb1": "Paceliet savas galvas un skatieties.",
+				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
 				"ant1": "Mūsu Dievs atnāks un neklusēs<span class='Lieldienas'>, alleluja</span>.",
@@ -576,45 +575,45 @@ officium.advents = {
 		},
 		6:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "Is 29, 1-8",
+					"lasijumsNos": "Dieva tiesa pār Jeruzalemi",
+					"lasijumstext": "<p class='paragr'>Bēdas tev, Ariēla, Ariēla, pilsēta, kurā apmetās Dāvids! Lieciet gadu pie gada, lai aizrit svētki pēc svētkiem! Es apspiedīšu Ariēlu, tur celsies vaidi un gaudas, tā kļūs man par Dieva lauvu! Es apmetīšos tev visapkārt, aplenkšu tevi ar torņiem un celšu ap tevi aplenkuma vaļņus!</p><p class='paragr'>Tu tiksi pazemota un runāsi no zemes, tikko dzirdami no pīšļiem skanēs tavi vārdi. Tava balss nāks no zemes kā rēga balss, no pīšļiem atskanēs tavi čuksti. Svešinieku pulks būs kā sīki putekļi, varmāku pulks – kā vēja nestas pelavas.</p><p class='paragr'>Bet tas notiks pēkšņi – Pulku Kungs tevi piemeklēs ar pērkonu, zemestrīci un varenu dārdoņu, ar viesuli, vētru un aprijošas uguns liesmām! Kā sapnis, kā nakts redzējums būs visu to tautu pulks, kas cīnās pret Ariēlu, kas uzbrūk tās nocietinājumiem un to apspiež. Kā izsalkušais sapņo, ka ēd, bet pamostas tukšā dūšā, kā izslāpušais sapņo, ka dzer, bet pamostas noguris un joprojām izslāpis, tā būs ar visu to tautu pulku, kas cīnīsies pret Sionas kalnu!</p>",
+					"atbildesReference":"Is 54, 4; 29, 5.6.7",
+					"vers1": "Nebīsties, Jeruzaleme, jo tu nepaliksi kaunā.",
+					"resp": "Kad debespulku Kungs tevi apmeklēs.",
+					"vers2": "Un visu tautu pulks, kas karo pret tevi, būs kā sapnis nakts parādībā."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētīgā Īzaka, Stellas klostera abata, sprediķiem",
+				"lasijumaRef": "(Sermo 51: PL 194, 1862-1863.1865)" + ai('no latīņu val.'),
+				"lasijumsNos": "Par Mariju un Baznīcu",
+				"lasijumstext": "<p class='paragr'>Dieva Dēls ir pirmdzimtais daudzu brāļu vidū. Lai gan pēc savas dabas Viņš ir viendzimušais, ar savu žēlastību Viņš ir vienojis ar sevi daudzus, lai tie ar Viņu būtu viens. Jo tiem, kas Viņu uzņem, Viņš ir devis varu kļūt par Dieva bērniem.</p><p class='paragr'>Tātad, kļūdams par Cilvēka Dēlu, Viņš daudzus darīja par Dieva bērniem. Būdams vienīgais Dēls, ar savu mīlestību un spēku Viņš ir vienojis ar sevi daudzus: lai gan pēc miesīgās dzimšanas viņi ir daudzi, dievišķajā atdzimšanā viņi ar Viņu ir viens.</p><p class='paragr'>Kristus visā savā pilnībā – Galva un Miesa – ir viens un vienīgs. Debesīs Viņš ir viena Dieva vienīgais Dēls, bet virs zemes – vienas mātes vienīgais Dēls; un tomēr ir daudzi dēli un viens Dēls. Tāpat kā Galva un Miesas locekļi ir viens Dēls un daudzi dēli, tā arī Marija un Baznīca ir viena māte un daudzas mātes, viena jaunava un daudzas jaunavas.</p><p class='paragr'>Abas ir mātes, abas ir jaunavas; abas ieņem no viena un tā paša Gara bez miesīgas iekāres, abas bez grēka dzemdē bērnus Dievam Tēvam. Viena, pati būdama bez grēka, dzemdēja Miesai Galvu, otra, saņēmusi visu grēku piedošanu, dzemdēja Galvai Miesu. Abas ir Kristus mātes, tomēr neviena bez otras nevar dzemdēt Kristu visā Viņa pilnībā.</p><p class='paragr'>Tādēļ Dieva iedvesmotajos Rakstos tas, kas vispārīgi sacīts par jaunavu un māti Baznīcu, īpaši attiecināms uz Jaunavu Mariju, savukārt tas, kas īpaši sacīts par Jaunavu un Māti Mariju, pamatoti vispārīgā nozīmē attiecināms uz jaunavu un māti Baznīcu. Un, kad tiek runāts par vienu no tām, sacītais gandrīz vienlīdz attiecināms uz abām.</p><p class='paragr'>Arī katra ticīgā dvēsele savā veidā ir Dieva Vārda līgava, Kristus māte, meita un māsa, jaunava un auglīga māte. Tātad pati Dieva Gudrība, kas ir Tēva Vārds, to vispārīgi saka par Baznīcu, īpaši par Mariju un atsevišķi par katru ticīgo dvēseli.</p><p class='paragr'>Tādēļ tālāk ir sacīts: „Un es mājošu Kunga mantojumā.” Jo Kunga mantojums vispārīgā nozīmē ir Baznīca, īpašā nozīmē – Marija, bet atsevišķi – katra ticīgā dvēsele. Marijas klēpī Kristus mājoja deviņus mēnešus, Baznīcas ticībā Viņš mājos līdz pasaules beigām, bet ticīgās dvēseles atziņā un mīlestībā – uz mūžu mūžiem.</p>",
+				"atbildesReference":"Lev 26, 11-12; 2 Kor 6, 16",
+				"vers1": "Es uzsliešu savu telti jūsu vidū, un mana dvēsele no jums nenovērsīsies.",
+				"resp": "Es staigāšu jūsu vidū un Es būšu jūsu Dievs, un jūs būsiet mana tauta.",
+				"vers2": "Jūs esat dzīvā Dieva svētnīca, kā Dievs to saka."
 			}
 		}
 	},
 	3: {
 		0:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "29, 13-24",
+					"lasijumsNos": "Kunga spriedums",
+					"lasijumstext": "<p class='paragr'>Tā saka Kungs: “Tādēļ ka šī tauta man tuvojas tikai ar muti un godā mani tikai ar lūpām, bet sirds tiem tālu no manis, un bijība pret mani tiem tikai samācīts cilvēku bauslis, tādēļ, redzi, es šai tautā vēl darīšu brīnumu brīnumus, ies gudro gudrība postā, un prāts no saprātīgajiem slēpsies!”</p><p class='paragr'>Vai! tiem, kas savus nodomus slēpj no Kunga jo dziļi, tumsā to darbi, un viņi saka: “Kurš mūs ieraudzīs, kurš mūs pazīs!”</p><p class='paragr'>Jūs, visa sagrozītāji! Vai tad māls uzskatāms par tā veidotāju, vai tad darinājums par savu darinātāju saka: viņš mani nav taisījis! Vai veidotais saka par savu veidotāju: viņš nekā nesaprot!?</p><p class='paragr'>Vēl tikai mirklis – un Lebanons kļūs par auglīgu dārzu, bet auglīgu dārzu turēs par mežu! Tajā dienā kurlie dzirdēs grāmatas vārdus, no dziļas krēslas un tumsības raudzīsies aklo acis!</p><p class='paragr'>Nelaimīgie priekā piepulcēsies Kungam, un nabaga ļaudis līksmos par Israēla Svēto – varmākas būs prom, vairs nebūs izsmējēju, iznīdēti būs visi, kas dara netaisnību, kas cilvēku apgrēcina ar vārdiem, kas uzglūn vārtos tam, kas spriež tiesu, un ar niekiem novērš taisno!</p><p class='paragr'>Tādēļ Kungs, kas izpirka Ābrahāmu, tā saka Jēkaba namam: “Tagad Jēkabs vairs nebūs kaunā, nu viņa vaigs vairs nenobālēs! Kad viņš un viņa pēcnācēji ieraudzīs manu roku darbus pie sevis, tie svētīs manu vārdu, tie svētīs Jēkaba Svēto un bīsies Israēla Dieva. Tad maldu gari zināsies saprašanu un kurnētāji pieņems mācību!”</p>",
+					"atbildesReference":"Is 29, 18.19; sal. Mt 11, 4.5",
 					"vers1": "",
 					"resp": "",
 					"vers2": ""
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
+				"lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
+				"lasijumaRef": "(Sermo 293, 3: PL 38, 1328-1329)" + ai('no latīņu val.'),
+				"lasijumsNos": "Jānis ir balss, Kristus – Vārds",
+				"lasijumstext": "<p class='paragr'>Jānis ir balss, bet Kungs iesākumā bija Vārds. Jānis ir balss, kas skan noteiktu laiku, bet Kristus ir mūžīgais Vārds, kas bija iesākumā.</p><p class='paragr'>Atņem vārdam tā nozīmi – kas gan paliek no balss? Ja tajā nav jēgas, tā ir tikai tukša skaņa. Balss bez vārda sasniedz ausi, bet neceļ sirdi.</p><p class='paragr'>Apdomāsim, kā mūsu sirdī rodas izpratne. Kad pārdomāju, ko gribu sacīt, vārds jau ir manā sirdī; bet, vēlēdamies tevi uzrunāt, es meklēju veidu, kā tas, kas jau ir manā sirdī, nonāktu arī tavā sirdī.</p><p class='paragr'>Meklēdams veidu, kā vārds, kas jau ir manā sirdī, varētu sasniegt tevi un iemājot tavā sirdī, es izmantoju balsi un ar tās palīdzību tevi uzrunāju. Balss skaņa ļauj tev uztvert vārda nozīmi, un, kad tā tev ir darījusi saprotamu vārda nozīmi, pati skaņa izgaist, bet vārds, ko skaņa tev ir nodevusi, jau ir tavā sirdī, neatstājot arī manējo.</p><p class='paragr'>Vai tev nešķiet, ka pati skaņa, nodevusi tev vārdu, it kā saka: „Viņam vajag augt, bet man – mazināties.” Balss skaņa ir atskanējusi, lai izpildītu savu uzdevumu, un nu tā ir apklususi, sacīdama: „Mans prieks ir pilnīgs.” Paturēsim vārdu un nezaudēsim to, ko esam uztvēruši savā sirdī.</p><p class='paragr'>Vai vēlies pārliecināties, ka balss izgaist, bet Vārda dievišķība paliek? Kur tagad ir Jāņa kristība? Viņš kristīja un aizgāja. Bet Kristus kristība joprojām tiek sniegta. Mēs visi ticam Kristum un ceram uz pestīšanu Kristū – tieši to pasludināja balss.</p><p class='paragr'>Tā kā balsi ir grūti atšķirt no vārda, arī pats Jānis tika uzskatīts par Kristu. Balss tika uzskatīta par Vārdu, bet balss to noliedza, lai nenodarītu pāri Vārdam. „Es neesmu Kristus, neesmu Elijs, neesmu pravietis.” „Kas tad tu esi?” viņam jautāja. „Es esmu saucēja balss tuksnesī: sagatavojiet Kunga ceļu.” Saucēja balss tuksnesī ir balss, kas pārtrauc klusumu. „Sagatavojiet Kunga ceļu,” it kā viņš sacītu: es saucu, lai Viņu ievestu jūsu sirdīs, bet Viņš neienāks tajās, ja jūs nesagatavosiet Viņam ceļu.</p><p class='paragr'>Ko gan nozīmē „sagatavojiet ceļu”, ja ne – pienācīgi lūdzieties? Ko nozīmē „sagatavojiet ceļu”, ja ne – esiet pazemīgi savās domās? Mācieties pazemību no paša Jāņa. Kad viņu uzskata par Kristu, viņš noliedz, ka būtu tas, par ko viņu uzskata, un neizmanto citu maldus savai godināšanai.</p><p class='paragr'>Ja viņš būtu sacījis, ka ir Kristus, viņam viegli noticētu tie, kuri tam jau ticēja, vēl pirms viņš būtu to sacījis.</p><p class='paragr'>Taču viņš to nesacīja: viņš apzinājās, kas ir, nošķīra sevi no Kristus un pazemojās. Viņš zināja, kur rodama viņa pestīšana, apzinājās, ka ir tikai gaismeklis, un baidījās, ka lepnības vējš to varētu nodzēst.</p>",
+				"atbildesReference":"sal. Ps 50 (49), 3; 81 (80), 2; 25 (24), 7. 9",
 				"vers1": "",
 				"resp": "",
 				"vers2": ""
