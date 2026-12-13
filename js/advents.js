@@ -1303,10 +1303,10 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums3": "Tu esi mūžīgi slavēts un dzīvo un valdi pār visu, dāvā mums žēlastību priecājoties gaidīt svētlaimīgo cerību un Tavas slavas atnākšanu!",
 					"lugums4": "Mierini ar savu dievišķības balvu, mūs, kas alkstam pēc Tavas atnākšanas žēlastības."
 				},
-				"lugsimies": "Visvarenais Dievs, iededz mūsu sirdīs savas žēlastības mirdzumu un izkliedē grēka tumsu, lai, Tavam viendzimušajam Dēlam atnākot, arī mēs būtu patiesi Gaismas bērni. " + noslegums1
+				"lugsimies": "Visvarenais Dievs, liec mūsu sirdīs uzaust Tavas godības mirdzumam, padzenot no tām visu tumsu, lai Tava Viendzimušā Dēla atnākšana mūs atklātu kā gaismas bērnus. " + noslegums1
 			},
 			"dienas": {
-				"title": "Svētdienas Dienas vidus",
+				"title": "Sestdienas Dienas vidus",
 				"himna": "",
 				"ps1": "psalms119XI",
 				"ps2": "psalms61",
@@ -1343,7 +1343,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Visvarenais Dievs, iededz mūsu sirdīs savas žēlastības mirdzumu un izkliedē grēka tumsu, lai, Tavam viendzimušajam Dēlam atnākot, arī mēs būtu patiesi Gaismas bērni. " + noslegums1
+				"lugsimies": "Visvarenais Dievs, liec mūsu sirdīs uzaust Tavas godības mirdzumam, padzenot no tām visu tumsu, lai Tava Viendzimušā Dēla atnākšana mūs atklātu kā gaismas bērnus. " + noslegums1
 			},
 			"vesperes": {
 				"title": "Svētdienas I VESPERES",

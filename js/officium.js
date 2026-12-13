@@ -10565,6 +10565,18 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 					"resp": "Jo liela ir Kunga žēlsirdība pār mani.",
 					"vers2": "Redzi, no šī brīža mani svētīgu teiks visas paaudzes."
 				}
+			},
+			14:{//Sv. Jānis no Krusta, priesteris un Baznīcas doktors, piemiņas diena
+				2:{
+					"lasijumstitle": "No svētā Jāņa no Krusta, priestera, “Garīgās dziesmas”",
+					"lasijumaRef": "(Red. B, str. 36-37, Edit. E. Pacho, S. Juan de la Cruz, Obras completas, Burgos, 1982, pp. 1124-1135)" + ai(),
+					"lasijumsNos": "Kristū Jēzū apslēptā noslēpuma atpazīšana",
+					"lasijumstext": "<p class='paragr'>Lai gan svētie Baznīcas doktori ir atklājuši daudzus noslēpumus un brīnumus un dievbijīgas dvēseles tos ir iepazinušas jau šajā dzīvē, tomēr vēl daudz vairāk paliek neizteikts un pat neizprasts.</p><p class='paragr'>Tādēļ Kristū ir jārok dziļi, jo Viņš ir kā bagāta raktuve, kurā apslēpti neskaitāmi dārgumi. Lai cik dziļi cilvēks raktu, viņš nekad nesasniegs šo dārgumu robežu vai galu. Gluži pretēji – ikvienā tās dzīlē viņš atklās arvien jaunas bagātību dzīslas.</p><p class='paragr'>Tādēļ apustulis Pāvils par Kristu sacīja: “Viņā ir apslēpti visi Dieva gudrības un atziņas dārgumi.” Dvēsele nevar iekļūt šajos dārgumos un tos sasniegt, ja tā vispirms nav izgājusi cauri ciešanu biezoknim, piedzīvojot gan iekšējas, gan ārējas ciešanas, ja tā vispirms nav saņēmusi no Dieva daudzas prātā un sajūtās uztveramas žēlastības un ilgstoši vingrinājusies garīgajā dzīvē.</p><p class='paragr'>Jo tas viss ir zemākas pakāpes dāvanas, kas sagatavo dvēseli ieiešanai Kristus noslēpumu atziņas dziļumos. Šī atziņa ir visaugstākā gudrība, kādu iespējams iegūt šajā dzīvē.</p><p class='paragr'>Ak, kaut cilvēki beidzot saprastu, ka nav iespējams iekļūt Dieva bagātību un gudrības pārpilnībā, vispirms neieejot ciešanu biezoknī, neizciešot daudzveidīgas ciešanas un nerodot tajās dvēseles mierinājumu un ilgu piepildījumu!</p><p class='paragr'>Dvēsele, kas patiesi ilgojas pēc dievišķās gudrības, vispirms ilgojas ieiet dziļāk krusta ciešanās.</p><p class='paragr'>Tādēļ svētais Pāvils mudināja efeziešus nepagurt ciešanās, bet būt stipriem, iesakņotiem un nostiprinātiem mīlestībā, lai viņi kopā ar visiem svētajiem spētu aptvert, kāds ir platums un garums, augstums un dziļums, un iepazīt Kristus mīlestību, kas pārspēj ikvienu atziņu, lai viņi tiktu piepildīti ar visu Dieva pilnību.</p><p class='paragr'>Jo vārti, pa kuriem var ieiet Viņa gudrības bagātībās, ir krusts, un šie vārti ir šauri. Daudzi ilgojas pēc priekiem, kurus iespējams sasniegt, ieejot pa šiem vārtiem, bet tikai nedaudzi patiesi vēlas pa tiem ieiet.</p>",
+					"atbildesReference":"1 Kor 2, 9-10",
+					"vers1": "Ko acs nav redzējusi, ne auss ir dzirdējusi, ne cilvēka sirdī ir nācis.",
+					"resp": "Kādas lietas Dievs ir sagatavojis tiem, kas Viņu mīl.",
+					"vers2": "Bet Dievs mums to atklājis ar savu Garu."
+				}
 			}
 		}
 	}

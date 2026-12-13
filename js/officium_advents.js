@@ -143,54 +143,29 @@ officium.advents = {
 				"atb2": "Jo jūsu pestīšana tuvojas."
 			},
 			1:{ // pirmdiena
-				"ant1": "Mūsu Dievs atnāks un neklusēs<span class='Lieldienas'>, alleluja</span>.",
-				"ps1": "psalms50I",
-				"ant2": "Veltī Dievam slavas upuri<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms50II",
-				"ant3": "Es vēlos žēlsirdību, nevis kaujamo upuri, un Dieva pazīšanu – vairāk nekā dedzināmos upurus<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms50III",
-				"atb1": "Klausies, mana tauta, un es runāšu.",
-				"atb2": "Es esmu Dievs, tavs Dievs."
+				...officium.psalmodijs[3][1],
+				"atb1": "Savu žēlsirdību mums rādi, Kungs.",
+				"atb2": "Un dāvā mums savu pestīšanu!"
 			},
 			2:{ // otrdiena
-				"ant1": "Dievs pieceļas, un tie, kas Viņu ienīst, bēg no Viņa vaiga<span class='Lieldienas'>, alleluja</span>.",
-				"ps1": "psalms68I",
-				"ant2": "Mūsu Dievs ir glābējs Dievs, un Kungs ļauj izbēgt no nāves<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms68II",
-				"ant3": "Dziediet Dievam jūs, zemes valstis, dziediet slavinājumus Kungam<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms68III",
-				"atb1": "Es klausīšos, ko saka Kungs Dievs.",
-				"atb2": "Viņš sludina mieru savai tautai."
+				...officium.psalmodijs[3][2],
+				"atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
+				"atb2": "Dariet taisnas mūsu Dieva takas."
 			},
 			3:{ // trešdiena
-				"ant1": "Žēlsirdība un uzticība Tev iet pa priekšu, Kungs.",
-				"ps1": "psalms89I",
-				"ant2": "Dieva Dēls pēc miesas ir cēlies no Dāvida cilts.",	
-				"ps2": "psalms89II",
-				"ant3": "Es reiz zvērēju manam kalpam Dāvidam: viņa dzimta pastāvēs mūžam.",
-				"ps3": "psalms89III",
-				"atb1": "Tavu runu izskaidrojums apgaismo.",
-				"atb2": "Un necilajiem dod saprātu."
+				...officium.psalmodijs[3][3],
+				"atb1": "Kungs, mūsu Dievs, atgriez mūs.",
+				"atb2": "Un rādi laipnu savu vaigu, un mēs tiksim izglābti."
 			},
 			4:{ // ceturtdiena
-				"ant1": "Paskaties, Kungs un ieraugi mūsu negodu!",
-				"ps1": "psalms89IV",
-				"ant2": "Es esmu Dāvida atvase un dzimums, spožā rīta zvaigzne.",	
-				"ps2": "psalms89V",
-				"ant3": "Mūsu gadi paiet kā zāle: Tu, Dievs, esi mūžīgs.", 
-				"ps3": "psalms90",
-				"atb1": "Kungs, pie Tevis ir dzīvības avots.",
-				"atb2": "Un Tavā gaismā mēs skatīsim gaismu."
+				...officium.psalmodijs[3][4],
+				"atb1": "Tautas, klausieties Kunga vārdu!",
+				"atb2": "Un pasludiniet to līdz zemes robežām."
 			},
 			5:{ // piekdiena
-				"ant1": "Esmu piekusis kliedzot, gaidot manu Dievu.",
-				"ps1": "psalms69I",
-				"ant2": "Viņi žulti man deva kā ēdienu un manās slāpēs dzirdināja mani ar etiķi.",	
-				"ps2": "psalms69II",
-				"ant3": "Meklējiet Kungu, un jūsu dvēseles dzīvos.",
-				"ps3": "psalms69III",
-				"atb1": "Kungs mums mācīs savus ceļus.",
-				"atb2": "Un mēs staigāsim Viņa takās."
+				...officium.psalmodijs[3][5],
+				"atb1": "Kungs, lai nāk pār mani Tava žēlsirdība.",
+				"atb2": "Tava pestīšana saskaņā ar Tavu solījumu."
 			},
 			6:{ // setdiena
 				"ant1": "Lai viņi pateicas Kungam par Viņa žēlsirdību un Viņa brīnumdarbiem cilvēku bērnu labā!",
@@ -376,7 +351,7 @@ officium.advents = {
 		4:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 16, 1-5; 17, 4-8",
+					"lasijumaRef": "16, 1-5; 17, 4-8",
 					"lasijumsNos": "Siona – moābiešu patvērums. Efraima atgriešanās",
 					"lasijumstext": "<p class='paragr'>Sūtiet jērus zemes valdniekam, no Selas pa tuksnesi uz Sionas meitas kalnu! Kā putnēni lidinās no ligzdas izmesti, tādas būs Moāba meitas Arnonas braslos!</p><p class='paragr'>Dodiet padomu, palīdziet taču – liec savu ēnu kā nakti pusdienas vidū – slēp patriektos, bēguļus nenodod! Lai paliek pie tevis mani Moāba patriektie, esi tiem slēptuve no postītāja vaiga, tak jau uz galu iet apspiedējs, mitējas postītājs, šai zemē pagalam jau apspiedējs. Žēlastībā tiks celts tronis, un ar patiesību Dāvida teltī valdīs soģis, kas taisnīgi tiesā un žigls uz patiesību!</p><p class='paragr'>„Tajā dienā būs tā – izsīks Jēkaba godība, un izdils viņa miesas tauki! Tad būs itin kā pļāvējam, vācot vēl nenobriedušu labību un rokām izberžot graudus, itin kā vārpas lasot Refāiešu ielejā! Kad kratīs olīvkoku, tad atstās paliekam divas trīs olīvas pašā galotnē, četras piecas visaugstākajos zaros!” saka Kungs, Izraēļa Dievs.</p><p class='paragr'>Tajā dienā raudzīsies cilvēks uz savu Radītāju un viņa acis uz Izraēļa svētumu lūkosies! Vairs neskatīsies uz altāriem, kas paša rokām taisīti, uz to, kas paša pirkstiem darināts, nepavērsies – ne uz ašērām, ne uz saules stabiem!</p>",
 					"atbildesReference":"Jer 33, 15.16; Is 16, 5",
@@ -398,7 +373,7 @@ officium.advents = {
 		5:{
 			1:{
 				"lasijumstitle": "No pravieša Isaja grāmatas",
-				"lasijumaRef": "Is 19, 16-25",
+				"lasijumaRef": "19, 16-25",
 				"lasijumsNos": "Ēģiptiešu un asīriešu atgriešanās nākotnē",
 				"lasijumstext": "<p class='paragr'>Tajā dienā ēģiptieši būs kā sievas un trīcēs bailēs no Pulku Kunga rokas, ko Viņš pret tiem atvēzējis! Tad ēģiptieši baidīsies no Jūdas zemes – ikviens, kam Viņš liks to atcerēties, bīsies Pulku Kunga nodoma, ko Viņš par tiem lēmis.</p><p class='paragr'>Tajā dienā Ēģiptes zemē būs piecas pilsētas, kur runās Kanaānas mēlē un zvērēs Pulku Kungam, – Īrheresa būs viena no tām!</p><p class='paragr'>Tajā dienā Ēģiptes zemes vidū būs altāris Kungam un tā malā uzsliets piemiņas stabs Kungam! Tā būs zīme un liecība Pulku Kungam Ēģiptes zemē, kad brēks uz Kungu apspiedēju dēļ, un Viņš tiem sūtīs glābēju, tas ies strīdā un izglābs viņus! Kungs atklāsies ēģiptiešiem, un ēģiptieši todien pazīs Kungu, un tie kalpos ar upuriem un labības dāvanām un dos Kungam solījumus, un pildīs tos. Un Kungs sitīs Ēģipti – sitīs un dziedinās, un tie atgriezīsies pie Kunga, un Viņš tos uzklausīs un dziedēs.</p><p class='paragr'>Tajā dienā no Ēģiptes uz Asīriju ies lielceļš, un asīrieši nāks uz Ēģipti, un ēģiptieši uz Asīriju, un ēģiptieši kalpos Dievam kopā ar asīriešiem.</p><p class='paragr'>Tajā dienā Izraēlis būs trešais kopā ar Ēģipti un Asīriju par svētību zemei, ko Pulku Kungs svētījis, sacīdams: „Svētīta mana tauta Ēģipte un manu roku darbs Asīrija, un mans mantojums Izraēlis!”</p>",
 				"atbildesReference":"Is 19, 21; Lk 13, 29",
@@ -466,7 +441,7 @@ officium.advents = {
 		1:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 24, 1-18",
+					"lasijumaRef": "24, 1-18",
 					"lasijumsNos": "Kunga atklāšanās Viņa dienā",
 					"lasijumstext": "<p class='paragr'>Redzi, Kungs nopostīs zemi un izdeldēs, izšķobīs tās vaigu un izkliedēs iemītniekus! Tā būs: kā tautai – tā priesteriem, kā vergam – tā viņa kungam, kā verdzenei – tā viņas kundzei, kā pircējam – tā pārdevējam, kā aizņēmējam – tā aizdevējam, kā parādniekam – tā parāda devējam! Deldēt zeme nu izdeldēta – laupīt izlaupīta, jo Kungs šos vārdus ir sacījis!</p><p class='paragr'>Zeme sēro un vīst, kaist un tvīkst zemes virsa, nīkst visi tautas augstākie!</p><p class='paragr'>Zemi sagānījuši tie, kas tur mīt, jo bauslību pārkāpuši, pret likumiem noziegušies, lauzuši mūžīgo derību! Tādēļ zemi aprīs lāsts un vaina – tās iemītniekus! Tādēļ tie, kas uz zemes mīt, tiks izkveldēti – pāri paliks vien daži!</p><p class='paragr'>Sēro jaunvīns, nīkuļo vīns, tagad nopūšas visi, kam bija priecīga sirds.</p><p class='paragr'>Bungas stājušas rībēt, mitējies gaviļu troksnis, stīgu skaņas ir cauri! Vīnu vairs nedzer ar dziesmām, stiprais tā dzērājiem – rūgts!</p><p class='paragr'>Satriekta juku pilsēta, visas mājas aizslēgtas ciet – neviens tur vairs neiet! Ielās klaigā pēc vīna, viss prieks nu projām, zemes līksme patriekta prom! Pilsētā postaža vien palikusi un vārti sagāzti drupās! Tā notiks pašā zemes viducī un tautu starpā – kā kratot olīvkoku, kā aplasot vīnastādu!</p><p class='paragr'>Nu tie sāk līksmē celt balsis – par Kunga varenību tie no rietumiem gavilē!</p><p class='paragr'>Tādēļ austrumos godājiet Kungu un jūras salās – Kunga, Izraēļa Dieva, vārdu! No zemes pamalēm mēs dzirdējām, kā Taisnīgajam dzied slavu.</p><p class='paragr'>Bet es saku: posts, posts un bēdas man! Krāptin tik krāpjas, krāpnieki krāpdamies krāpj! Briesmas, bedre un lamatas tev, zemes iemītniece! Tad būs tā – kas bēgs, izdzirdis briesmas, tas kritīs bedrē, un, kas izkāps no bedres, to gūstīs lamatās – jo debesu logi ir vaļā un zemes pamati trīc!</p>",
 					"atbildesReference":"Is 24, 14.15; Ps 96 (95), 1",
@@ -488,7 +463,7 @@ officium.advents = {
 		2:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 24, 19 – 25, 5",
+					"lasijumaRef": "24, 19 – 25, 5",
 					"lasijumsNos": "Dieva valstība. Pateicība",
 					"lasijumstext": "<p class='paragr'>Tajā dienā zeme bruktin bruks, plaisāt saplaisās zeme, līgot līgosies zeme! Kā dzērājs grīļosies zeme, šūposies kā saslieta pajumte – to nospiedīs tās pārkāpumu nasta, tā bruks un vairs necelsies! Tā notiks tajā dienā – Kungs piemeklēs debesu pulkus augstumos un zemes ķēniņus uz zemes! Tos visus sapulcēs kopā, iemetīs bedrē, ieslodzīs cietumā – un pēc ilga laika tos piemeklēs! Kaunā nobālēs mēness, negodā nosarks saule – jo Pulku Kungs valdīs kā ķēniņš Sionas kalnā un Jeruzalemē, un savu vecajo priekšā – godībā!</p><p class='paragr'>Kungs, Tu esi mans Dievs, es slavēšu Tevi, es godāšu Tavu vārdu, jo Tu dari brīnumus! Jau no senlaikiem Tavi nodomi ir patiesi un uzticami! Tu padarīji pilsētu par gruvešiem, nocietinātu pilsētu par drupu kaudzi, svešinieku pils vairs nav pilsēta, to nekad vairs neuzcels! Par to Tevi slavē stipras tautas, un varmācīgu tautu pilsētas bīstas Tevis. Tu esi bijis kā cietoksnis nabagam, cietoksnis trūkumcietējam nelaimē, patvērums negaisā, ēna karstumā, jo varmāku dvaša ir kā negaiss pret sienu! Kā karstumu izkaltušā zemē Tu apslāpē svešinieku troksni, un, kā karstums mazinās mākoņa ēnā, tā apklust varmāku dziesma!</p>",
 					"atbildesReference":"Is 25, 1.4",
@@ -510,7 +485,7 @@ officium.advents = {
 		3:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 25, 6 – 26, 6",
+					"lasijumaRef": "25, 6 – 26, 6",
 					"lasijumsNos": "Dieva mielasts. Atpestīto dziesma",
 					"lasijumstext": "<p class='paragr'>Pulku Kungs šajā kalnā sarīkos visām tautām bagātīgu mielastu – mielastu ar izmeklētiem ēdieniem un nobriedušu, dzidru vīnu! Šajā kalnā Viņš saplēsīs apsegu, kas klājas pār visām tautām, apklāju, kas sedz visas ciltis! Uz mūžiem Viņš iznīcinās nāvi, Kungs Dievs noslaucīs asaras no visu vaigiem, visā zemē Viņš izdzēsīs savas tautas kaunu, jo Kungs ir runājis!</p><p class='paragr'>Tajā dienā sacīs: „Redzi, šis ir mūsu Dievs, uz Viņu mēs cerējām, un Viņš mūs glābj. Kungs ir Tas, uz kuru mēs cerējām, līksmosim un priecāsimies par Viņa pestīšanu! Jo Kunga roka dusēs pār šo kalnu.” Moābs tiks samīts uz vietas, kā mēslu bedrē samin salmus! Tas izpletīs savas rokas kā peldētājs peldot, bet viņa lepnība tiks pazemota līdz ar viņa roku pūliņiem. Tavus augstos nocietinājumu mūrus Viņš nogāzīs, sagraus tos līdz zemei, līdz pat putekļiem!</p><p class='paragr'>Šajā dienā Jūdas zemē dziedās šo dziesmu: „Stipra ir mūsu pilsēta, Viņš devis mums aizsardzībai mūrus un vaļņus! Atveriet vārtus, lai ienāk taisnīga tauta, kas sargā ticību! Kas ir nelokāms savā apņēmībā, to Tu sargāsi mierā, jo viņš paļaujas uz Tevi.</p><p class='paragr'>Paļaujieties uz Kungu mūžam, jo Kungs ir mūžīga klints! Viņš pazemojis tos, kas dzīvo augstumos, vareno pilsētu noliecis līdz pašai zemei, nometis pīšļos! Nu to samīdīs kājas – nabagu pēdas un trūkumcietēju soļi!”</p>",
 					"atbildesReference":"Atkl 21, 3; Is 25, 8",
@@ -532,7 +507,7 @@ officium.advents = {
 		4:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 26, 7-21",
+					"lasijumaRef": "26, 7-21",
 					"lasijumsNos": "Taisnīgo dziesma. Augšāmcelšanās apsolījums",
 					"lasijumstext": "<p class='paragr'>Taisnīgā taka ir līdzena, Tu nolīdzini taisnīgā ceļu! Arī ejot pa Tavu spriedumu ceļu, Kungs, mēs ceram uz Tevi, mūsu dvēsele ilgojas pēc Tava vārda un Tavas piemiņas. Mana dvēsele ilgojas pēc Tevis naktī, un mans gars dziļi manī Tevi meklē, jo, kad Tavi spriedumi atklājas virs zemes, pasaules iedzīvotāji mācās taisnību.</p><p class='paragr'>Kaut arī ļaundarim tiek parādīta žēlsirdība, viņš nemācās taisnību, taisnības zemē viņš rīkojas netaisnīgi un neredz Kunga varenību! Kungs, Tava roka ir pacelta, bet viņi to neredz. Lai viņi ierauga Tavu dedzību par savu tautu un paliek kaunā, lai Tavu ienaidnieku uguns aprij viņus pašus!</p><p class='paragr'>Kungs, Tu dāvāsi mums mieru, jo visus mūsu darbus Tu esi paveicis mūsu labā. Kungs, mūsu Dievs, pār mums ir valdījuši arī citi kungi, bet vienīgi Tev mēs uzticamies un pieminam Tavu vārdu! Mirušie vairs neatdzīvosies, mirušo ēnas vairs necelsies, jo Tu viņus sodīji un iznīcināji, Tu izdeldēji visu viņu piemiņu! Tu vairoji tautu, Kungs, Tu vairoji tautu un tiki pagodināts, Tu paplašināji visas zemes robežas!</p><p class='paragr'>Kungs, nelaimē viņi meklēja Tevi, viņi izlēja savas lūgšanas, kad Tu viņus pārmācīji. Kā sieviete, kurai tuvojas dzemdību laiks, lokās un kliedz sāpēs, tādi mēs bijām Tava vaiga priekšā, Kungs! Mēs ieņēmām bērnu, cietām dzemdību sāpes, bet dzemdējām vienīgi vēju. Mēs nenesām zemei pestīšanu, un pasaulē nepiedzima jauni iemītnieki!</p><p class='paragr'>Tavi mirušie atdzīvosies, mani nogalinātie augšāmcelsies! Mostieties un gavilējiet, jūs, kas mītat pīšļos, jo Tava rasa ir gaismas rasa, un zeme atkal cels gaismā savus mirušos!</p><p class='paragr'>Ej, mana tauta, ieej savās istabās un aizver aiz sevis durvis, paslēpies uz īsu brīdi, līdz pāries dusmas. Jo, redzi, Kungs nāk no sava mājokļa, lai sodītu zemes iemītniekus par viņu vainu. Tad zeme atklās uz tās izlietās asinis un vairs neslēps savus nogalinātos.</p>",
 					"atbildesReference":"sal. Is 26, 19; Dan 12, 2",
@@ -576,7 +551,7 @@ officium.advents = {
 		6:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
-					"lasijumaRef": "Is 29, 1-8",
+					"lasijumaRef": "29, 1-8",
 					"lasijumsNos": "Dieva tiesa pār Jeruzalemi",
 					"lasijumstext": "<p class='paragr'>Bēdas tev, Ariēla, Ariēla, pilsēta, kurā apmetās Dāvids! Lieciet gadu pie gada, lai aizrit svētki pēc svētkiem! Es apspiedīšu Ariēlu, tur celsies vaidi un gaudas, tā kļūs man par Dieva lauvu! Es apmetīšos tev visapkārt, aplenkšu tevi ar torņiem un celšu ap tevi aplenkuma vaļņus!</p><p class='paragr'>Tu tiksi pazemota un runāsi no zemes, tikko dzirdami no pīšļiem skanēs tavi vārdi. Tava balss nāks no zemes kā rēga balss, no pīšļiem atskanēs tavi čuksti. Svešinieku pulks būs kā sīki putekļi, varmāku pulks – kā vēja nestas pelavas.</p><p class='paragr'>Bet tas notiks pēkšņi – Pulku Kungs tevi piemeklēs ar pērkonu, zemestrīci un varenu dārdoņu, ar viesuli, vētru un aprijošas uguns liesmām! Kā sapnis, kā nakts redzējums būs visu to tautu pulks, kas cīnās pret Ariēlu, kas uzbrūk tās nocietinājumiem un to apspiež. Kā izsalkušais sapņo, ka ēd, bet pamostas tukšā dūšā, kā izslāpušais sapņo, ka dzer, bet pamostas noguris un joprojām izslāpis, tā būs ar visu to tautu pulku, kas cīnīsies pret Sionas kalnu!</p>",
 					"atbildesReference":"Is 54, 4; 29, 5.6.7",
@@ -621,24 +596,24 @@ officium.advents = {
 		},
 		1:{
 			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
+					"lasijumstitle": "No pravieša Isaja grāmatas",
+					"lasijumaRef": "30, 18-26",
+					"lasijumsNos": "Gaidāmās svētlaimes apsolījums",
+					"lasijumstext": "<p class='paragr'>Kungs gaida, lai jūs apžēlotu, tādēļ Viņš ceļas, lai būtu jums žēlsirdīgs, jo Kungs ir taisnīgas tiesas Dievs. Svētīgi visi, kas cer uz Viņu!</p><p class='paragr'>Sionas tauta, kas mājo Jeruzalemē, tev vairs nebūs jāraud! Viņš noteikti apžēlosies par tevi, kad tu sauksi pēc palīdzības. Tiklīdz Viņš tevi sadzirdēs, tūdaļ atbildēs.</p><p class='paragr'>Kungs jums dos ciešanu maizi un apspiestības ūdeni, bet tavs Skolotājs vairs neslēpsies, un tu savām acīm redzēsi savu Skolotāju. Kad tu novirzīsies pa labi vai pa kreisi, tavas ausis dzirdēs aiz muguras balsi sakām: „Šis ir ceļš, ejiet pa to!”</p><p class='paragr'>Tad tu apgānīsi savus ar sudrabu pārklātos tēlus un ar zeltu rotātos elku tēlus, tu tos aizmetīsi kā nešķīstību un sacīsi tiem: „Prom!”</p><p class='paragr'>Viņš dos lietu sēklai, ko būsi iesējis zemē, un maize no zemes augļiem būs bagātīga un sātīga. Tajā dienā tavi ganāmpulki ganīsies plašās ganībās. Vērši un ēzeļi, kas apstrādā zemi, ēdīs barības maisījumu, kas vētīts ar liekšķeri un vētījamo dakšu.</p><p class='paragr'>Uz katra augsta kalna un katra pakalna plūdīs ūdens straumes lielās kaujas dienā, kad sagāzīsies torņi.</p><p class='paragr'>Mēness gaisma būs kā saules gaisma, bet saules gaisma būs septiņreiz spožāka, kā septiņu dienu gaisma, dienā, kad Kungs pārsies savas tautas brūces un dziedēs ievainojumus, ko pats tai bija nodarījis.</p>",
+					"atbildesReference":"sal. Is 30, 26. 18; Ps 28 (27), 14",
+					"vers1": "Tajā dienā Kungs pārsies savas tautas brūces, un tiesas Dievs dziedēs tai cirtienus, ko bija sitis.",
+					"resp": "Svētīgi visi, kas gaida Viņu.",
+					"vers2": "Gaidi uz Kungu un esi drosmīgs, esi stiprs savā sirdī un paļaujies uz Kungu."
 				},
 			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No Vilhelma, svētā Teodorika klostera abata, traktāta „Par Dieva kontemplāciju”",
+				"lasijumaRef": "(Nn. 9-11: SCh 61, 90-96)" + ai(),
+				"lasijumsNos": "Viņš pirmais mūs iemīlēja",
+				"lasijumstext": "<p class='paragr'>Patiesi, Tu vienīgais esi Kungs. Tava valdīšana pār mums nozīmē mūsu pestīšanu, un mūsu kalpošana Tev nav nekas cits kā Tevis dāvātās pestīšanas saņemšana.</p><p class='paragr'>Kāda gan ir Tava pestīšana, ak, Kungs, no kura nāk pestīšana un kura svētība ir pār Tavu tautu, ja ne tas, ka no Tevis saņemam dāvanu mīlēt Tevi un būt Tevis mīlētiem?</p><p class='paragr'>Tādēļ, Kungs, Tu vēlējies, lai Tavas labās rokas Dēls, Cilvēks, kuru Tu sev esi stiprinājis, tiktu saukts par Jēzu, tas ir, Pestītāju, jo Viņš atpestīs savu tautu no tās grēkiem, un nav neviena cita, kurā būtu pestīšana. Viņš mums mācīja mīlēt Viņu pašu, pirmais mūs mīlēdams līdz pat krusta nāvei. Ar savu mīlestību Viņš modināja mūsos mīlestību pret Viņu, kas pirmais mūs mīlēja līdz galam.</p><p class='paragr'>Patiesi, tā tas ir: Tu pirmais mūs mīlēji, lai mēs Tevi mīlētu. Ne tādēļ, ka Tev būtu vajadzīga mūsu mīlestība, bet tādēļ, ka mēs nevarētu būt tādi, kādiem Tu mūs esi radījis, ja Tevi nemīlētu.</p><p class='paragr'>Tādēļ daudzkārt un dažādos veidos senāk runājis uz tēviem caur praviešiem, šajās pēdējās dienās Tu esi runājis uz mums caur Dēlu, caur savu Vārdu, ar kuru tika radītas debesis un ar kura mutes dvašu – viss to pulks.</p><p class='paragr'>Runādams uz mums caur savu Dēlu, Tu atklāji, cik ļoti un kādā veidā esi mūs mīlējis. Tu nesaudzēji savu Dēlu, bet atdevi Viņu par mums visiem. Arī Viņš mūs mīlēja un atdeva pats sevi par mums. Kungs, tas ir Tavs Vārds mums, Tavs visvarenais Vārds, kas laikā, kad visu apņēma dziļš klusums, proti, dziļi maldi, nāca no ķēnišķīgā troņa kā nelokāms maldu uzvarētājs un lēnprātīgs mīlestības vēstnesis.</p><p class='paragr'>Viss, ko Viņš darīja un sacīja virs zemes, līdz pat apvainojumiem, apspļaudīšanai un sitieniem, līdz pat krustam un kapam, nebija nekas cits kā Tava runāšana uz mums caur Dēlu, ar savu mīlestību rosinot un modinot mūsos mīlestību pret Tevi.</p><p class='paragr'>Jo Tu, Dievs, dvēseļu Radītāj, zināji, ka cilvēku dvēselēs šo mīlestību nevar uzspiest, bet tā ir jāmodina. Turklāt, kur ir piespiešana, tur nav brīvības, un, kur nav brīvības, tur nav arī taisnības.</p><p class='paragr'>Tādēļ Tu vēlējies, lai mēs Tevi mīlētu, jo mēs nevarētu taisnīgi tikt pestīti, ja Tevi nemīlētu, nedz arī spētu Tevi mīlēt, ja šī mīlestība nenāktu no Tevis. Tādēļ, Kungs, kā saka Tavas mīlestības apustulis un kā arī mēs jau sacījām, Tu pirmais mūs iemīlēji un pirmais mīli visus, kas Tevi mīl.</p><p class='paragr'>Bet mēs Tevi mīlam ar mīlestību, ko Tu pats esi ielicis mūsos. Tava mīlestība ir Tava labestība, Tu, vislabais un augstākais Labums, – Svētais Gars, kas iziet no Tēva un Dēla. Jau no radīšanas sākuma Viņš lidinās pār ūdeņiem, proti, pār cilvēku svārstīgajiem prātiem, dāvādams sevi visiem un visus pievilkdams pie sevis. Ar savu iedvesmu un dvašu, novēršot kaitīgo un gādājot par derīgo, Viņš vieno Dievu ar mums un mūs ar Dievu.</p>",
+				"atbildesReference":"Is 54, 10.13; 48, 17",
+				"vers1": "Mana žēlsirdība neatkāpsies no tevis, un mana miera derība netiks lauzta.",
+				"resp": "Visi tavi bērni būs Kunga mācekļi, un liels būs tavu bērnu miers.",
+				"vers2": "Es esmu Kungs, tavs Dievs, kurš māca tev to, kas derīgs, un vada tevi pa ceļu, pa kuru tev jāiet."
 			}
 		},
 		2:{
@@ -729,7 +704,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		6:{
+		6:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -775,7 +750,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		1:{
+		1:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -797,7 +772,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		2:{
+		2:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -819,7 +794,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		3:{
+		3:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -841,7 +816,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		4:{
+		4:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -863,7 +838,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		5:{
+		5:{//vairs nevar būt
 				1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -885,7 +860,7 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		6:{
+		6:{//vairs nevar būt
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
