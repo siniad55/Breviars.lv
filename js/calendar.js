@@ -1471,7 +1471,10 @@ console.log("LS svētku teksti:", mm, dd);
 		if (liturgiskaislaiks == 'advents') {
 			const src = (psalmodijs == 'festum')
 				? officium.festum[mm][dd]
-				: officium.advents.psalmodijs[psn0][nd];
+				: (velaisAdvents && nd == 0)
+					? officium.psalmodijs[psn0][nd]
+					: officium.advents.psalmodijs[psn0][nd];
+		
 			for (let i = 1; i <= 3; i++) {
 				document.querySelector('#psalms' + i).innerHTML =  window[src['ps' + i]];
 				const ants = document.querySelectorAll('#ant' + i);
