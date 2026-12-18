@@ -959,7 +959,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Dievs, kas pasaules Pestītāju esi sludinājis visās zemes malās, ļauj mums priecīgi sagaidīt Viņa godības pilno atnākšanu. <span id='gara'>Kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valda mūžu mūžos.</span>"
+				"lugsimies": "Dievs, Tu pasaules Pestītāju esi sludinājis visās zemes malās, ļauj mums priecīgi sagaidīt Viņa godības pilno atnākšanu. <span id='gara'>Kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valda mūžu mūžos.</span>"
 			},
 			"vesperes": {
 				"title": "Otrdienas VESPERES",
@@ -986,7 +986,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"lugums4": "Kaut mēs priecātos kopā ar Tevi godībā, ko šeit piedzīvojam skaidrā ticības apziņā.",
 				"lugums5": "Slacini ar savas līdzjūtības rasu visu aizgājēju dvēseles."
 				},
-				"lugsimies": "Dievs, kas pasaules Pestītāju esi sludinājis visās zemes malās, ļauj mums priecīgi sagaidīt Viņa godības pilno atnākšanu. <span id='gara'>Kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valda mūžu mūžos.</span>"
+				"lugsimies": "Dievs, Tu pasaules Pestītāju esi sludinājis visās zemes malās, ļauj mums priecīgi sagaidīt Viņa godības pilno atnākšanu. <span id='gara'>Kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valda mūžu mūžos.</span>"
 			}
 		},
 		3: {
@@ -1055,7 +1055,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Visvarenais Dievs, kas mums pavēli gatavot ceļu Kristum Kungam un iepriecini mūs ar Viņa klātbūtni, dziedini, lūdzam, visus mūsu dvēseles vājumus. " + noslegums1
+				"lugsimies": "Visvarenais Dievs, Tu mums pavēli gatavot ceļu Kristum Kungam un iepriecini mūs ar Viņa klātbūtni, dziedini, lūdzam, visus mūsu dvēseles vājumus. " + noslegums1
 			},
 			"vesperes": {
 				"title": "Trešdienas VESPERES",
@@ -1594,7 +1594,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums3": "Nolīdzini mūsu lepnības kalnus, un paaugstini mūsu nespēka ielejas.",
 					"lugums4": "Noārdi ienaida mūrus, kas sašķeļ tautas, dāvā visiem savstarpēju piedošanu un sapratni.",
 				},
-				"lugsimies": "Dievs, kas esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
+				"lugsimies": "Dievs, Tu esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
 			},
 			"dienas": {
 				"title": "Otrdienas Dienas vidus",
@@ -1634,7 +1634,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Dievs, kas esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
+				"lugsimies": "Dievs, Tu esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
 			},
 			"vesperes": {
 				"title": "Otrdienas VESPERES",
@@ -1660,7 +1660,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 					"lugums3": "Nabago Tēvs un nelaimīgo mierinātāj, dod brīvību važās ieslēgtajiem un prieku grūtsirdīgajiem.",
 					"lugums4": "Tu ienīsti nāvi, bet mīli dzīvību, atbrīvo no mūžīgās nāves mūs un visus mirušos."
 				},
-				"lugsimies": "Dievs, kas esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
+				"lugsimies": "Dievs, Tu esi mūs darījis par jaunu radību Jēzū Kristū, uzlūko savas žēlsirdības darbu un ar Pestītāja atnākšanu šķīstī mūs no vecajām grēku vainām. " + noslegums1
 			}
 		},
 		3: {

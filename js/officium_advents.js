@@ -909,51 +909,51 @@ officium.advents = {
         }
     },
     18: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Paceliet savas galvas un skatieties.",
+        "atb2": "Jo jūsu pestīšana tuvojas.",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "Is 46, 1-13",
+            "lasijumsNos": "Kungs pretstatā Babilonas elkiem",
+            "lasijumstext": "<p class='paragr'>Bēls ir kritis, Nebo ir saļimis! Viņu tēli ir uzkrauti zvēriem un lopiem, jūsu elku tēli kļuvuši par nastu nogurušajiem dzīvniekiem.</p><p class='paragr'>Tie visi saļimuši un krituši, tie nespēj glābt savu nastu un paši dosies gūstā.</p><p class='paragr'>Klausieties Mani, Jēkaba nams un visi, kas vēl atlikuši no Izraēļa nama, jūs, kurus Es nesu jau no mātes klēpja un auklēju kopš dzimšanas!</p><p class='paragr'>Līdz pat jūsu vecumam Es palikšu tas pats, un līdz pat jūsu sirmumam Es jūs nesīšu. Es jūs radīju un Es jūs nesīšu, Es jūs nesīšu un izglābšu.</p><p class='paragr'>Kam jūs Mani pielīdzināsiet, ar ko salīdzināsiet un samērosiet, lai mēs būtu līdzīgi?</p><p class='paragr'>Ir ļaudis, kas izber zeltu no maisiņa un sver sudrabu svaros, nolīgst zeltkali, lai tas izgatavotu dievu, un tad krīt ceļos un pielūdz to.</p><p class='paragr'>Viņi ceļ to uz pleciem, nes un novieto tam paredzētajā vietā. Tur tas stāv un no savas vietas nekustas. Pat ja kāds to piesauc, tas neatbild un nespēj viņu izglābt no nelaimes.</p><p class='paragr'>Atcerieties to un kaunieties! Ņemiet to pie sirds, jūs, nepaklausīgie!</p><p class='paragr'>Atcerieties, kas noticis jau senlaikos, jo Es esmu Dievs, un nav cita Dieva, un neviens nav Man līdzīgs.</p><p class='paragr'>Jau no iesākuma Es pasludinu, kas notiks beigās, un kopš senlaikiem vēstīju par to, kas vēl nav noticis, sacīdams: „Mans nodoms piepildīsies, un visu, ko vēlos, Es izdarīšu.”</p><p class='paragr'>Es aicinu no austrumiem plēsīgu putnu un no tālas zemes vīru, kas īstenos manu nodomu. Es to esmu sacījis un likšu tam notikt, Es to esmu nolēmis un to izdarīšu.</p><p class='paragr'>Klausieties Mani, jūs, cietsirdīgie, kas esat tālu no taisnības!</p><p class='paragr'>Es esmu tuvinājis savu taisnību, tā vairs nav tālu, un mana pestīšana nekavēsies. Es dāvāšu Sionai pestīšanu un Izraēlim savu godību.</p>",
+            "atbildesReference": "Is 46, 12.13",
+            "vers1": "Uzklausiet mani, jūs, stūrgalvīgie, kas esat tālu no taisnības!",
+            "resp": "Es dāvāšu Sionai pestīšanu un Izraēlim savu godību.",
+            "vers2": "Es likšu, lai mana taisnība tuvojas, tā nav tālu, un mana glābšana nevilcināsies."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No vēstules Diognetam",
+            "lasijumaRef": "(Cap. 8, 5 – 9, 6: Funk 1, 325-327)" + ai('no latīņu val.'),
+            "lasijumsNos": "Dievs atklāja savu mīlestību caur Dēlu",
+            "lasijumstext": "<p class='paragr'>Neviens cilvēks nebija ne redzējis Dievu, ne darījis Viņu zināmu, bet Viņš pats sevi atklāja. Viņš sevi atklāja caur ticību, kurai vienīgajai ir dots redzēt Dievu. Jo Dievs, visa Kungs un Radītājs, kas visu radījis un ikvienu lietu sakārtojis tai atbilstošā kārtībā, ne vien mīlēja cilvēkus, bet bija arī pacietīgs. Viņš vienmēr tāds ir bijis, ir un būs – labvēlīgs un labs, brīvs no dusmām un patiess, un vienīgi Viņš ir labs. Iecerējis savā prātā kaut ko lielu un neizsakāmu, Viņš tajā dalījās vienīgi ar savu Dēlu.</p><p class='paragr'>Kamēr Viņš savu gudro nodomu glabāja noslēpumā, šķita, ka Viņš mūs atstājis novārtā un par mums nerūpējas. Bet, kad Viņš caur savu mīļoto Dēlu atklāja un darīja zināmu to, kas jau no iesākuma bija sagatavots, Viņš mums reizē dāvāja visu – iespēju baudīt Viņa labdarību, Viņu redzēt un iepazīt. Kurš gan no mums jebkad būtu to gaidījis?</p><p class='paragr'>Tātad, visu jau iepriekš nolēmis kopā ar savu Dēlu, Viņš agrāk ļāva mums pēc pašu gribas ļauties nesakārtotām tieksmēm, baudām un iekārēm, kas mūs noveda no pareizā ceļa. Ne tādēļ, ka Viņš jebkādā veidā priecātos par mūsu grēkiem, bet gan tādēļ, ka Viņš tos pacieta. Viņš neatzina par labu tā laika netaisnību, bet gatavoja tagadējo taisnības laiku, lai pēc tam, kad mūsu pašu darbi bija pierādījuši, ka neesam dzīvības cienīgi, Dievs savā labvēlībā darītu mūs tās cienīgus. Un, kad bijām parādījuši, ka paši saviem spēkiem nespējam ieiet Dieva valstībā, Viņš savā spēkā mums dāvāja šo iespēju.</p><p class='paragr'>Kad mūsu netaisnība bija sasniegusi savu pilno mēru un kļuva pilnīgi skaidrs, ka tās alga būs sods un nāve, pienāca laiks, ko Dievs bija noteicis savas labvēlības un varenības atklāšanai (ak, cik neizmērojama ir Dieva labvēlība pret cilvēkiem un Viņa mīlestība!). Viņš mūs neienīda, neatstūma un neatriebās mums, bet pacietīgi mūs panesa un pacieta, savā žēlsirdībā pats uzņēmās mūsu grēkus un atdeva savu Dēlu par mūsu izpirkšanas maksu – Svēto par netaisnīgajiem, no ļaunuma brīvo par ļaunajiem, Taisnīgo par netaisnīgajiem, neiznīcīgo par iznīcīgajiem, nemirstīgo par mirstīgajiem. Kas gan cits varēja apsegt mūsu grēkus, ja ne Viņa taisnība? Kurā gan citā mēs, netaisnīgie un bezdievīgie, varējām tikt attaisnoti, ja ne vienīgi Dieva Dēlā?</p><p class='paragr'>Ak, saldā apmaiņa! Ak, neizdibināmais Dieva nodoms! Ak, negaidītās žēlastības dāvanas! Daudzu netaisnība tiek apslēpta vienā Taisnīgajā, bet viena Taisnīgā taisnība attaisno daudzus netaisnīgos!</p>",
+            "atbildesReference": "Apd 4, 12; Is 9, 6",
+            "vers1": "Nevienā citā nav pestīšanas.",
+            "resp": "Jo cilvēkiem zem debesīm nav dots neviens cits vārds, caur kuru mēs varētu kļūt pestīti.",
+            "vers2": "Viņš tiks saukts vārdā: “Brīnišķais Padomdevējs, Varenais Dievs, Mūžības Tēvs, Miera Valdnieks.”"
         }
     },
 	19: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Savu žēlsirdību mums rādi, Kungs.",
+        "atb2": "Un dāvā mums savu pestīšanu!",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "47, 1.3b-15",
+            "lasijumsNos": "Raudu dziesma par Babilonu",
+            "lasijumstext": "<p class='paragr'>Zemē, pīšļos sēdi, jaunava, Bābeles meita, sēdi zemē, ne tronī, kaldiešu meita! Tevi vairs nesauks par mīļo un maigo!</p><p class='paragr'>Es nu atriebšos un cilvēka netaupīšu! Mūsu Izpircējs, Pulku Kungs ir viņa vārds, Israēla Svētais!</p><p class='paragr'>“Mīti klusumā un dzīvo tumsā, kaldiešu meita, tevi vairs nesauks par valstību kundzi!</p><p class='paragr'>Es noskaitos uz savu tautu, es sagānīju savu mantojumu – es to atdevu tavās rokās, bet tu tiem žēlsirdību neizrādīji: pat vecam tu uzkrāvi savu smago jūgu! Tu sacīji: uz mūžiem es būšu kundze, uz visiem laikiem! – Tas tev vis prātā nebija – savu galu tu neapdomāji!</p><p class='paragr'>Nu klausies, baudkārā, kas drošībā mīti, kas savā prātā domā: es tik un nevienas citas, es atraitnēs nesēdēšu, es bezbērne nebūšu!</p><p class='paragr'>Nu abas lietas tev tiks vienā dienā – tu būsi bezbērne un atraitne! Tās nāks pār tevi, kaut tev daudz burvestību, kaut tava vārdošana ir stipra!</p><p class='paragr'>Paļaudamās uz savu ļaunumu, tu saki: neviens mani neredz! – Bet tava gudrība un zināšana tevi pievīlušas, kaut savā sirdī teici: es tik, un nevienas citas! –</p><p class='paragr'>Pār tevi nāks ļaunums, pret to tu vārdus nezini, tev uzkritīs nelaime, to novērst tu nevarēsi – piepeši pār tevi nāks posts, ko tu pat nenojaut!</p><p class='paragr'>Ņemies ar savu vārdošanu un daudzajām burvestībām, ar kurām jau kopš jaunības esi ņēmusies, varbūt tev paveiksies, varbūt vēl kādu iebaidīsi!</p><p class='paragr'>Tevi nogurdinājuši daudzie padomnieki, lai tad nāk un glābj tevi debesu vērotāji, tie, kas lūkojas zvaigznēs, tie, kas ik mēnesi izzina, kam jānāk pār tevi!</p><p class='paragr'>Re, tie ir kā salmi, ko uguns aizdegusi, tie nevar glābt paši sevi no liesmu mutes – nav ogļu, kur sildīties, nav uguns, pie kā pasēdēt! Tādi pret tevi būs tie, ar ko tu noņēmies, kas ar tevi jau kopš jaunības pinušies – katrs uz savu pusi tie klīst, nav, kas tevi glābj!”</p>",
+            "atbildesReference": "Is 49, 13; 47, 4",
+            "vers1": "Gavilējiet, debesis, un priecājies, zeme, skaniet gavilēs, kalni!",
+            "resp": "Jo Kungs ir apžēlojies par saviem nabagiem.",
+            "vers2": "Mūsu Izpircējs, Viņa vārds ir debespulku Kungs, Izraēļa Svētais."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No svētā Ireneja, bīskapa, traktāta „Pret herēzijām”",
+            "lasijumaRef": "(Lib. 3, 20, 2-3: SCh 34, 342-344)" + ai('no latīņu val.'),
+            "lasijumsNos": "Pestīšanas Iemiesošanās plāns",
+            "lasijumstext": "<p class='paragr'>Dievs ir cilvēka godība, savukārt cilvēks ir Dieva darbības, visas Viņa gudrības un spēka mājvieta.</p><p class='paragr'>Tāpat kā ārsta prasme atklājas slimniekos, tā arī Dievs atklājas cilvēkos. Tādēļ arī Pāvils saka: „Dievs visus ieslēdza neticībā, lai par visiem apžēlotos.” To viņš saka par cilvēku, kurš bija nepaklausīgs Dievam un zaudēja nemirstību, bet pēc tam saņēma žēlsirdību, caur Dieva Dēlu kļūdams par Dieva bērnu.</p><p class='paragr'>Ja cilvēks bez augstprātības un lielīšanās atzīst radīto lietu un to Radītāja patieso godību – visvarenā Dieva godību, kurš visam devis esamību –, un paliek mīlestībā pret Viņu, paklausībā un pateicībā, tad viņš saņems no Viņa vēl lielāku godību un, arvien pilnveidojoties, kļūs līdzīgs Tam, kurš par viņu nomira.</p><p class='paragr'>Jo arī Kristus pats nāca „grēcīgās miesas līdzībā”, lai notiesātu grēku un izdzītu to no miesas kā jau notiesātu, bet cilvēku mudinātu kļūt Viņam līdzīgu, darot viņu par Dieva atdarinātāju, ievadot viņu Tēva noteiktajā kārtībā, lai viņš varētu redzēt Dievu, un dāvājot viņam spēju uzņemt Tēvu. Dieva Vārds iemājoja cilvēkā un kļuva par Cilvēka Dēlu, lai saskaņā ar Tēva gribu pieradinātu cilvēku uzņemt Dievu un Dievu – mājot cilvēkā.</p><p class='paragr'>Tādēļ pats Kungs deva mūsu pestīšanas zīmi – no Jaunavas dzimušo Emanuēlu, jo pats Kungs bija Tas, kurš viņus glāba, tā kā viņi paši nespēja sevi izglābt. Tāpēc arī Pāvils, runādams par cilvēka nespēku, saka: „Es zinu, ka manā miesā nemājo labais,” norādīdams, ka mūsu pestīšanas labums nāk nevis no mums pašiem, bet no Dieva. Un vēl viņš saka: „Es, nelaimīgais cilvēks! Kas mani atbrīvos no šīs nāvei pakļautās miesas?” Pēc tam viņš norāda, no kurienes nāk atbrīvošana – no mūsu Kunga Jēzus Kristus žēlastības.</p><p class='paragr'>To pašu saka arī Isajs: „Stipriniet gurdenās rokas un vājos ceļus, iedrošiniet mazdūšīgos: esiet stipri, nebīstieties! Lūk, mūsu Dievs! Viņš spriedīs tiesu un atmaksās, Viņš pats nāks un mūs izglābs.” Jo pestīšanu mēs iegūstam nevis paši saviem spēkiem, bet ar Dieva palīdzību.</p>",
+            "atbildesReference": "sal. Jer 31, 10; 4, 5",
+            "vers1": "Klausieties Kunga vārdu, tautas, un sludiniet to līdz zemes malām!",
+            "resp": "Un tālajām salām sakiet: “Mūsu Glabējs nāk!”",
+            "vers2": "Pasludiniet un dariet to zināmu, stāstiet un skaļi sauciet!"
         }
     },
 	20: {
