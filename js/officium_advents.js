@@ -180,14 +180,12 @@ officium.advents = {
 		},
 		4:{//4/4nedēļa
 			0:{ // svētdiena
-				"ant1": "Kas uzkāps Kunga kalnā un kas stāvēs Viņa svētajā vietā?",
-				"ps1": "psalms24",
-				"ant2": "Tautas, slavējiet mūsu Dievu, Viņš mūsu dvēselei dāvāja dzīvību<span class='Lieldienas'>, alleluja</span>.",	
-				"ps2": "psalms66I",
-				"ant3": "Klausieties visi, kas bīstaties Dieva, ko Viņš ir veicis manas dvēseles labā<span class='Lieldienas'>, alleluja</span>.",
-				"ps3": "psalms66II",
-				"atb1": "Dieva vārds ir dzīvs un iedarbīgs.",
-				"atb2": "Un asāks par katru divasmeņu zobenu."
+				...officium.psalmodijs[4][0],
+				"ant1": "Lūk, nāks Visaugstais Karalis ar lielu spēku glābt tautas, alleluja.",
+				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
+				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
+				"atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
+				"atb2": "Dariet taisnas mūsu Dieva takas!."
 			},
 			1:{ // pirmdiena
 				"ant1": "Cik labs ir Izraēļa Dievs pret tiem, kam sirds ir skaidra!",
@@ -705,182 +703,6 @@ officium.advents = {
 			}
 		},
 		6:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		}
-	},
-	4: {
-		0:{
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		1:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		2:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		3:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		4:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		5:{//vairs nevar būt
-				1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
-		},
-		6:{//vairs nevar būt
-			1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
-			2:{
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference":"",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
-			}
 		}
 	},
 	"advents": {// sākot ar 17.decembri
@@ -957,28 +779,28 @@ officium.advents = {
         }
     },
 	20: {
-        "atb1": "",
-        "atb2": "",
-        1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
-        },
-        2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
-        }
+        "atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
+		"atb2": "Dariet taisnas mūsu Dieva takas!"
+        1:{
+			"lasijumstitle": "No pravieša Isaja grāmatas",
+			"lasijumaRef": "48, 1-11",
+			"lasijumsNos": "Vienīgi Dievs ir Kungs pār nākotni",
+			"lasijumstext": "<p class='paragr'>Klausieties šo, Jēkaba nams, kas saukti Israēla vārdā, kas no Jūdas ūdeņiem nākuši, kas zvēr Kunga vārdā un piesauc Israēla Dievu – ne ar patiesību un ne ar taisnību!</p><p class='paragr'>Jo tie sevi dēvē svētās pilsētas vārdā un balstās uz Israēla Dievu – Pulku Kungs ir viņa vārds!</p><p class='paragr'>“Jau kopš senatnes es to esmu teicis, no manas mutes tas nācis, es esmu to daudzinājis – piepeši es darīju to, un tas notika!</p><p class='paragr'>Tā kā jau zināju, ka esi tiepīgs, ka tev kakls kā dzelzs dzīsla un piere no vara, es jau kopš senatnes tev stāstīju, jau iepriekš liku, lai pasaka tev, ka tu neteiktu: mans elks to paveica, mans tēls un mans lējums to pavēlēja! –</p><p class='paragr'>Tu dzirdēji, vēroji šo visu, bet nu negribi to atzīt?! – Tagad es tev pasludinu ko jaunu, apslēptas lietas, ko tu nezināji!</p><p class='paragr'>Nupat tas darīts, neba sen, gandrīz vai šodien – bet jūs to nebijāt dzirdējuši un nevarat sacīt: re, es jau to zināju! –</p><p class='paragr'>Ne tu dzirdēji, ne tu zināji, jau sen tavas ausis ir ciet, es zinu – krāptin tu krāpies, kopš klēpja jau noziedzies – tā saka par tevi!</p><p class='paragr'>Sava vārda dēļ es gausinu dusmas, savas slavas dēļ es ciešos ar tevi, lai man nav tevi jāiznīdē!</p><p class='paragr'>Redzi, es šķīstīju tevi, bet ne kā sudrabu, es tevi kausēdams pārbaudīju ciešanu krāsnī! Pats sevis, pats sevis dēļ es to darīju, jo kādēļ man sagānīties, – savu godu es citam nedošu!</p>",
+			"atbildesReference":"Is 48, 10.11; 54, 8",
+			"vers1": "Es tevi pārbaudīju ciešanu krāsnī. Pats sevis, pats sevis dēļ Es to darīju, lai netiktu zaimots:",
+			"resp": "Un savu godību Es citam nedošu.",
+			"vers2": "Dusmu mirklī uz īsu brīdi Es apslēpu no tevis savu vaigu, bet mūžīgā žēlsirdībā Es apžēlojos par tevi."
+		},
+		2:{
+			"lasijumstitle": "No svētā Bernarda, abata, homīlijām Jaunavas Mātes godam",
+			"lasijumaRef": "(Hom. 4, 8-9: Opera omnia, Edit. Cisterc. 4 [1996], 53-54)" + ai('no latīņu val.'),
+			"lasijumsNos": "Visa pasaule gaida Marijas atbildi",
+			"lasijumstext": "<p class='paragr'>Tu esi dzirdējusi, Jaunava, ka ieņemsi un dzemdēsi Dēlu; Tu esi dzirdējusi, ka tas notiks ne no vīrieša, bet no Svētā Gara. Eņģelis gaida atbildi, jo viņam ir laiks atgriezties pie Dieva, kas viņu sūtījis. Arī mēs, ak, Valdniece, gaidām tavu žēlsirdības vārdu, jo mūs smagi nomāc pazudināšanas spriedums.</p><p class='paragr'>Un, lūk, Tev tiek piedāvāta mūsu pestīšanas maksa. Mēs tūlīt tiksim atbrīvoti, ja Tu piekritīsi. Mūžīgajā Dieva Vārdā mēs visi esam radīti, un, lūk, mēs mirstam. Tava īsā atbilde mūs atjaunos, lai mēs atkal tiktu atgriezti dzīvībā.</p><p class='paragr'>To no Tevis, ak, mīlošā Jaunava, asarās lūdz Ādams ar saviem nelaimīgajiem pēcnācējiem, kas izraidīti no paradīzes. To lūdz Abrahams, to lūdz Dāvids. To dedzīgi lūdz arī pārējie svētie tēvi, tavi senči, kuri paši mīt nāves ēnas zemē. To gaida visa pasaule, nometusies ceļos tavā priekšā.</p><p class='paragr'>Un ne bez pamata, jo no Tava vārda ir atkarīgs nelaimīgo mierinājums, gūstekņu atpirkšana, notiesāto atbrīvošana un, visbeidzot, visu Ādama bērnu, visas Tavas cilts pestīšana.</p><p class='paragr'>Steidzies atbildēt, Jaunava! Nekavējoties atbildi eņģelim vai, pareizāk sakot, ar eņģeļa starpniecību pašam Kungam. Atbildi ar vārdu un uzņem Vārdu; izrunā savu vārdu un ieņem dievišķo Vārdu; izsaki gaistošu vārdu un apskauj mūžīgo Vārdu.</p><p class='paragr'>Kāpēc Tu vilcinies? Kāpēc Tu baidies? Tici, apliecini un uzņem! Lai pazemība kļūst drosmīga un kautrība rod paļāvību. Tagad jaunavīgā vienkāršība nekādā ziņā nedrīkst aizmirst apdomību. Vienīgi šajā lietā, apdomīgā Jaunava, nebaidies būt pārdroša, jo, lai gan kautrība klusumā ir tīkama, tagad vēl nepieciešamāk ir izteikt dievbijības pilnu vārdu.</p><p class='paragr'>Atver, svētīgā Jaunava, savu sirdi ticībai, savas lūpas ticības apliecinājumam un savu klēpi Radītājam. Lūk, Tas, pēc kura ilgojas visas tautas, stāv ārā un klauvē pie durvīm. Ak, ja nu Tavas vilcināšanās dēļ Viņš paietu garām un Tev atkal ar sāpēm nāktos meklēt To, kuru mīl Tava dvēsele! Celies, steidzies, atver! Celies ticībā, steidzies dedzīgā dievbijībā, atver ar ticības apliecinājumu. Un viņa saka: „Lūk, es esmu Kunga kalpone, lai man notiek pēc tava vārda.”</p>",
+			"atbildesReference":"sal. Lk 1, 31.42",
+			"vers1": "Jaunava Marija, pieņem vārdu, ko Kungs Tev sūtījis caur eņģeli: Tu ieņemsi un dzemdēsi Dievu, kas ir reizē arī cilvēks.",
+			"resp": "Lai Tu tiktu saukta svētīta starp visām sievietēm.",
+			"vers2": "Tu tiešām dzemdēsi Dēlu, un Tava jaunavība netiks apdraudēta: Tu ieņemsi savās miesās un būsi Māte, vienmēr šķīsta."
+		}
     },
 	21: {
         "atb1": "",
