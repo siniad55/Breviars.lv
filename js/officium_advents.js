@@ -780,7 +780,7 @@ officium.advents = {
     },
 	20: {
         "atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
-		"atb2": "Dariet taisnas mūsu Dieva takas!"
+		"atb2": "Dariet taisnas mūsu Dieva takas!",
         1:{
 			"lasijumstitle": "No pravieša Isaja grāmatas",
 			"lasijumaRef": "48, 1-11",
