@@ -185,7 +185,7 @@ officium.advents = {
 				"ant2": "Priecājies un līksmojies, Jeruzalemes meita: lūk, tavs Karalis nāk pie tevis. Nebīsties, Siona, jo drīz nāks tava pestīšana.",
 				"ant3": "Šķīstīsim savas sirdis Visaugstā Karaļa atnākšanai, lai mēs cienīgi varētu iziet Viņam pretim –  jo, lūk, Viņš nāks un nekavēsies.",
 				"atb1": "Saucēja balss tuksnesī: “Gatavojiet Kunga ceļu!”",
-				"atb2": "Dariet taisnas mūsu Dieva takas!."
+				"atb2": "Dariet taisnas mūsu Dieva takas!"
 			},
 			1:{ // pirmdiena
 				"ant1": "Cik labs ir Izraēļa Dievs pret tiem, kam sirds ir skaidra!",
@@ -708,7 +708,7 @@ officium.advents = {
 	"advents": {// sākot ar 17.decembri
 	17: {
         "atb1": "Kungs Jēkabam pasludina savu vārdu.",
-        "atb2": "Izraēlim – savu likumus un lēmumus.",
+        "atb2": "Izraēlim – savus likumus un lēmumus.",
         1: {
             "lasijumstitle": "No pravieša Isaja grāmatas",
             "lasijumaRef": "Is 45, 1-13",
