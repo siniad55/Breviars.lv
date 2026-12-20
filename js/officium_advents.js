@@ -188,12 +188,7 @@ officium.advents = {
 				"atb2": "Dariet taisnas mūsu Dieva takas!"
 			},
 			1:{ // pirmdiena
-				"ant1": "Cik labs ir Izraēļa Dievs pret tiem, kam sirds ir skaidra!",
-				"ps1": "psalms73I",
-				"ant2": "Viņu smiekli pārvērtīsies sērās un viņu prieks – bēdās.",	
-				"ps2": "psalms73II",
-				"ant3": "Tie, kas attālinās no Tevis, aiziet bojā; bet man ir labi būt tuvu pie Dieva.",
-				"ps3": "psalms73III",
+				...officium.psalmodijs[4][1],
 				"atb1": "Cik saldi manām aukslējām ir Tavi vārdi, Kungs.",
 				"atb2": "Vairāk nekā medus manai mutei."
 			},
@@ -803,27 +798,27 @@ officium.advents = {
 		}
     },
 	21: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Kungs, mūsu Dievs, atgriez mūs.",
+        "atb2": "Un parādi mums savu vaigu, un mēs tiksim izglābti.",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+			"lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "48, 12-21; 49, 9b-13",
+            "lasijumsNos": "Jaunā izceļošana",
+            "lasijumstext": "<p class='paragr'>Tā saka Kungs: “Klausies mani, Jēkab, un tu, Israēl, ko es esmu aicinājis: es esmu tas – es esmu pirmais, es esmu pēdējais!</p><p class='paragr'>Mana roka tā bija, kas lika pamatus zemei, mana labā roka izpleta debesis, es uzsaucu to pulkiem, un tie sastājās!</p><p class='paragr'>Pulcējieties visi un klausieties, kurš cits ko tādu jau teicis? Bet Kungs mīl šo, viņš Bābelei darīs, ko gribēs, un viņa elkonis – kaldiešiem!</p><p class='paragr'>Es! – es runāju un viņu saucu, es atvedu viņu, lai viņam sokas gaitas!</p><p class='paragr'>Nāciet pie manis, klausieties šo – nemūžam es neesmu runājis paslepen, kad tas notika, es jau tur biju – un tagad Kungs Dievs sūta mani un savu Garu!”</p><p class='paragr'>Tā saka Kungs, tavs Izpircējs, Israēla Svētais: “Es esmu Kungs, tavs Dievs, kas tevi māca, lai tev sokas, kas ved tevi pa ceļu, kur jāiet!</p><p class='paragr'>Kaut tu būtu klausījis maniem baušļiem, tad tavs miers būtu kā upe un tava taisnība kā jūras viļņi, tavu pēcnācēju būtu kā smilšu un pēcteču, kas no taviem gurniem nāk, kā smilšu graudu – viņu vārds netiktu iznīdēts un iznīcināts manā priekšā!”</p><p class='paragr'>Prom no Bābeles! Bēdz no Kaldejas! Ar gavilēm stāsti un vēstī, lai aiziet līdz zemes malām, saki: Kungs izpircis savu kalpu Jēkabu!</p><p class='paragr'>Tiem tuksnesī aizvestiem neslāpa, no klints viņš tiem ūdeni plūdināja, viņš pāršķēla klinti, un izšļācās ūdens!</p><p class='paragr'>“Pie visiem ceļiem tie ganīsies, uz visām kalnu korēm tiem būs ganības! Tie necietīs izsalkumu un slāpes, tiem necirtīs svelmains vējš un saule, jo viņu žēlotājs tos vadīs, pie ūdens avotiem aizvedīs!</p><p class='paragr'>Visus kalnus es padarīšu par ceļiem, un manas takas pa augšieni vīsies!</p><p class='paragr'>Redzi, šie no tālienes nāks, redzi, citi no ziemeļiem un jūras puses un tie – no Sīnīmas zemes!”</p><p class='paragr'>Gavilējiet, debesis, līksmo zeme, kalni, izlauzieties gavilēs, jo Kungs mierinājis savu tautu un savus apspiestos apžēlojis!</p>",
+            "atbildesReference": "sal. Is 49, 13; Ps 72 (71), 7",
+            "vers1": "Gavilējiet, debesis, un priecājies, zeme, skaniet gavilēs, kalni, jo mūsu Kungs nāk.",
+            "resp": "Un Viņš apžēlosies par saviem nabagiem.",
+            "vers2": "Viņa dienās uzplauks taisnība un miera pārpilnība."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No svētā Ambrozija, bīskapa, Lūkasa evaņģēlija skaidrojuma",
+            "lasijumaRef": "(Lib. 2, 19.22-23.26-27: CCL 14, 39-42)" + ai('no latīņu val.'),
+            "lasijumsNos": "Par Vissvētākās Jaunavas Marijas apmeklējumu",
+            "lasijumstext": "<p class='paragr'>Eņģelis, atklādams apslēptos noslēpumus, vēstīja Jaunavai Marijai, ka jau gados veca un neauglīga sieviete ir ieņēmusi bērnu, lai ar šo piemēru stiprinātu ticību un apliecinātu, ka Dievam ir iespējams viss, ko Viņš vēlas.</p><p class='paragr'>To dzirdējusi, Marija devās uz kalnieni nevis tādēļ, ka neticētu Dieva vēstījumam, nebūtu pārliecināta par eņģeļa sacīto vai šaubītos par minēto piemēru, bet gan priecādamās par apsolījumu, vēlēdamās dievbijīgi izpildīt savu pienākumu un prieka mudināta steigtos.</p><p class='paragr'>Kur gan citur viņai, jau Dieva piepildītai, būtu steigšus doties, ja ne uz augstumiem? Svētā Gara žēlastība nepazīst vilcināšanos. Tūlīt atklājas arī Marijas ierašanās un Kunga klātbūtnes nestās svētības, jo „tiklīdz Elizabete izdzirdēja Marijas sveicienu, bērns no prieka salēcās viņas klēpī, un Elizabete tika piepildīta ar Svēto Garu.”</p><p class='paragr'>Ievēro atšķirību un katra vārda īpašo nozīmi. Elizabete pirmā dzirdēja balsi, bet Jānis pirmais sajuta žēlastību. Viņa dzirdēja saskaņā ar dabas kārtību, bet bērns līksmoja noslēpuma spēkā. Viņa sajuta Marijas, bet bērns – Kunga atnākšanu; sieviete sajuta sievietes, bet bērns – bērna klātbūtni. Mātes runā par žēlastību, bet bērni darbojas viņu klēpī un sāk īstenot dievbijības noslēpumu, sekmēdami savu māšu garīgo izaugsmi. Divkārša brīnuma spēkā mātes pravieto savu bērnu garā.</p><p class='paragr'>Bērns līksmoja, māte tika piepildīta ar Svēto Garu. Taču māte netika piepildīta pirms dēla, bet dēls, Svētā Gara piepildīts, piepildīja arī māti. Jānis līksmoja, līksmoja arī Marijas gars. Jānim līksmojot, Elizabete tiek piepildīta ar Svēto Garu, bet par Mariju mēs lasām nevis to, ka viņa tiek piepildīta ar Garu, bet gan to, ka viņas gars līksmo, jo Neaptveramais neaptveramā veidā darbojās savā Mātē. Elizabete tika piepildīta ar Garu pēc bērna ieņemšanas, bet Marija jau pirms ieņemšanas. Elizabete saka: „Svētīga tu, kas esi ticējusi.”</p><p class='paragr'>Bet svētīgi esat arī jūs, kas dzirdējāt un ticējāt, jo ikviena dvēsele, kas tic, ieņem un dzemdē Dieva Vārdu un iepazīst Viņa darbus.</p><p class='paragr'>Lai ikvienā no mums mājo Marijas dvēsele, kas augsti teic Kungu, lai ikvienā mājo Marijas gars, kas līksmo Dievā! Ja pēc miesas Kristum ir tikai viena Māte, tad ticībā Kristus ir visu ticīgo auglis. Ikviena dvēsele uzņem Dieva Vārdu, ja vien tā, būdama neaptraipīta un brīva no netikumiem, ar nevainojamu tikumību sargā savu šķīstību.</p><p class='paragr'>Ikviena dvēsele, kas spēj tāda būt, augsti teic Kungu, tāpat kā Marijas dvēsele augsti teica Kungu un viņas gars līksmoja Dievā, savā Pestītājā.</p><p class='paragr'>Jo Kungs tiek augsti teikts, kā arī citviet esat lasījuši: „Augsti teiciet Kungu kopā ar mani,” nevis tāpēc, ka cilvēka balss varētu kaut ko pievienot Kunga diženumam, bet gan tāpēc, ka Viņa diženums atklājas mūsos. Kristus ir Dieva attēls, tādēļ, ja dvēsele dara kaut ko taisnīgu un dievbijīgu, tā pagodina Dieva attēlu, pēc kura līdzības pati ir radīta, un, to pagodinot, pati kļūst cildenāka, zināmā mērā kļūstot līdzdalīga Viņa diženumā.</p>",
+            "atbildesReference": "sal. Lk 1, 45-46; Ps 66 (65), 16",
+            "vers1": "Svētīga esi Tu, kas ieticēji, ka piepildīsies tas, ko Kungs tev ir sacījis. Un Marija sacīja:",
+            "resp": "Augsti slavē Kungu mana dvēsele.",
+            "vers2": "Nāciet un klausieties, un es stāstīšu, ko Dievs ir veicis manas dvēseles labā."
         }
     },
 	22: {
