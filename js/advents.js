@@ -1951,64 +1951,7 @@ var noslegums3 = "<span id='gara'>Tu, kas dzīvo un valdi ar Dievu Tēvu Svētā
 				"lugsimies": "Visvarenais Dievs, Tava žēlastība lai mūs pastāvīgi vada un lai mums seko, ka mēs, kas no sirds gaidām Tava Viendzimušā Dēla atnākšanu, iegūtu stiprinājumu tagadējai un nākamai dzīvei. " + noslegums1
 			}
 		},
-		6: {
-			"laudes": { //  ir jau pēc 17.datuma sk. vēlāk VARBŪT pat nav
-				"title": "Sestdienas LAUDES",
-				"ievdant": "Nāciet, pielūgsim Kungu, Ķēniņu, kurš nāks.",
-				"himna": "himnaAdventsLaudes",
-				"ps1": "psalms119b",
-				"ps2": "gudr9",
-				"ps3": "psalms117",
-				"ant1": "",
-				"ant2": "",
-				"ant3": "",
-				"lasijumstitle": "LASĪJUMS Is 11,1-2a",
-				"lasijumstext": "Izaugs atvase no Jesses celma, un uzplauks pumpurs no viņa saknes. Un pār to nolaidīsies Kunga gars: gudrības un saprāta gars, padoma un spēka gars, atziņas un dievbijības gars un piepildīs to Kunga bijības gars.",
-				"atbilde": "responsorijs",
-				"atb1": "Jeruzaleme, pār tevi atspīd Kunga gaišums.* Viņš spīd kā saule pār tevi.",
-				"atb2": "Viņa krāšņums apspīd tevi.*",
-				"atb3": "Viņš spīd kā saule pār tevi.",
-				"magbenant": "Kā uzlec saule, tā parādīsies Pestītājs; kā rasa noklāj, tā Viņš dusēs Jaunavas Marijas miesās.",
-				"lugumi": "Lūgsim Dievu Tēvu, kas jau izsenis bija nolēmis atpestīt savu tautu, sakot:",
-				"resplugums": "- Nāc, Kungs Jēzu!",
-				"lugums": {
-					"lugums1": "Uzlūko savu draudzi, ļauj mums šodien pievienot arī savas balsis slavas dziesmai, ko Tu noliec pie sava Tēva kājām.",
-					"lugums2": "Tavs vārds apskaidro mūsu dzīvi, atbrīvo mūsu sirdis no maldiem, no tumsas varas.",
-					"lugums3": "Caur Baznīcu Tu sludini savas atnākšanas līksmo vēsti, ļauj mums Tevi sagaidīt ar prieku.",
-					"lugums4": "Tu esi nācis, lai uzveiktu ļaunā varu, pasargā mūs šodien no ikviena grēka."
-				},
-				"lugsimies": "Mūžīgais Dievs, Tavs Dēls, piedzimstot no Jaunavas Marija, atklāja pasaulei Tavu godību. Ļauj mums patiesā ticībā pieņemt neaptveramo Tava Dēla cilvēktapšanas noslēpumu un to mīlestībā svinēt. To mēs lūdzam caur Jēzu Kristu, mūsu Kungu, kas ar tevi Svētā Gara vienībā dzīvo un valda mūžu mūžos."
-			},
-			"dienas": {	//  ir jau pēc 17.datuma sk. vēlāk VARBŪT pat nav
-			},
-			"vesperes": {
-				"title": "Svētdienas I VESPERES",
-				"himna": "himnaAdventsVesperes",
-				"ps1": "psalms113",
-				"ps2": "psalms116b",
-				"ps3": "fil2",
-				"ant1": "Gavilē, Jeruzaleme, lielā priekā, jo pie tevis nāks Pestītājs, alleluja.",
-				"ant2": "Es, Kungs, esmu darījis sasniedzamu manu taisnību; tā netiks jums atņemta, un mana pestīšana nekavēsies.",
-				"ant3": "Kungs, sūti Jēru, pasaules valdnieku, no tuksneša Klints uz Sionas meitas kalnu.",
-				"lasijumstitle": "LASĪJUMS 1 Tes 5, 23-24",
-				"lasijumstext": "Pats miera Dievs lai jūs svētī visā pilnībā, tā ka jūsu gars, dvēsele un miesa tiktu saglabāta bez vainas mūsu Kunga Jēzus Kristus atnākšanai. Tas, kas jūs aicina, ir uzticīgs un to Viņš izdarīs.",
-				"atbilde": "responsorijs",
-				"atb1": "Kungs, rādi mums* savu žēlsirdību.",
-				"atb2": "Un dāvā mums savu pestīšanu.*",
-				"atb3": "Savu žēlsirdību.",
-				"magbenant": "antifona_adv_sv",
-				"lugumi": "Piesauksim Kristu, kas atnes prieku un gaviles visiem, kas Viņu gaida, kopīgi sakot:",
-				"resplugums": "- Nāc, Kungs, nekavējies!",
-				"lugums": {
-					"lugums1": "Mēs līksmi gaidām Tavu atnākšanu, nāc, Kungs Jēzu!",
-					"lugums2": "Tu pastāvi pirms visiem laikmetiem, nāc, lai pestītu mūs šajā laikmetā!",
-					"lugums3": "Tu radīji pasauli un visus, kas tajā mājo, nāc, atpestī savu roku darbu!",
-					"lugums4": "Tu nebaidījies pieņemt mūsu mirstīgo dabu, nāc mūs izraut no nāves valstības!",
-					"lugums5": "Tu atnāci, lai mums būtu dzīvības pārpilnība, nāc un dāvā mums mūžīgo dzīvi!",
-					"lugums6": "Tu vēlējies visus ļaudis apvienot savā valstībā, nāc sapulcināt visus tos, kuri cer ieraudzīt Tavu vaigu!"
-				},
-				"lugsimies": "Dievs, Tu redzi savu tautu uzticīgi gaidām Pestītāja atnākšanu, ļauj mums šos svētkus sagaidīt Tavā žēlastībā un priecīgi tos svinēt Tavam godam. " + noslegums1
-			}
+		6: {//  ir jau pēc 17.datuma nav 3.nedēļas sestdienas 
 		}
 	},
 	4: {

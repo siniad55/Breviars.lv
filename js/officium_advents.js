@@ -822,17 +822,17 @@ officium.advents = {
         }
     },
 	22: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Tautas, klausieties Kunga vārdu!",
+        "atb2": "Un pasludiniet to līdz zemes robežām.",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "49, 14 – 50, 1",
+            "lasijumsNos": "Sionas atjaunošana",
+            "lasijumstext": "<p class='paragr'>Siona saka: „Kungs pametis mani, mans Kungs mani aizmirsis!”</p><p class='paragr'>„Vai sieva var aizmirst to, ko zīdījusi, neapžēloties par savu miesīgu bērnu? Pat ja tā aizmirstu, es tevi neaizmirsīšu! Redzi, sev delnās tavu vārdu es esmu iegriezis, tavi mūri ir manā priekšā vienmēr! Jau steidz tie, kas tevi uzcels, – tavi postītāji un nīdētāji aizies no tevis! Pacel acis un raugies visapkārt – tie visi jau sapulcējušies un nāk pie tevis!”</p><p class='paragr'>„Es esmu dzīvs,” saka Kungs, „tos visus tu apliki sev kā rotu, apjozi sev kā līgava! Tavas drupas un tavs izpostījums, un tava izdeldētā zeme kļūs par šauru tiem, kas tur mīt, un tavi nīdētāji būs tālu no tevis! Tavas ausis vēl dzirdēs tavus atņemtos dēlus sakām: ‘Par šauru šī vieta, dod plašumu, kur dzīvot!’ Un tu savā sirdī teiksi: ‘Kurš man dzemdējis šos? Jo es biju bez bērniem un padzīta, patriekta trimdā, un kurš šos uzaudzināja? Redzi, es biju palikusi viena, no kurienes šie?’”</p><p class='paragr'>Tā saka Kungs Dievs: „Redzi, pār tautām es stiepšu savu roku, pār tautām celšu savu karogu, un tie nesīs sev pie krūtīm tavus dēlus un tavas meitas nēsās uz pleciem! Ķēniņi tevi auklēs, un viņu kundzes zīdīs tevi, tie zemosies tev ar seju līdz zemei un tavu kāju putekļus laizīs – tad tu zināsi, ka es esmu Kungs, nepaliks kaunā tie, kas gaida uz mani!”</p><p class='paragr'>Vai spēkavīram var atņemt guvumu, vai varmākas gūstekņi var paglābties?</p><p class='paragr'>Jo tā saka Kungs: „Pat spēkavīra gūstekņi tiks svabadi, pat varmākas gūtie paglābsies – es pats šķiršu strīdu ar tiem, kas strīdas pret tevi, es izglābšu tavus dēlus! Tavus apspiedējus es ēdināšu ar viņu pašu miesu, dzirdīšu pašu asinīm kā ar vīnu – tad visi dzīvie zinās, ka es, Kungs, esmu tavs Glābējs, ka Jēkaba Varenais ir tavs izpircējs!”</p><p class='paragr'>Tā saka Kungs: „Kur ir jūsu mātes šķiršanās raksts, ka es to būtu padzinis? Un kurš ir pircējs, kam es būtu jūs pārdevis? Redzi, savu vainu dēļ jūs pārdoti, jūsu pārkāpumu dēļ padzīta jūsu māte!”</p>",
+            "atbildesReference": "Is 49, 15; sal. Ps 28 (27), 10",
+            "vers1": "Vai tad sieviete var aizmirst savu zīdaini, tā ka neiežēlotos par savu miesīgo dēlu?",
+            "resp": "Un pat ja māte to aizmirstu, Es tomēr tevi neaizmirsīšu, saka Kungs.",
+            "vers2": "Mans tēvs un mana māte mani ir atstājuši, bet Tu, Kungs, mani pieņēmi."
         },
         2: {
             "lasijumstitle": "",
