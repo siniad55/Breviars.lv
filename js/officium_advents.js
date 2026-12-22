@@ -829,44 +829,44 @@ officium.advents = {
             "lasijumaRef": "49, 14 – 50, 1",
             "lasijumsNos": "Sionas atjaunošana",
             "lasijumstext": "<p class='paragr'>Siona saka: „Kungs pametis mani, mans Kungs mani aizmirsis!”</p><p class='paragr'>„Vai sieva var aizmirst to, ko zīdījusi, neapžēloties par savu miesīgu bērnu? Pat ja tā aizmirstu, es tevi neaizmirsīšu! Redzi, sev delnās tavu vārdu es esmu iegriezis, tavi mūri ir manā priekšā vienmēr! Jau steidz tie, kas tevi uzcels, – tavi postītāji un nīdētāji aizies no tevis! Pacel acis un raugies visapkārt – tie visi jau sapulcējušies un nāk pie tevis!”</p><p class='paragr'>„Es esmu dzīvs,” saka Kungs, „tos visus tu apliki sev kā rotu, apjozi sev kā līgava! Tavas drupas un tavs izpostījums, un tava izdeldētā zeme kļūs par šauru tiem, kas tur mīt, un tavi nīdētāji būs tālu no tevis! Tavas ausis vēl dzirdēs tavus atņemtos dēlus sakām: ‘Par šauru šī vieta, dod plašumu, kur dzīvot!’ Un tu savā sirdī teiksi: ‘Kurš man dzemdējis šos? Jo es biju bez bērniem un padzīta, patriekta trimdā, un kurš šos uzaudzināja? Redzi, es biju palikusi viena, no kurienes šie?’”</p><p class='paragr'>Tā saka Kungs Dievs: „Redzi, pār tautām es stiepšu savu roku, pār tautām celšu savu karogu, un tie nesīs sev pie krūtīm tavus dēlus un tavas meitas nēsās uz pleciem! Ķēniņi tevi auklēs, un viņu kundzes zīdīs tevi, tie zemosies tev ar seju līdz zemei un tavu kāju putekļus laizīs – tad tu zināsi, ka es esmu Kungs, nepaliks kaunā tie, kas gaida uz mani!”</p><p class='paragr'>Vai spēkavīram var atņemt guvumu, vai varmākas gūstekņi var paglābties?</p><p class='paragr'>Jo tā saka Kungs: „Pat spēkavīra gūstekņi tiks svabadi, pat varmākas gūtie paglābsies – es pats šķiršu strīdu ar tiem, kas strīdas pret tevi, es izglābšu tavus dēlus! Tavus apspiedējus es ēdināšu ar viņu pašu miesu, dzirdīšu pašu asinīm kā ar vīnu – tad visi dzīvie zinās, ka es, Kungs, esmu tavs Glābējs, ka Jēkaba Varenais ir tavs izpircējs!”</p><p class='paragr'>Tā saka Kungs: „Kur ir jūsu mātes šķiršanās raksts, ka es to būtu padzinis? Un kurš ir pircējs, kam es būtu jūs pārdevis? Redzi, savu vainu dēļ jūs pārdoti, jūsu pārkāpumu dēļ padzīta jūsu māte!”</p>",
-            "atbildesReference": "Is 49, 15; sal. Ps 28 (27), 10",
+            "atbildesReference": "Is 49, 15; sal. Ps 27 (26), 10",
             "vers1": "Vai tad sieviete var aizmirst savu zīdaini, tā ka neiežēlotos par savu miesīgo dēlu?",
             "resp": "Un pat ja māte to aizmirstu, Es tomēr tevi neaizmirsīšu, saka Kungs.",
             "vers2": "Mans tēvs un mana māte mani ir atstājuši, bet Tu, Kungs, mani pieņēmi."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No svētā Bedas Godājamā, priestera, skaidrojuma par Lūkasa evaņģēliju",
+            "lasijumaRef": "(Lib. 1, 46-55: CCL 120, 37-39)" + ai('no latīņu val.'),
+            "lasijumsNos": "Magnificat – Augsti slavē",
+            "lasijumstext": "<p class='paragr'>Un Marija sacīja: „Augsti slavē Kungu mana dvēsele, un mans gars gavilē Dievā, manā Pestītājā.”</p><p class='paragr'>Kungs, viņa saka, mani ir paaugstinājis ar tik lielu un nedzirdētu dāvanu, ka to nav iespējams izteikt vārdos un pat sirds dziļumos to tik tikko var aptvert. Tādēļ visus savas dvēseles spēkus veltu pateicībai un slavēšanai un visu savu dzīvi, visu, ko jūtu un izprotu, ar prieku veltu Viņa bezgalīgā diženuma apcerei. Jo mans gars līksmo par Jēzus, tas ir, Pestītāja, mūžīgo dievišķību, bet savās miesās es nesu to pašu Jēzu, kuru esmu ieņēmusi laikā.</p><p class='paragr'>„Jo lielas lietas man ir darījis Varenais, un svēts ir Viņa vārds.”</p><p class='paragr'>Šie vārdi atsaucas uz dziedājuma sākumu, kur sacīts: „Augsti slavē Kungu mana dvēsele.” Jo vienīgi tā dvēsele, kurai Kungs ir vēlējies darīt lielas lietas, spēj Viņu cienīgi slavēt un, mudinot tos, kuriem ir tādas pašas ilgas un apņemšanās, sacīt: „Augsti teiciet Kungu kopā ar mani un kopīgi slavēsim Viņa vārdu.”</p><p class='paragr'>Jo tas, kurš ir iepazinis Kungu, bet tomēr atsakās Viņu augsti slavēt un cildināt Viņa vārdu, cik vien viņš spēj, „tiks saukts par vismazāko debesu valstībā.” Viņa vārds tiek saukts par svētu, jo Viņš ar savu nepārspējamo varenību pārsniedz ikvienu radību un ir nesalīdzināmi pārāks par visu, ko Viņš ir radījis.</p><p class='paragr'>„Viņš uzņēma savu kalpu Izraēli, atcerēdamies savu žēlsirdību.”</p><p class='paragr'>Marija skaisti nosauc Izraēli par Kunga kalpu, kuru Viņš ir pieņēmis, lai to atpestītu, proti, par paklausīgu un pazemīgu bērnu, kā saka Osejs: „Kad Izraēlis bija bērns, es viņu iemīlēju.”</p><p class='paragr'>Jo tas, kurš nevēlas pazemoties, nevar tikt izglābts, nedz arī kopā ar pravieti sacīt: „Lūk, Dievs man palīdz, un Kungs ir manas dvēseles aizstāvis.” Bet „ikviens, kas pazemosies kā mazs bērns, ir lielākais debesu valstībā.”</p><p class='paragr'>„Kā Viņš bija solījis mūsu tēviem, Abrahamam un viņa dzimumam mūžīgi.”</p><p class='paragr'>Ar Abrahama dzimumu šeit domāti nevis miesīgie, bet garīgie pēcnācēji, proti, ne tikai tie, kas no viņa cēlušies pēc miesas, bet arī tie, kas sekojuši viņa ticības pēdās, neatkarīgi no tā, vai viņi ir apgraizīti vai neapgraizīti. Jo arī pats Abrahams ticēja, vēl būdams neapgraizīts, un tas viņam tika pieskaitīts par taisnību.</p><p class='paragr'>Tātad Pestītāja atnākšana uz mūžiem ir apsolīta Abrahamam un viņa pēcnācējiem, tas ir, apsolījuma bērniem, kuriem sacīts: „Ja jūs piederat Kristum, tad jūs esat Abrahama pēcnācēji un mantinieki saskaņā ar apsolījumu.”</p><p class='paragr'>Zīmīgi, ka gan Kunga, gan Jāņa dzimšanu jau iepriekš pravieto viņu mātes, lai, tāpat kā grēks aizsākās ar sievietēm, arī labais aizsāktos ar sievietēm un dzīvība, kas tika zaudēta, vienai sievietei tiekot pieviltai, tiktu atdota pasaulei, divām sievietēm dedzīgi sacenšoties tās pasludināšanā.</p>",
+            "atbildesReference": "Lk 1, 48-50",
+            "vers1": "Mani svētīgu teiks visas paaudzes.",
+            "resp": "Jo lielas lietas man ir darījis Varenais, un svēts ir Viņa vārds.",
+            "vers2": "Un Viņa žēlsirdība paliek uz paaudžu paaudzēm tiem, kas Viņa bīstas."
         }
     },
 	23: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Kungs, lai nāk pār mani Tava žēlsirdība.",
+        "atb2": "Tava pestīšana saskaņā ar Tavu solījumu.",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "51, 1-11",
+            "lasijumsNos": "Pestīšana tiek apsolīta Ābrahama dēliem",
+            "lasijumstext": "<p class='paragr'>„Klausieties mani, kas dzenaties pēc taisnības, kas meklējat Kungu! Lūkojieties uz klinti, no kuras esat izcirsti, uz bedri, no kuras esat izrakti! Uzlūkojiet savu tēvu Abrahamu un Sāru, kas jūs dzemdējusi! Viņš bija viens, kad es viņu aicināju, un es viņu svētīju un vairoju.”</p><p class='paragr'>Jo Kungs mierinās Sionu, Viņš mierinās tās drupas, tās tuksnesi pārvērtīs par Ēdeni un kailatni par Kunga dārzu – tur būs līksme un prieks, pateicība un dziesmas!</p><p class='paragr'>„Klausies mani, mana tauta, atver ausis, mana cilts! Jo no manis nāks bauslība, un savu tiesu es iedibināšu par gaismu tautām. Mana taisnība ir tuvu, mana pestīšana jau klāt, mana roka tiesās tautas, piekrastes zemes gaida uz mani un cer uz manu roku! Celiet savas acis uz debesīm un raugieties lejup uz zemi – debesis izgaisīs kā dūmi, zeme nodils kā drēbes, tās iemītnieki izmirs kā knišļi, bet mana pestīšana būs mūžīga un mana taisnība nezudīs!</p><p class='paragr'>Uzklausiet mani, kas pazīstat taisnību, jūs, tauta, kam mana bauslība ir sirdī! Nebīstieties ļaužu nievu, neiztrūkstieties viņu paļu! Kā drēbes viņus saēdīs kodes, kā vilnu viņus sagrauzīs cirmeņi, jo mana taisnība paliks mūžam un mana pestīšana – audžu audzēs!”</p><p class='paragr'>Mosties, mosties, tērpies spēkā, Kunga roka! Mosties kā senajās dienās, aizgājušajās audzēs! Vai ne tu biji tā, kas sakapāja Rahabu un nodūra pūķi? Vai ne tu nosusināji jūru, vareno dzīļu ūdeņus, un jūras dziļumos izveidoji ceļu, pa kuru iziet izpirktajiem?</p><p class='paragr'>Kunga izpirktie atgriezīsies, ar gavilēm steigs uz Sionu, mūžīgs prieks vainagos viņu galvas, tos pārņems līksme un prieks, bēdas un skumjas izgaisīs!</p>",
+            "atbildesReference": "sal. Is 51, 4.5; 35, 10",
+            "vers1": "Klausies manī, tu, mana tauta, atdari ausis, mana cilts!",
+            "resp": "Mans Taisnīgais ir tuvu, mans Pestītājs ir izgājis.",
+            "vers2": "Un tagad Kunga atpestītie atgriezīsies un nāks uz Sionu ar slavas dziesmām."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No svētā Hipolīta, priestera, traktāta „Pret Noēta herēziju”",
+            "lasijumaRef": "(Cap. 9-12: PG 10, 815-819)" + ai('no latīņu val.'),
+            "lasijumsNos": "Apslēptā noslēpuma atklāšana",
+            "lasijumstext": "<p class='paragr'>Brāļi, ir tikai viens Dievs, un mēs Viņu iepazīstam vienīgi no Svētajiem Rakstiem. Tādēļ zināsim visu, ko dievišķie Raksti vēstī, un iepazīsim visu, ko tie māca. Ticēsim Tēvam tā, kā Viņš vēlas, lai mēs ticētu; godināsim Dēlu tā, kā Viņš vēlas, lai Dēls tiktu godināts; un pieņemsim Svēto Garu tā, kā Viņš vēlas to mums dāvāt. Izpratīsim visu nevis pēc savas gribas vai sava prāta, nedz arī sagrozot to, ko Dievs mums ir devis, bet gan tā, kā Viņš pats ir vēlējies mūs mācīt ar Svētajiem Rakstiem.</p><p class='paragr'>Dievs, būdams viens un bez nekā, kas būtu tikpat mūžīgs kā Viņš, vēlējās radīt pasauli. Ar savu domu, gribu un vārdu Viņš radīja pasauli, un tā tūdaļ tapa tāda, kādu Viņš to vēlējās, un Viņš to pilnveidoja saskaņā ar savu gribu. Tādēļ mums pietiek zināt, ka nekas nav tikpat mūžīgs kā Dievs. Ārpus Viņa nekā nebija; Viņš bija viens, tomēr sevī ietvēra daudzumu. Jo Viņš nebija bez prāta, gudrības, spēka un nodoma. Viss bija Viņā, un Viņš pats bija viss. Kad un kā Viņš vēlējās, Viņš paša noteiktajā laikā atklāja savu Vārdu, caur kuru visu bija radījis.</p><p class='paragr'>Šo Vārdu, kas mājoja Viņā un bija neredzams radītajai pasaulei, Dievs darīja redzamu, vispirms ļaudams atskanēt savai balsij. Dzemdinādams Gaismu no Gaismas, Viņš atklāja radībai tās Kungu – savu Prātu. To, kurš iepriekš bija redzams vienīgi pašam Dievam, bet pasaulei bija neredzams, Viņš darīja redzamu, lai pasaule, ieraugot To, kurš tai atklājies, varētu tikt atpestīta.</p><p class='paragr'>Šis Vārds ir Dieva Prāts, kas, nākdams pasaulē, atklājās kā Dieva Kalps. Viss ir radīts caur Viņu, bet Viņš vienīgais ir no Tēva.</p><p class='paragr'>Viņš deva Likumu un praviešus un lika tiem runāt Svētajā Garā, lai tie, saņēmuši Tēva spēka iedvesmu, pasludinātu Tēva nodomu un gribu.</p><p class='paragr'>Tā Vārds tika atklāts, kā saka svētais Jānis. Viņš īsumā atkārto praviešu sacīto, apliecinādams, ka šis ir Vārds, caur kuru viss ir radīts. Viņš saka: „Iesākumā bija Vārds, un Vārds bija pie Dieva, un Vārds bija Dievs. Viss ir radies caur Viņu, un bez Viņa nekas nav radies.” Un tālāk viņš saka: „Pasaule caur Viņu ir radusies, bet pasaule Viņu nepazina. Viņš nāca pie savējiem, bet savējie Viņu neuzņēma.”</p>",
+            "atbildesReference": "sal. Is 9, 6.7; Lk 1, 32; Jņ 1, 4",
+            "vers1": "Mums piedzims bērniņš, un Viņu sauks par Vareno Dievu.",
+            "resp": "Viņš sēdēs sava tēva Dāvida tronī un valdīs, un vara būs uz Viņa pleciem.",
+            "vers2": "Viņā bija dzīvība, un dzīvība bija cilvēku gaisma."
         }
     },
 	24: {

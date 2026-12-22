@@ -27,6 +27,7 @@
     "festum",
     "officium",
 	"officium_advents",
+	"officium_ziemassvetki",
     "advents",
     "ziemassvetki",
     "gavenis",
@@ -93,14 +94,17 @@
     });
   }
 
-  async function loadJsFiles() {
-    const container = getScriptsContainer();
-
-    for (const fileName of jsList) {
-      const src = "js/" + fileName + ".js?v=" + encodeURIComponent(v);
-      await loadScript(src, container);
-    }
-  }
+	async function loadJsFiles() {
+		const container = getScriptsContainer();
+		await Promise.all(
+			jsList.map(fileName =>
+				loadScript(
+				"js/" + fileName + ".js?v=" + encodeURIComponent(v),
+				container
+				)
+			)
+		);
+	}
 
   async function initAppLoader() {
     loadCssFiles();
