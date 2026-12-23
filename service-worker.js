@@ -43,6 +43,7 @@ const urlsToCache = [
 	"js/festum.js?v=" + vs,
 	"js/officium.js?v=" + vs,
 	"js/officium_advents.js?v=" + vs,
+	"js/officium_ziemassvetki.js?v=" + vs,
 	"js/advents.js?v=" + vs,
 	"js/ziemassvetki.js?v=" + vs,
 	"js/gavenis.js?v=" + vs,
