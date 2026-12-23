@@ -2780,7 +2780,7 @@ var pd = {
         "vesperesI": true,
         "liturgija": "",
         "Name": "MŪSU KUNGA JĒZUS KRISTUS DZIMŠANA, obligātās svinības",
-		"lugsana": "" + noslegums1,
+		"lugsana": "",
 		"N" : "",
 		"G" : "",
 		"Dat" : ""

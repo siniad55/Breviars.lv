@@ -46,15 +46,15 @@ var officiumHimnaKungaKristisana = '<p class="psalms1">Kad Jānis ļaudis krist�
 officium.ziemassvetki = {
     0: { // Ziemassvētku oktāva decembrī
         25: {// Kristus dzimšana
-			"himna": "",
-			"ant1": "",
-			"ps1": "",
-			"ant2": "",
-			"ps2": "",
-			"ant3": "",
-			"ps3": "",
-			"atb1": "",
-			"atb2": "",
+			"himna": officiumHimnaZiemassvetki,
+			"ant1": "Kungs sacīja man: “Tu esi mans Dēls, šodien Es Tevi dzemdināju.”",
+			"ps1": "psalms2",
+			"ant2": "Kungs iziet kā līgavainis no sava mājokļa.",
+			"ps2": "psalms19",
+			"ant3": "Uz Tavām lūpām ir izlijis daiļums, tāpēc Dievs ir svētījis Tevi uz mūžiem.",
+			"ps3": "psalms45",
+			"atb1": "Vārds ir tapis miesa, alleluja.",
+			"atb2": "Un dzīvojis starp mums, alleluja.",
 			1: {
 				"lasijumstitle": "",
 				"lasijumaRef": "",

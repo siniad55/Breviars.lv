@@ -1395,6 +1395,13 @@ const lasijumastunda = function(){
 	);
 	const adventaDiena = gads[d].datums.getDate(); //turpmāk kodā trijās vietās tiek izmantots mainīgais adventaDiena
 	
+	const zsOktava = gads[d].litlaiks == 'zokt';
+	const zsDiena = gads[d].datums.getDate();
+	if (zsOktava) var liturgiskaislaiks = 'ziemassvetki';
+	const zsLS = zsOktava
+		? officium.ziemassvetki[0][zsDiena]
+		: null;
+	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
 	
 	
@@ -1419,6 +1426,11 @@ if (gads[d]?.lieldienas === undefined) {
 		else {
 			lasijumaNoslegLugsana = advents[psn0][nd].laudes.lugsimies;
 		}
+	}
+	if (zsOktava) {
+		lasijumaNoslegLugsana = zsDiena == 25
+			? ziemassvetki[0][25].vesperes.lugsimies
+			: ziemassvetki[0][zsDiena].laudes.lugsimies;
 	}
 	if ( liturgiskaislaiks == 'gavenis') lasijumaNoslegLugsana = gavenis[psn0][nd].laudes.lugsimies;
 	if ( liturgiskaislaiks == 'lieldienas') lasijumaNoslegLugsana = lieldienas[psn0][nd].laudes.lugsimies;
@@ -1468,15 +1480,12 @@ console.log("LS svētku teksti:", mm, dd);
 	//console.log(officium.psalmodijs[2][2].ps1);  	
 	function Psalmi(psalmodijs, psn, nd){ // psalmodija un atbilžu ielasīšana
 // Adventa psalmodija
-		if (liturgiskaislaiks == 'advents') {
-			/* const src = (psalmodijs == 'festum')
-				? officium.festum[mm][dd]
-				: (velaisAdvents && nd == 0)
-					? officium.psalmodijs[psn0][nd]
-					: officium.advents.psalmodijs[psn0][nd]; */
+		if (liturgiskaislaiks == 'advents' || zsOktava) {
 			const src = (psalmodijs == 'festum')
 				? officium.festum[mm][dd]
-				: officium.advents.psalmodijs[psn0][nd];
+				: zsOktava
+					? zsLS
+					: officium.advents.psalmodijs[psn0][nd];
 	
 			for (let i = 1; i <= 3; i++) {
 				document.querySelector('#psalms' + i).innerHTML =  window[src['ps' + i]];
@@ -1631,6 +1640,11 @@ console.log("LS svētku teksti:", mm, dd);
 		: psn0;
 	let ievadAntifona =
 		window[liturgiskaislaiks]?.[ievadPsn]?.[nd]?.laudes?.ievdant;
+	// Ziemassvētku laiks
+	if (zsOktava) {
+		ievadAntifona =
+			ziemassvetki[0][zsDiena].laudes.ievdant;
+	}
 	// Advents no 17. decembra
 	if (velaisAdvents) {
 		ievadAntifona = adventaDiena == 24
@@ -1660,8 +1674,14 @@ console.log("LS svētku teksti:", mm, dd);
 		if (festumHimna !== undefined) { //console.log("Speciala himna", festumHimna);
 			sel.innerHTML = festumHimna;
 		} 
+		else if (zsOktava) {
+				sel.innerHTML = zsLS.himna;
+			}
 		else if (liturgiskaislaiks == 'advents') {
-			sel.innerHTML = velaisAdvents ? officiumHimnaAdvents16 : officiumHimnaAdvents;
+				sel.innerHTML = velaisAdvents ? officiumHimnaAdvents16 : officiumHimnaAdvents;
+			}
+		else if (zsOktava) {
+				lasijums(i, "ziemassvetki", 0, zsDiena);
 			}
  		else if (liturgiskaislaiks == 'gavenis') {//console.log("Gavenis himna", nd, himnaOfficiumGavenisDarbadiena, himnaOfficiumGavenisSvetdiena);
 			if ( psn0 == 6) { console.log("Lielās nedēļas himna")
@@ -1727,7 +1747,7 @@ console.log("LS svētku teksti:", mm, dd);
 	const irSvetdiena = nd == 0;
 	const irSvetki = ['svētki', 'svinības'].includes(gads[d].Type);
 	const irGavenis = liturgiskaislaiks == 'gavenis';
-	const irOktava = gads[d].litlaiks == 'lokt';
+	const irOktava = ['lokt', 'zokt'].includes(gads[d].litlaiks);
 	const raditTeDeum = irOktava || irSvetki || (irSvetdiena && !irGavenis);
 	if (!raditTeDeum) {
 		console.log("nav svētdiena vai ir gavēnis");
@@ -1738,7 +1758,7 @@ console.log("LS svētku teksti:", mm, dd);
 
 	// noslēguma Lūgšana
 	console.log("nosleguma lūgšana = ", psn, lasijumaNoslegLugsana);
-	if (gads[d].lugsana) lasijumaNoslegLugsana = gads[d].lugsana;	
+	if (gads[d].lugsana) lasijumaNoslegLugsana = gads[d].lugsana;
 	document.querySelector("#noslegumaLugsana").innerHTML = '<p><span class="redbold">℣. </span>Lūgsimies.</p><p>'+lasijumaNoslegLugsana+'</p><p><span class="redbold">℟. </span>Āmen.</p>';
 	
 // Gavēnī noslēpj Alleluja
