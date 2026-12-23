@@ -84,7 +84,7 @@ officium.advents = {
 				"ps2": "psalms105II",
 				"ps3": "psalms105III",
 				"atb1": "Kungs Jēkabam pasludina savu vārdu.",
-				"atb2": "Izraēlim – savu likumus un lēmumus."
+				"atb2": "Izraēlim – savus likumus un lēmumus."
 			}
 		},
 		2:{//2/4nedēļa
@@ -130,7 +130,7 @@ officium.advents = {
 				"ps2": "psalms106II",
 				"ps3": "psalms106III",
 				"atb1": "Kungs Jēkabam pasludina savu vārdu.",
-				"atb2": "Izraēlim – savu likumus un lēmumus."
+				"atb2": "Izraēlim – savus likumus un lēmumus."
 			}
 		},
 		3:{//3/4nedēļa
@@ -870,27 +870,27 @@ officium.advents = {
         }
     },
 	24: {
-        "atb1": "",
-        "atb2": "",
+        "atb1": "Kungs Jēkabam pasludina savu vārdu.",
+        "atb2": "Izraēlim – savus likumus un lēmumus.",
         1: {
-            "lasijumstitle": "",
-            "lasijumaRef": "",
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No pravieša Isaja grāmatas",
+            "lasijumaRef": "51, 17 – 52, 2. 7-10",
+            "lasijumsNos": "Prieka vēsts Jeruzalemei",
+            "lasijumstext": "<p class='paragr'>Mosties, mosties, Jeruzaleme, celies, kas no Kunga rokas dzērusi Viņa dusmu kausu, līdz mielēm izdzērusi reibuma kausu! No visiem dēliem, ko tā dzemdējusi, nav neviena, kas to vadītu, no visiem dēliem, ko tā uzaudzinājusi, nav neviena, kas to paņemtu pie rokas! Divkārša nelaime tevi piemeklējusi – kas gan tevi mierinās? Posts un drupas, bads un zobens – kā lai tevi mierinu? Tavi dēli bez spēka guļ katras ielas galā kā stirnas tīklā, Kunga dusmu pārņemti, tava Dieva norāti!</p><p class='paragr'>Tādēļ klausies, tu, apspiestā, kas esi piedzērusies, bet ne no vīna! Tā saka tavs Kungs, tavs Dievs, kas aizstāv savu tautu: „Redzi, es esmu paņēmis no tavas rokas reibuma kausu, savu dusmu kausu – tev vairs nebūs no tā jādzer! Es likšu to tavu apspiedēju rokās, kuri tev sacīja: „Noliecies, lai mēs ietu tev pāri!” Un tu pielieci savu muguru pie zemes, lai tā viņiem būtu kā ceļš, pa kuru staigāt.”</p><p class='paragr'>Mosties, mosties, tērpies savā spēkā, Siona! Velc savas krāšņās drēbes, Jeruzaleme, svētā pilsēta! Tevī vairs neienāks neapgraizītie un nešķīstie! Nopurini pīšļus, celies, gūstekne Jeruzaleme! Atbrīvo savu kaklu no saitēm, gūstekne, Sionas meita!</p><p class='paragr'>Cik skaisti kalnos ir labās vēsts nesēja soļi! Viņš sludina mieru, vēstī labo, sludina pestīšanu un saka Sionai: „Tavs Dievs valda!” Tavu sargu balsis jau skan, tie visi gavilē, jo paši savām acīm redz, kā Kungs atgriežas Sionā!</p><p class='paragr'>Gavilējiet visas kopā, Jeruzalemes drupas, jo Kungs ir mierinājis savu tautu, atpircis Jeruzalemi! Kungs ir atsedzis savu svēto roku visu tautu acu priekšā, un visas zemes malas redzēs mūsu Dieva pestīšanu!</p><p class='paragr'></p>",
+            "atbildesReference": "sal. Izc 19, 10.11; At 7, 15; Dan 9, 24",
+            "vers1": "“Šķīstieties, Izraēļa dēli,” saka Kungs, “jo rītdien Kungs nokāps.”",
+            "resp": "Un noņems visas slimības",
+            "vers2": "Rītdien tiks izdeldēta zemes netaisnība, un pasaules Glābējs valdīs pār mums."
         },
         2: {
-            "lasijumstitle": "",
-            "lasijumaRef": "" + ai(),
-            "lasijumsNos": "",
-            "lasijumstext": "<p class='paragr'></p>",
-            "atbildesReference": "",
-            "vers1": "",
-            "resp": "",
-            "vers2": ""
+            "lasijumstitle": "No svētā Augustīna, bīskapa, sprediķiem",
+            "lasijumaRef": "(Sermo 185: PL 38, 997-999)" + ai('no latīņu val.'),
+            "lasijumsNos": "Patiesība ir uzdīgusi no zemes, un taisnība paskatījusies no debesīm",
+            "lasijumstext": "<p class='paragr'>Mosties, cilvēk, tevis dēļ Dievs ir kļuvis cilvēks! „Celies, kas guli, piecelies no mirušajiem, un Kristus tevi apgaismos.” Tevis dēļ, es atkārtoju, Dievs ir kļuvis cilvēks.</p><p class='paragr'>Tu paliktu miris uz mūžiem, ja Viņš nebūtu piedzimis laikā. Tu nekad netiktu atbrīvots no grēcīgās miesas, ja Viņš nebūtu pieņēmis grēcīgās miesas līdzību. Tevi uz mūžiem pārņemtu posts, ja tev netiktu parādīta šī žēlsirdība. Tu neatgūtu dzīvību, ja Viņš nebūtu dalījies tavā nāvē. Tu iznīktu, ja Viņš nenāktu tev palīgā. Tu ietu pazušanā, ja Viņš nebūtu atnācis.</p><p class='paragr'>Tādēļ ar prieku svinēsim mūsu pestīšanas un atpirkšanas atnākšanu. Svinēsim svētku dienu, kurā lielā un mūžīgā Diena no lielās un mūžīgās Dienas ir ienākusi šajā mūsu tik īsajā un pārejošajā dienā.</p><p class='paragr'>Viņš „mums ir kļuvis par taisnību, svētdarīšanu un atpirkšanu, lai, kā ir rakstīts, kas lepojas, tas lepojas Kungā.”</p><p class='paragr'>Tātad „patiesība ir uzdīgusi no zemes”, jo Kristus, kurš sacīja: „Es esmu patiesība,” ir piedzimis no Jaunavas. „Un taisnība paskatījusies no debesīm,” jo cilvēks, kas tic Viņam, kurš ir piedzimis, tiek attaisnots nevis pats no sevis, bet gan no Dieva.</p><p class='paragr'>„Patiesība ir uzdīgusi no zemes,” jo „Vārds kļuva miesa. Un taisnība paskatījusies no debesīm,” jo „ikviens labs devums un ikviena pilnīga dāvana nāk no augšienes.”</p><p class='paragr'>„Patiesība ir uzdīgusi no zemes” – miesa no Marijas. „Un taisnība paskatījusies no debesīm,” jo „cilvēks neko nevar saņemt, ja tas viņam nav dots no debesīm.”</p><p class='paragr'>„Ticībā attaisnoti, būsim mierā ar Dievu,” jo „taisnība un miers ir skūpstījušies.” Tas notiek „caur mūsu Kungu Jēzu Kristu,” jo „patiesība ir uzdīgusi no zemes. Caur Viņu mums ir arī pieeja šai žēlastībai, kurā mēs pastāvam, un mēs lepojamies cerībā uz Dieva godību.” Nav sacīts „uz mūsu godību”, bet gan „uz Dieva godību”, jo taisnība nav nākusi no mums, bet gan „paskatījusies no debesīm.” Tādēļ „kas lepojas”, lai lepojas nevis ar sevi, bet „Kungā.”</p><p class='paragr'>Tādēļ arī Kungam, kurš piedzima no Jaunavas, atskanēja eņģeļu slavas dziesma: „Gods Dievam augstumos, un miers virs zemes labas gribas cilvēkiem.”</p><p class='paragr'>No kurienes gan miers virs zemes, ja ne no tā, ka „patiesība ir uzdīgusi no zemes”, proti, Kristus ir piedzimis miesā? Un „Viņš ir mūsu miers, kas abus darījis par vienu,” lai mēs būtu labas gribas cilvēki, kurus cieši vieno vienotības saites.</p><p class='paragr'>Tādēļ priecāsimies par šo žēlastību, lai mūsu lepošanās būtu mūsu sirdsapziņas liecība, ka lepojamies nevis ar sevi, bet gan Kungā. Tādēļ arī ir sacīts: „Tu esi mana godība un pacel manu galvu.” Jo kāda gan vēl lielāka Dieva žēlastība varēja mums atspīdēt par to, ka Viņš savu viendzimušo Dēlu darīja par Cilvēka Dēlu, lai savukārt cilvēka dēlu darītu par Dieva dēlu?</p><p class='paragr'>Meklē nopelnu, meklē iemeslu, meklē taisnību un raugies, vai atradīsi ko citu kā vienīgi žēlastību.</p>",
+            "atbildesReference": "Is 11, 1.5.2",
+            "vers1": "Izaugs atvase no Jesses celma, un no viņa saknes uzplauks zieds.",
+            "resp": "Un taisnība būs saite ap viņa gurniem un uzticība – josta viņa viduklim.",
+            "vers2": "Un pār viņu dusēs Kunga Gars: gudrības un saprāta gars, padoma un stipruma gars."
         }
     }
 	}
