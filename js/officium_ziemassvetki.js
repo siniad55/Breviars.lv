@@ -45,7 +45,37 @@ var officiumHimnaKungaKristisana = '<p class="psalms1">Kad Jānis ļaudis krist�
 
 officium.ziemassvetki = {
     0: { // Ziemassvētku oktāva decembrī
-        25: {}, // Kristus dzimšana
+        25: {// Kristus dzimšana
+			"himna": "",
+			"ant1": "",
+			"ps1": "",
+			"ant2": "",
+			"ps2": "",
+			"ant3": "",
+			"ps3": "",
+			"atb1": "",
+			"atb2": "",
+			1: {
+				"lasijumstitle": "",
+				"lasijumaRef": "",
+				"lasijumsNos": "",
+				"lasijumstext": "",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			},
+			2: {
+				"lasijumstitle": "",
+				"lasijumaRef": "" + ai(),
+				"lasijumsNos": "",
+				"lasijumstext": "",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			}
+		},
         26: {}, // Sv. Stefans
         27: {}, // Sv. Jānis
         28: {}, // Sv. Nevainīgie bērniņi
