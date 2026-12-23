@@ -14,7 +14,7 @@ var officium_zs_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT."
 			"lasijumstitle": "",
 			"lasijumaRef": "",
 			"lasijumsNos": "",
-			"lasijumstext": "",
+			"lasijumstext": "<p class='paragr'></p>",
 			"atbildesReference": "",
 			"vers1": "",
 			"resp": "",
@@ -22,9 +22,9 @@ var officium_zs_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT."
 		},
 		2: {
 			"lasijumstitle": "",
-			"lasijumaRef": "" + ai(),
+			"lasijumaRef": "" + ai('no latīņu val.'),
 			"lasijumsNos": "",
-			"lasijumstext": "",
+			"lasijumstext": "<p class='paragr'></p>",
 			"atbildesReference": "",
 			"vers1": "",
 			"resp": "",
@@ -47,33 +47,33 @@ officium.ziemassvetki = {
     0: { // Ziemassvētku oktāva decembrī
         25: {// Kristus dzimšana
 			"himna": officiumHimnaZiemassvetki,
-			"ant1": "Kungs sacīja man: “Tu esi mans Dēls, šodien Es Tevi dzemdināju.”",
+			"ant1": "Kungs sacīja man: “Tu esi mans dēls, šodien es tevi dzemdināju.”",
 			"ps1": "psalms2",
-			"ant2": "Kungs iziet kā līgavainis no sava mājokļa.",
+			"ant2": "Kā līgavainis Kungs iziet no sava mājokļa.",
 			"ps2": "psalms19",
-			"ant3": "Uz Tavām lūpām ir izlijis daiļums, tāpēc Dievs ir svētījis Tevi uz mūžiem.",
+			"ant3": "Uz tavām lūpām ir izlijis daiļums, tāpēc Dievs ir svētījis tevi uz mūžiem.",
 			"ps3": "psalms45",
 			"atb1": "Vārds ir tapis miesa, alleluja.",
 			"atb2": "Un dzīvojis starp mums, alleluja.",
 			1: {
-				"lasijumstitle": "",
-				"lasijumaRef": "",
-				"lasijumsNos": "",
-				"lasijumstext": "",
-				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No pravieša Isaja grāmatas",
+				"lasijumaRef": "11, 1-10",
+				"lasijumsNos": "Jesses atvase",
+				"lasijumstext": "<p class='paragr'>Tā saka Kungs Dievs:</p><p class='paragr'>No Isaja celma izaugs dzinums, un no viņa saknes uzplauks atvase! Pār Viņu dusēs Kunga Gars – gudrības un saprāta gars, padoma un spēka gars, atziņas un dievbijības gars. Viņu piepildīs Kunga bijība. Viņš nespriedīs pēc tā, ko acīm redzējis, un nelems pēc tā, ko ausīm dzirdējis, bet nabagiem spriedīs taisnu tiesu un taisnīgi izšķirs zemes trūcīgo lietas. Ar savas mutes zizli Viņš sitīs zemi un ar savu lūpu dvesmu nonāvēs ļaundari.</p><p class='paragr'>Taisnība būs josta ap Viņa gurniem, un uzticība – josta ap Viņa krustiem.</p><p class='paragr'>Vilks mitīs kopā ar jēru, pantera gulēs kopā ar kazlēnu, teļš, lauvēns un nobarots vērsis būs līdzās, un mazs zēns tos ganīs.</p><p class='paragr'>Govs ganīsies kopā ar lāci, to mazuļi gulēs līdzās, un lauva ēdīs salmus kā vērsis.</p><p class='paragr'>Zīdainis spēlēsies pie odzes alas, un mazulis liks savu roku čūskas midzenī.</p><p class='paragr'>Neviens nedarīs ļaunu un neko nepostīs manā svētajā kalnā, jo zeme būs Kunga atziņas pilna, kā ūdeņi piepilda jūru.</p><p class='paragr'>Tajā dienā Isaja sakne kļūs par karogu tautām. Tautas Viņu meklēs, un Viņa atdusas vieta būs godības pilna.</p>",
+				"atbildesReference": "",//nav
+				"vers1": "Šodien mums Debesu Karalis ir labprāt piedzimis no Jaunavas, lai pazudušo cilvēku atgrieztu debesu valstībā:",
+				"resp": "Priecājas eņģeļu pulks, jo cilvēku dzimumam ir atspīdējusi mūžīgā pestīšana.",
+				"vers2": "Gods Dievam augstumos, un miers virs zemes labas gribas cilvēkiem."
 			},
 			2: {
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai(),
-				"lasijumsNos": "",
-				"lasijumstext": "",
+				"lasijumstitle": "No svētā Leona Lielā, pāvesta, sprediķiem",
+				"lasijumaRef": "(Sermo 1 in Nativitate Domini, 1-3: PL 54, 190-193)" + ai('no latīņu val.'),
+				"lasijumsNos": "Apzinies, kristieti, savu cieņu!",
+				"lasijumstext": "<p class='paragr'>Mīļotie, šodien ir piedzimis mūsu Pestītājs – priecāsimies! Nav vietas skumjām tur, kur dzimst Dzīvība, kas, uzvarējusi nāves bailes, piepilda mūs ar prieku par apsolīto mūžību.</p><p class='paragr'>Neviens nav izslēgts no līdzdalības šajā priekā, jo visiem ir viens kopīgs prieka iemesls: mūsu Kungs, grēka un nāves uzvarētājs, neatradis nevienu, kas būtu brīvs no vainas, ir nācis visus atbrīvot. Lai gavilē svētais, jo tuvojas viņa uzvaras palma! Lai priecājas grēcinieks, jo viņš tiek aicināts saņemt piedošanu! Lai iedrošinās pagāns, jo viņš tiek aicināts uz dzīvību!</p><p class='paragr'>Jo Dieva Dēls, iestājoties laika pilnībai, ko bija noteikusi Dieva nodoma neizdibināmā dziļuma gudrība, pieņēma cilvēka dabu, lai izlīgtu cilvēci ar tās Radītāju un lai velns, nāves aizsācējs, tiktu uzvarēts ar to pašu dabu, kuru viņš bija uzvarējis.</p><p class='paragr'>Tādēļ, Kungam piedzimstot, gavilējošie eņģeļi dzied: „Gods Dievam augstumos,” un pasludina: „Miers virs zemes labas gribas cilvēkiem.” Jo viņi redz, kā no visām pasaules tautām tiek celta debesu Jeruzaleme. Cik gan ļoti par šo neizsakāmo Dieva žēlsirdības darbu būtu jāpriecājas cilvēkiem viņu zemībā, ja par to tik ļoti priecājas eņģeļi savā augstībā!</p><p class='paragr'>Tādēļ, mīļotie, pateiksimies Dievam Tēvam caur Viņa Dēlu Svētajā Garā, jo Viņš savā lielajā žēlsirdībā, ar kuru mūs mīlēja, ir par mums apžēlojies un, „kad bijām miruši grēku dēļ, darīja mūs dzīvus līdz ar Kristu”, lai mēs Viņā kļūtu par jaunu radību, no jauna veidotu.</p><p class='paragr'>Tādēļ atmetīsim veco cilvēku līdz ar viņa darbiem un, kļuvuši līdzdalīgi Kristus dzimšanā, atteiksimies no miesas darbiem.</p><p class='paragr'>Apzinies, kristieti, savu cieņu un, kļuvis līdzdalīgs dievišķajā dabā, ar necienīgu dzīvesveidu neatgriezies agrākajā zemiskumā! Atceries, kas ir tava Galva un kādas Miesas loceklis tu esi! Atceries, ka esi izrauts no tumsas varas un pārcelts Dieva gaismā un valstībā!</p><p class='paragr'>Ar Kristības sakramentu tu esi kļuvis par Svētā Gara templi. Neaizdzen ar saviem ļaunajiem darbiem tik diženu Iemītnieku un nepakļauj sevi atkal velna verdzībai, jo tava izpirkšanas maksa ir Kristus Asinis.</p>",
 				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"vers1": "Šodien pie mums no debesīm ir nokāpis patiesais miers.",
+				"resp": "Šodien pār visu pasauli debesis ir kļuvušas žēlastības pārpilnas.",
+				"vers2": "Šodien ir uzaususi jaunās pestīšanas, senās sagatavošanas un mūžīgās svētlaimes diena."
 			}
 		},
         26: {}, // Sv. Stefans
