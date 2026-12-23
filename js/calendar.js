@@ -1403,6 +1403,16 @@ const lasijumastunda = function(){
 		: null;
 	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
+	//pagaidām
+	if (zsOktava && (
+    !zsLS?.ps1 ||
+    !zsLS?.[1] ||
+    !zsLS?.[2] ||
+    gads[d].liturgija == 'festum-0-SvGimene'
+)) {
+    lugsana.innerHTML = "<p>Lasījumu stundas teksti vēl nav pieejami.</p>";
+    return;
+}
 	
 	
 if (gads[d]?.lieldienas === undefined) {
