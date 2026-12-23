@@ -1405,14 +1405,14 @@ const lasijumastunda = function(){
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
 	//pagaidām
 	if (zsOktava && (
-    !zsLS?.ps1 ||
-    !zsLS?.[1] ||
-    !zsLS?.[2] ||
-    gads[d].liturgija == 'festum-0-SvGimene'
-)) {
-    lugsana.innerHTML = "<p>Lasījumu stundas teksti vēl nav pieejami.</p>";
-    return;
-}
+			!zsLS?.ps1 ||
+			!zsLS?.[1] ||
+			!zsLS?.[2] ||
+			gads[d].liturgija == 'festum-0-SvGimene'
+		)) {
+			lugsana.innerHTML = "<p>Lasījumu stundas teksti vēl nav pieejami.</p>";
+			return;
+		}
 	
 	
 if (gads[d]?.lieldienas === undefined) {
@@ -1690,9 +1690,6 @@ console.log("LS svētku teksti:", mm, dd);
 		else if (liturgiskaislaiks == 'advents') {
 				sel.innerHTML = velaisAdvents ? officiumHimnaAdvents16 : officiumHimnaAdvents;
 			}
-		else if (zsOktava) {
-				lasijums(i, "ziemassvetki", 0, zsDiena);
-			}
  		else if (liturgiskaislaiks == 'gavenis') {//console.log("Gavenis himna", nd, himnaOfficiumGavenisDarbadiena, himnaOfficiumGavenisSvetdiena);
 			if ( psn0 == 6) { console.log("Lielās nedēļas himna")
 				sel.innerHTML = himnaOfficiumLielaNedela;
@@ -1734,14 +1731,19 @@ console.log("LS svētku teksti:", mm, dd);
 	for (i=1; i <= 2; i++) {
 		var pirmaisotrais = (i ==1) ? 'I': 'II';
 		const festumvalue = officium?.festum?.[mm]?.[dd]?.[i];
+
 		if (festumvalue !== undefined) {
 			console.log(i, mm, dd, officium.festum[mm][dd][i].lasijumstitle);
-			lasijums( i, "festum", mm, dd);
+			lasijums(i, "festum", mm, dd);
+		}
+		else if (zsOktava) {
+			lasijums(i, "ziemassvetki", 0, zsDiena);
 		}
 		else if (velaisAdvents) {
 			lasijums(i, "advents", "advents", adventaDiena);
 		}
-		else { console.log("lasījums", i, psn, nd);
+		else {
+			console.log("lasījums", i, psn, nd);
 			lasijums(i, liturgiskaislaiks, psn, nd);
 		}
 	}
