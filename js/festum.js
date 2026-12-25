@@ -8408,6 +8408,7 @@ festum[12]={
 				"lugsimies": ""
 			}
 		},
+		//=>ziemasvetki.ls
 		25 : { // 25.dec. JĒZUS KRISTUS DZIMŠANA
 		},
 		26 : { // 26.dec.SV. STEFANS
