@@ -1629,7 +1629,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"atb2": "Un no viņa pilnības mēs visi esam ņēmuši.* ",
 				"atb3": "Un dzīvojis starp mums.",
 				"magbenant": "<span class='A'>Lūk, Kunga eņģelis parādījās Jāzepam sapnī, sacīdams: “Celies, ņem Bērnu un Viņa Māti un bēdz uz Ēģipti, un paliec tur, kamēr es tev pateikšu!”</span><span class='B'>Kad bija pagājušas Mozus likumā noteiktās viņu šķīstīšanās dienas, vecāki nesa Jēzu uz Jeruzalemi, lai Viņu stādītu Kunga priekšā.</span><span class='C'>Zēns Jēzus palika Jeruzalemē, un Viņa vecāki to nezināja. Domādami, ka Viņš ir starp ceļa biedriem, tie meklēja Viņu pie radiem un paziņām.</span>",
-				"lugumi": "Pielūgsim dzīvā Dieva Dēlu, kurš vēlējās kļūt par dēlu cilvēku ģimenē, atzīstot::",
+				"lugumi": "Pielūgsim dzīvā Dieva Dēlu, kurš vēlējās kļūt par dēlu cilvēku ģimenē, atzīstot:",
 				"resplugums": "- Kungs, Tu esi visu paraugs un Pestītājs!",
 				"lugums": {
 					"lugums1": "Tu vēlējies būt paklausīgs Marijai un Jāzepam, atklāj mums savstarpējas cieņas un paklausības vērtību.",

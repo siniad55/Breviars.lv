@@ -92,7 +92,7 @@ officium.ziemassvetki = {
 			1: {
 				"lasijumstitle": "No Apustuļu darbu grāmatas",
 				"lasijumaRef": "6, 8 – 7, 1-2.44-60; 8, 1",
-				"lasijumsNos": "Svētā Stefana moceklība",
+				"lasijumsNos": "Stefana moceklība",
 				"lasijumstext": "<p class='paragr'>Stefans, Dieva žēlastības un spēka pilns, darīja lielus brīnumus un zīmes tautā. Tad cēlās daži no tā sauktās brīvlaisto sinagogas – kirēnieši un aleksandrieši, kā arī Kilikijas un Āzijas jūdi – un sāka strīdēties ar Stefanu. Bet tie nespēja pretoties gudrībai un Garam, ar kādu viņš runāja.</p><p class='paragr'>Tad viņi pierunāja kādus vīrus sacīt: „Mēs esam dzirdējuši, ka viņš runā zaimojošus vārdus pret Mozu un Dievu.” Viņi sakūdīja tautu, vecajos un Rakstu mācītājus. Tie metās viņam virsū, sagrāba viņu un aizveda uz sinedriju. Viņi atveda viltus lieciniekus, kuri sacīja: „Šis cilvēks nemitējas runāt zaimus pret šo svēto vietu un bauslību. Mēs paši dzirdējām viņu sakām, ka Jēzus Nācarietis nopostīšot šo vietu un mainīšot ieražas, ko mums mantojumā devis Mozus.” Visi sinedrijā sēdošie uzlūkoja Stefanu un redzēja viņa vaigu kā eņģeļa vaigu.</p><p class='paragr'>Tad augstais priesteris vaicāja: „Vai tas tā ir?” Un viņš atbildēja: „Brāļi un tēvi, klausieties!</p><p class='paragr'>Mūsu tēviem tuksnesī bija liecības telts, kas bija darināta, kā Dievs Mozum bija pavēlējis, pēc parauga, ko viņš bija redzējis. Mūsu tēvi to pārņēma un kopā ar Jozuu ieveda to tautu zemēs, kuras Dievs bija padzinis viņu priekšā. Tur tā palika līdz Dāvida dienām. Viņš atrada žēlastību Dieva acīs un lūdza, lai varētu ierīkot mājokli Jēkaba Dievam. Bet Sālamans uzcēla Viņam namu.</p><p class='paragr'>Tomēr Visuaugstais nemīt cilvēku rokām darinātos namos, kā saka pravietis: ‘Debesis ir mans tronis, bet zeme – manu kāju pamesls. Kādu namu jūs man celsiet, saka Kungs, un kur būs mana atdusas vieta? Vai mana roka nav to visu darinājusi?’</p><p class='paragr'>Jūs, stūrgalvīgie, ar neapgraizītām sirdīm un ausīm, jūs vienmēr pretojaties Svētajam Garam – kā jūsu tēvi, tā arī jūs! Vai ir kāds pravietis, kuru jūsu tēvi nebūtu vajājuši? Viņi nonāvēja tos, kas jau iepriekš vēstīja par Taisnīgā nākšanu, bet jūs tagad esat kļuvuši par Viņa nodevējiem un slepkavām. Jūs saņēmāt bauslību ar eņģeļu starpniecību, bet to neievērojāt.”</p><p class='paragr'>To dzirdot, viņi savās sirdīs saniknojās un grieza zobus pret Stefanu. Bet viņš, Svētā Gara pilns, pacēla acis uz debesīm, redzēja Dieva godību un Jēzu stāvam pie Dieva labās rokas un sacīja: „Lūk, es redzu debesis atvērtas un Cilvēka Dēlu stāvam pie Dieva labās rokas.”</p><p class='paragr'>Bet viņi, skaļi kliegdami un aizspieduši ausis, visi reizē metās viņam virsū. Izdzinuši Stefanu ārpus pilsētas, tie viņu nomētāja ar akmeņiem. Liecinieki nolika savas drēbes pie kāda jaunekļa, vārdā Sauls, kājām.</p><p class='paragr'>Stefans lūdza: „Kungs Jēzu, pieņem manu garu!” Tad, nometies ceļos, viņš skaļā balsī sauca: „Kungs, nepieskaiti viņiem šo grēku!” To pateicis, viņš aizmiga.</p><p class='paragr'>Bet Sauls piekrita Stefana nonāvēšanai. Tajā dienā sākās lielas Jeruzalemes draudzes vajāšanas, un visi, izņemot apustuļus, izklīda pa Jūdejas un Samarijas zemēm. </p>",
 				"atbildesReference": "sal. Apd 7, 55-56.58 ",
 				"vers1": "Stefans, Dieva kalps, kuru jūdi nomētāja ar akmeņiem, redzēja atvērtas debesis. Viņš tās ieraudzīja un tajās iegāja.",
@@ -137,36 +137,36 @@ officium.ziemassvetki = {
 
 officium.festum[0].SvGimene = {// Svētās Ģimenes Lasījumu stunda
 	"himna": officiumHimnaSvetaGimene,
-	"ant1": "Kad Jēzus vecāki ienesa Bērnu, Simeons paņēma Viņu savās rokās un svētīja Dievu.",
+	"ant1": "Kad vecāki ienesa Bērnu Jēzu, Simeons paņēma to savās rokās un slavēja Dievu.",
 	"ps1": "psalms24",
 	"ant2": "Gudrie, iegājuši namā, atrada Bērnu kopā ar Mariju, Viņa Māti.",
 	"ps2": "psalms46",
-	"ant3": "Jāzeps piecēlās, naktī paņēma Bērnu un Viņa Māti un devās uz Ēģipti.",
+	"ant3": "Jāzeps piecēlies naktī paņēma Bērnu un Viņa Māti un devās uz Ēģipti.",
 	"ps3": "psalms87",
-	"atb1": "Visus tavus bērnus Es darīšu par Kunga mācekļiem.",
-	"atb2": "Un taviem bērniem būs pārpilns miers.",
+	"atb1": "Visi tavi dēli būs Kunga mācekļi.",
+	"atb2": "Un taviem dēliem labi klāsies.",
 	1: {
 		"lasijumstitle": "No svētā apustuļa Pāvila vēstules efeziešiem",
-		"lasijumaRef": "5, 21 – 6, 4",
-		"lasijumsNos": "Par kristīgo dzīvi ģimenē",
-		"lasijumstext": "",
+		"lasijumaRef": "<br>5, 21 – 6, 4",
+		"lasijumsNos": "Kristīgā dzīve ģimenē",
+		"lasijumstext": "<p class='paragr'>Brāļi! Pakļaujieties cits citam Kristus bijībā: jūs, sievas, – saviem vīriem kā Kungam, jo vīrs ir sievas galva, tāpat kā Kristus ir Baznīcas Galva, pats būdams savas Miesas Pestītājs. Kā Baznīca visās lietās pakļaujas Kristum, tāpat arī sievas saviem vīriem.</p><p class='paragr'>Jūs, vīri, mīliet savas sievas, tāpat kā Kristus ir mīlējis Baznīcu un pats sevi par to atdevis, lai to svētdarītu, šķīstot ar ūdens mazgāšanu un vārdu, lai nostādītu sev līdzās godības pilnu Baznīcu, bez traipa, grumbas vai kā tamlīdzīga – svētu un nevainojamu. Tāpat arī vīriem pienākas mīlēt savas sievas kā savu paša miesu. Kas mīl savu sievu, tas mīl sevi pašu, jo neviens nekad nav ienīdis savu miesu, bet gan to baro un lolo, tāpat kā Kristus Baznīcu, jo mēs esam Viņa Miesas locekļi.</p><p class='paragr'>Tādēļ cilvēks atstās savu tēvu un māti un pievienosies savai sievai, un abi būs viena miesa. Šis noslēpums ir liels, bet es runāju par Kristu un Baznīcu! Tomēr arī jūs ikviens mīliet savu sievu kā sevi pašu, un sieva lai ciena savu vīru.</p><p class='paragr'>Bērni, esiet paklausīgi saviem vecākiem Kungā, jo tas ir taisnīgi. Godā savu tēvu un māti – tas ir pirmais bauslis ar apsolījumu –, lai tev labi klātos un tu ilgi dzīvotu virs zemes. Un jūs, tēvi, nekaitiniet savus bērnus, bet audziniet viņus Kunga disciplīnā un pamācībā.</p>",
 		"atbildesReference": "Ef 6, 1-2a; Lk 2, 51",
-		"vers1": "",
-		"resp": "",
-		"vers2": ""
+		"vers1": "Bērni, esiet paklausīgi saviem vecākiem Kungā, jo tas ir taisnīgi.",
+		"resp": "Godā savu tēvu un māti.",
+		"vers2": "Jēzus aizgāja kopā ar Mariju un Jāzepu un nonāca Nācaretē, un bija viņiem paklausīgs."
 	},
 	2: {
-		"lasijumstitle": "No svētā pāvesta Pāvila VI uzrunām",
-		"lasijumaRef": "(Uzruna Nazaretē 1964. gada 5. janvārī)" + ai('no latīņu val.'),
-		"lasijumsNos": "Nazaretes piemērs",
-		"lasijumstext": "",
+		"lasijumstitle": "No svētā Pāvila VI, pāvesta, uzrunām",
+		"lasijumaRef": "<br>(Nazaretē 1964. gada 5. janvārī)" + ai('no latīņu val.'),
+		"lasijumsNos": "Nācaretes paraugs",
+		"lasijumstext": "<p class='paragr'>Nācaretes mājas ir skola, kurā mēs sākam iepazīt Kristus dzīvi, proti, Evaņģēlija skola.</p><p class='paragr'>Šeit mēs vispirms mācāmies vērot, klausīties, pārdomāt un dziļi izprast, kāds dziļš un noslēpumains spēks slēpjas šajā tik vienkāršajā, pazemīgajā un skaistajā Dieva Dēla atklāšanās veidā. Un, iespējams, pamazām mēs mācāmies arī Viņam līdzināties.</p><p class='paragr'>Šeit mēs apgūstam veidu un ceļu, kā vieglāk iepazīt Kristu. Šeit vispirms saprotam, cik svarīgi ir iedziļināties visā, kas saistīts ar Viņa mājošanu mūsu vidū un to savā ziņā ietver, proti, vietā, laikā, paražās, valodā, svētajos ritos, visbeidzot, visā, ko Jēzus izmantoja, lai atklātu sevi pasaulei. Šeit viss runā, visam ir sava nozīme.</p><p class='paragr'>Šeit, šajā skolā, mēs saprotam, kāpēc nepieciešama garīgā disciplīna, ja vēlamies sekot Evaņģēlija mācībai un kļūt par Kristus mācekļiem.</p><p class='paragr'>Ak, cik labprāt mēs atgrieztos savā bērnībā un no jauna uzticētos šai pazemīgajai un reizē cildenajai Nācaretes skolai! Cik dedzīgi mēs vēlētos līdzās Marijai atsākt mācības, lai iegūtu patiesu dzīves izpratni un iepazītu dievišķās patiesības!</p><p class='paragr'>Taču šeit mēs uzturamies vienīgi kā svētceļnieki un esam spiesti atteikties no vēlmes šajās mājās turpināt nekad līdz galam nepabeidzamās Evaņģēlija apguves mācības. Tomēr mēs neaiziesim, steigšus un it kā slepus nepaņēmuši līdzi dažas īsas Nācaretes māju pamācības.</p><p class='paragr'>Vispirms tās māca klusumu. Kaut mūsos no jauna atdzimtu cieņa pret klusumu, šo apbrīnojamo un nepieciešamo gara stāvokli, jo mūsu laikmeta nemierīgajā un pārlieku satrauktajā dzīvē mūs pārņem tik daudz trokšņu, saucienu un kliedzienu. Ak, Nācaretes klusum, māci mums koncentrēties uz labām domām, pievērsties gara dziļumiem un būt gataviem uzklausīt Dieva apslēptos nodomus un patieso skolotāju norādījumus! Māci mums, cik nepieciešama un vērtīga ir sagatavošanās, mācības, apcere, personiskās un iekšējās dzīves kārtība, kā arī lūgšana, kuru apslēptībā redz vienīgi Dievs.</p><p class='paragr'>Šeit mēs apgūstam arī ģimenes dzīves mācību. Lai Nācarete mums atgādina, kas ir ģimene, kas ir tās mīlestības kopība, tās cildenais un skaidrais skaistums, tās svētais un neaizskaramais raksturs! Lai tā mums parāda, cik svētīga ir audzināšana ģimenē, ko nekas cits nevar aizstāt, un māca, kāds ir ģimenes dabiskais uzdevums sabiedrības dzīvē.</p><p class='paragr'>Visbeidzot, šeit mēs apgūstam darba mācību. Ak, Nācaretes mājokli, galdnieka Dēla mājas! Šeit mēs visvairāk vēlamies izprast un godināt skarbo, tomēr pestījošo cilvēka darba likumu; šeit vēlamies atjaunot darba cieņu, lai to apzinātos ikviens; zem šī jumta vēlamies atcerēties, ka darbs nevar būt pašmērķis, bet savu brīvību un cildenumu tas iegūst ne tikai no tā, ko sauc par ekonomisko nozīmi, bet arī no vērtībām, kas to virza uz cildenu mērķi. Visbeidzot, šeit vēlamies sveikt visas pasaules strādniekus un parādīt viņiem diženo paraugu – viņu dievišķo Brāli, visu viņu taisnīgo centienu pravieti, mūsu Kungu Kristu.</p>",
 		"atbildesReference": "2 Kor 13, 11; Ef 5, 19; Kol 3, 23",
-		"vers1": "",
-		"resp": "",
-		"vers2": ""
+		"vers1": "Priecājieties, esiet pilnīgi, stipriniet garā cits citu, vienu domājiet, uzturiet mieru.",
+		"resp": "Dziedādami un teikdami Kungu savās sirdīs.",
+		"vers2": "Visu, ko jūs darāt, dariet no sirds it kā Kungam, nevis cilvēkiem."
 	}
 };
 
-officium.festum[0].Baptism = {// Kunga Kristīšanas Lasījumu stunda
+officium.festum[0].Baptism = {// Kunga Kristīšanas Lasījumu stunda <p class='paragr'></p>
 	
 };
