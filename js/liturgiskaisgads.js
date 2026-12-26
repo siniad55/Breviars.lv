@@ -406,13 +406,15 @@ const rubricella = function() {
 
     // MAINĪGĀS DIENAS NO const SOLEMNITIES	
     if (gads[d].datums.valueOf() == cal.gimene.valueOf()) {
-      sunday = "Sv. ĢIMENE – Jēzus, Marija, Jāzeps, svētki";
-      gads[d].krasa = "white";
-      gads[d].prior = 6;
-      gads[d].svetki = sunday;
-	  if ( gads[d].datums.getDay() == 5 ) gads[d].vesperesI = false; else gads[d].vesperesI = true;
-	  gads[d].liturgija = "festum-0-SvGimene";
-	  gads[d].N = "Sv. Ģimene";
+		sunday = "Sv. ĢIMENE – Jēzus, Marija, Jāzeps, svētki";
+		gads[d].krasa = "white";
+		gads[d].prior = 6;
+		gads[d].mobil = true;
+		gads[d].mobilValue = "SvGimene";
+		gads[d].svetki = sunday;
+		if ( gads[d].datums.getDay() == 5 ) gads[d].vesperesI = false; else gads[d].vesperesI = true;
+		gads[d].liturgija = "festum-0-SvGimene";
+		gads[d].N = "Sv. Ģimene";
     } 
     if (gads[d].datums.valueOf() == cal.epifany.valueOf()) {
 		sunday = "KUNGA EPIFĀNIJA, obligātas svinības";

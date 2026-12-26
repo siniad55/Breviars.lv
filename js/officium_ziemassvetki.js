@@ -80,27 +80,36 @@ officium.ziemassvetki = {
 			}
 		},
         26: {// sv. Stefans, pirmmoceklis, svētki
+			"himna": officiumHimnaStefans,
+			"ant1": "Stefans, Svētā Gara pilns, raudzīdamies debesīs, redzēja Dieva godību un Jēzu stāvam pie Tēva labās rokas.",
+			"ps1": mocekliem.ps1,
+			"ant2": "Stefans, nometies ceļos, skaļā balsī sauca: “Kungs Jēzu, nepieskaiti viņiem šo grēku!”",
+			"ps2": mocekliem.ps2,
+			"ant3": "Neviens nespēja pretoties gudrībai un Garam, kurā viņš runāja.",
+			"ps3": mocekliem.ps3,
+			"atb1": mocekliem.atb1,
+			"atb2": mocekliem.atb2,
 			1: {
-				"lasijumstitle": "",
-				"lasijumaRef": "",
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No Apustuļu darbu grāmatas",
+				"lasijumaRef": "6, 8 – 7, 1-2.44-60; 8, 1",
+				"lasijumsNos": "Svētā Stefana moceklība",
+				"lasijumstext": "<p class='paragr'>Stefans, Dieva žēlastības un spēka pilns, darīja lielus brīnumus un zīmes tautā. Tad cēlās daži no tā sauktās brīvlaisto sinagogas – kirēnieši un aleksandrieši, kā arī Kilikijas un Āzijas jūdi – un sāka strīdēties ar Stefanu. Bet tie nespēja pretoties gudrībai un Garam, ar kādu viņš runāja.</p><p class='paragr'>Tad viņi pierunāja kādus vīrus sacīt: „Mēs esam dzirdējuši, ka viņš runā zaimojošus vārdus pret Mozu un Dievu.” Viņi sakūdīja tautu, vecajos un Rakstu mācītājus. Tie metās viņam virsū, sagrāba viņu un aizveda uz sinedriju. Viņi atveda viltus lieciniekus, kuri sacīja: „Šis cilvēks nemitējas runāt zaimus pret šo svēto vietu un bauslību. Mēs paši dzirdējām viņu sakām, ka Jēzus Nācarietis nopostīšot šo vietu un mainīšot ieražas, ko mums mantojumā devis Mozus.” Visi sinedrijā sēdošie uzlūkoja Stefanu un redzēja viņa vaigu kā eņģeļa vaigu.</p><p class='paragr'>Tad augstais priesteris vaicāja: „Vai tas tā ir?” Un viņš atbildēja: „Brāļi un tēvi, klausieties!</p><p class='paragr'>Mūsu tēviem tuksnesī bija liecības telts, kas bija darināta, kā Dievs Mozum bija pavēlējis, pēc parauga, ko viņš bija redzējis. Mūsu tēvi to pārņēma un kopā ar Jozuu ieveda to tautu zemēs, kuras Dievs bija padzinis viņu priekšā. Tur tā palika līdz Dāvida dienām. Viņš atrada žēlastību Dieva acīs un lūdza, lai varētu ierīkot mājokli Jēkaba Dievam. Bet Sālamans uzcēla Viņam namu.</p><p class='paragr'>Tomēr Visuaugstais nemīt cilvēku rokām darinātos namos, kā saka pravietis: ‘Debesis ir mans tronis, bet zeme – manu kāju pamesls. Kādu namu jūs man celsiet, saka Kungs, un kur būs mana atdusas vieta? Vai mana roka nav to visu darinājusi?’</p><p class='paragr'>Jūs, stūrgalvīgie, ar neapgraizītām sirdīm un ausīm, jūs vienmēr pretojaties Svētajam Garam – kā jūsu tēvi, tā arī jūs! Vai ir kāds pravietis, kuru jūsu tēvi nebūtu vajājuši? Viņi nonāvēja tos, kas jau iepriekš vēstīja par Taisnīgā nākšanu, bet jūs tagad esat kļuvuši par Viņa nodevējiem un slepkavām. Jūs saņēmāt bauslību ar eņģeļu starpniecību, bet to neievērojāt.”</p><p class='paragr'>To dzirdot, viņi savās sirdīs saniknojās un grieza zobus pret Stefanu. Bet viņš, Svētā Gara pilns, pacēla acis uz debesīm, redzēja Dieva godību un Jēzu stāvam pie Dieva labās rokas un sacīja: „Lūk, es redzu debesis atvērtas un Cilvēka Dēlu stāvam pie Dieva labās rokas.”</p><p class='paragr'>Bet viņi, skaļi kliegdami un aizspieduši ausis, visi reizē metās viņam virsū. Izdzinuši Stefanu ārpus pilsētas, tie viņu nomētāja ar akmeņiem. Liecinieki nolika savas drēbes pie kāda jaunekļa, vārdā Sauls, kājām.</p><p class='paragr'>Stefans lūdza: „Kungs Jēzu, pieņem manu garu!” Tad, nometies ceļos, viņš skaļā balsī sauca: „Kungs, nepieskaiti viņiem šo grēku!” To pateicis, viņš aizmiga.</p><p class='paragr'>Bet Sauls piekrita Stefana nonāvēšanai. Tajā dienā sākās lielas Jeruzalemes draudzes vajāšanas, un visi, izņemot apustuļus, izklīda pa Jūdejas un Samarijas zemēm. </p>",
+				"atbildesReference": "sal. Apd 7, 55-56.58 ",
+				"vers1": "Stefans, Dieva kalps, kuru jūdi nomētāja ar akmeņiem, redzēja atvērtas debesis. Viņš tās ieraudzīja un tajās iegāja.",
+				"resp": "Svētīgs cilvēks, kuram debesis atvērās.",
+				"vers2": "Kad pār viņu ar troksni gāzās akmeņu krusa, debesu pils augstumos viņam atmirdzēja dievišķā gaisma."
 			},
 			2: {
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai('no latīņu val.'),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Ruspes Fulgencija, bīskapa, sprediķiem",
+				"lasijumaRef": "(Sermo 3, 1-3.5-6: CCL 91 A, 905-909)" + ai('no latīņu val.'),
+				"lasijumsNos": "Mīlestības ieroči",
+				"lasijumstext": "<p class='paragr'>Vakar mēs svinējām mūsu mūžīgā Ķēniņa piedzimšanu laikā, bet šodien svinam Viņa kareivja uzvaras pilnās ciešanas.</p><p class='paragr'>Vakar mūsu Ķēniņš, tērpies miesas ķēnišķīgajā tērpā, iznāca no Jaunavas klēpja un labvēlīgi apmeklēja pasauli, bet šodien Viņa kareivis, atstājis miesas mājokli, kā uzvarētājs devās uz debesīm.</p><p class='paragr'>Mūsu Ķēniņš, lai gan ir Visaugstais, mūsu dēļ nāca pazemībā, tomēr Viņš nevarēja nākt tukšām rokām. Viņš atnesa saviem kareivjiem lielu dāvanu, ar kuru tos ne vien bagātīgi apveltīja, bet arī stiprināja, lai tie cīņā paliktu neuzvarami. Viņš atnesa mīlestības dāvanu, kas cilvēkus vestu uz līdzdalību dievišķajā dabā.</p><p class='paragr'>To, ko Viņš atnesa, Viņš arī izdalīja, pats neko nezaudēdams. Viņš brīnumainā veidā bagātināja savu ticīgo nabadzību, pats palikdams neizsmeļamu dārgumu pilns.</p><p class='paragr'>Tā pati mīlestība, kas Kristu no debesīm atveda uz zemi, Stefanu no zemes pacēla debesīs. Mīlestība, kas vispirms atklājās Ķēniņā, pēc tam iemirdzējās arī Viņa kareivī.</p><p class='paragr'>Lai Stefans būtu cienīgs saņemt vainagu, ko apzīmē viņa vārds, viņa ierocis bija mīlestība, un ar to viņš visur uzvarēja. Dieva mīlestības dēļ viņš nepiekāpās saniknotajiem jūdiem, bet tuvākmīlestības dēļ aizlūdza par saviem vajātājiem. Mīlestības dēļ viņš norāja maldos esošos, lai tie labotos, un mīlestības dēļ lūdza, lai viņa vajātāji netiktu sodīti.</p><p class='paragr'>Mīlestības spēka stiprināts, viņš uzvarēja nežēlīgo vajātāju Saulu un to, kurš virs zemes bija viņa vajātājs, iemantoja par savas debesu svētlaimes līdzdalībnieku. Šī svētā un nenogurstošā mīlestība vēlējās ar lūgšanām iemantot tos, kurus ar pamudinājumiem nebija spējusi atgriezt.</p><p class='paragr'>Un, lūk, tagad Pāvils priecājas kopā ar Stefanu, kopā ar Stefanu bauda Kristus spožumu, kopā ar Stefanu gavilē un kopā ar Stefanu valda. Tur, kur Stefans bija nonācis pirmais, Pāvilam piekrītot viņa nonāvēšanai, vēlāk nonāca arī Pāvils, Stefana lūgšanu atbalstīts.</p><p class='paragr'>Cik patiesa ir šī dzīve, mani brāļi, kurā Pāvils vairs nekaunas par Stefana nonāvēšanu, bet Stefans priecājas par Pāvila līdzdalību debesu svētlaimē, jo mīlestība gavilē viņos abos! Mīlestība Stefanā uzvarēja viņa vajātāju nežēlību, mīlestība Pāvilā apsedza daudzos grēkus, un mīlestība viņiem abiem ļāva iemantot debesu valstību.</p><p class='paragr'>Tātad mīlestība ir visu labumu avots un sākums, drošs patvērums un ceļš, kas ved uz debesīm. Kas iet mīlestībā, tas nevar nedz nomaldīties, nedz bīties. Tā viņu vada, tā viņu sargā, tā viņu aizved līdz mērķim.</p><p class='paragr'>Tādēļ, brāļi, tā kā Kristus ir uzcēlis mīlestības kāpnes, pa kurām ikviens kristietis var uzkāpt debesīs, stingri turieties pie tīras mīlestības, parādiet to cits citam un, tajā pieaugot, kāpiet arvien augstāk.</p>",
+				"atbildesReference": "",//nav
+				"vers1": "Vakar Kungs piedzima virs zemes, lai Stefans piedzimtu debesīm; Viņš ienāca pasaulē.",
+				"resp": "Lai Stefans ieietu debesīs.",
+				"vers2": "Vakar mūsu Ķēniņš, tērpies miesas ķēnišķīgajā tērpā, iznāca no Jaunavas klēpja un labpatika Viņam apmeklēt pasauli."
 			}
-		}, // Sv. Stefans
+		},
         27: {}, // Sv. Jānis
         28: {}, // Sv. Nevainīgie bērniņi
         29: {},
@@ -126,10 +135,38 @@ officium.ziemassvetki = {
     }
 };
 
-officium.festum[0].SvGimene = {
-    // Svētās Ģimenes Lasījumu stunda
+officium.festum[0].SvGimene = {// Svētās Ģimenes Lasījumu stunda
+	"himna": officiumHimnaSvetaGimene,
+	"ant1": "Kad Jēzus vecāki ienesa Bērnu, Simeons paņēma Viņu savās rokās un svētīja Dievu.",
+	"ps1": "psalms24",
+	"ant2": "Gudrie, iegājuši namā, atrada Bērnu kopā ar Mariju, Viņa Māti.",
+	"ps2": "psalms46",
+	"ant3": "Jāzeps piecēlās, naktī paņēma Bērnu un Viņa Māti un devās uz Ēģipti.",
+	"ps3": "psalms87",
+	"atb1": "Visus tavus bērnus Es darīšu par Kunga mācekļiem.",
+	"atb2": "Un taviem bērniem būs pārpilns miers.",
+	1: {
+		"lasijumstitle": "No svētā apustuļa Pāvila vēstules efeziešiem",
+		"lasijumaRef": "5, 21 – 6, 4",
+		"lasijumsNos": "Par kristīgo dzīvi ģimenē",
+		"lasijumstext": "",
+		"atbildesReference": "Ef 6, 1-2a; Lk 2, 51",
+		"vers1": "",
+		"resp": "",
+		"vers2": ""
+	},
+	2: {
+		"lasijumstitle": "No svētā pāvesta Pāvila VI uzrunām",
+		"lasijumaRef": "(Uzruna Nazaretē 1964. gada 5. janvārī)" + ai('no latīņu val.'),
+		"lasijumsNos": "Nazaretes piemērs",
+		"lasijumstext": "",
+		"atbildesReference": "2 Kor 13, 11; Ef 5, 19; Kol 3, 23",
+		"vers1": "",
+		"resp": "",
+		"vers2": ""
+	}
 };
 
-officium.festum[0].Baptism = {
-    // Kunga Kristīšanas Lasījumu stunda
+officium.festum[0].Baptism = {// Kunga Kristīšanas Lasījumu stunda
+	
 };

@@ -6073,6 +6073,8 @@ var officium = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svēt
 			}
 		}
 		// visām dienām ir svētdienas lūgšana
+
+
 	},
 	"gavenis" : {
 		"psalmodijs":{
