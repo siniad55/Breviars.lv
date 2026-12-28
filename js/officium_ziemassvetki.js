@@ -1,12 +1,12 @@
 var officium_zs_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svētdienās un svinībās Te Deum </p><p class='paragr'>
 /* Struktūra </p><p class='paragr'> <span class='Lieldienas'>, alleluja</span>
 		25: { // Kristus dzimšana
-			"himna": "",
+			"himna": officiumHimnaZiemassvetki,
 			"ant1": "",
-			"ps1": "",
 			"ant2": "",
-			"ps2": "",
 			"ant3": "",
+			"ps1": "",
+			"ps2": "",
 			"ps3": "",
 			"atb1": "",
 			"atb2": "",
@@ -110,7 +110,7 @@ officium.ziemassvetki = {
 				"vers2": "Vakar mūsu Ķēniņš, tērpies miesas ķēnišķīgajā tērpā, iznāca no Jaunavas klēpja un labpatika Viņam apmeklēt pasauli."
 			}
 		},
-        27: {// Sv. Jānis
+        27: {// Sv. Jānis, apustulis un evaņģēlists, svētki
 			"himna": officiumHimnaJanis,
 			"ant1": "Jānis liecināja par Dieva Vārdu un par Jēzu Kristu – par visu, ko viņš redzēja.",
 			"ps1": apustuliem.ps1,
@@ -172,9 +172,99 @@ officium.ziemassvetki = {
 				"vers2": "Viņi krita uz sava vaiga troņa priekšā un slavēja To, kurš dzīvo mūžu mūžos."
 			}
 		}, 
-        29: {},
-        30: {},
-        31: {}
+        29: {
+			"himna": officiumHimnaZiemassvetki,
+			"ant1": "Debespulku Kungs ir ar mums, Jēkaba Dievs ir mums aizstāvis.",
+			"ant3": "Kunga dienās uzplauks pilnīgs miers, un Viņš valdīs.",	
+			"ant2": "Kungs izglābs dzīvību nabagiem.",	
+			"ps1": "psalms46",
+			"ps2": "psalms72I",
+			"ps3": "psalms72II",
+			"atb1": "Gani, Viņu ieraudzījuši, pārliecinājās par vārdu,",
+			"atb2": "Kas viņiem bija sacīts par Bērnu.",
+			1: {
+				"lasijumstitle": "Svētā apustuļa Pāvila vēstules kolosiešiem sākums",
+				"lasijumaRef": "Kol 1, 1-14",
+				"lasijumsNos": "Pateicība un lūgšana",
+				"lasijumstext": "<p class='paragr'>Pāvils, pēc Dieva gribas Jēzus Kristus apustulis, un Timotejs, mūsu brālis, sūta sveicienu Kolosās dzīvojošiem svētajiem un uzticamajiem brāļiem Kristū: žēlastība jums un miers no Dieva, mūsu Tēva!</p><p class='paragr'>Mēs pateicamies Dievam, mūsu Kunga Jēzus Kristus Tēvam, un lūdzam par jums bez mitas, jo dzirdējām par jūsu ticību Kristū Jēzū un par jūsu mīlestību pret visiem svētajiem tās cerības dēļ, kas jums noglabāta debesīs. Par to jūs jau agrāk esat dzirdējuši evaņģēlija patiesajā vārdā, kas ir pie jums un nes augļus un pieaug spēkā visā pasaulē – tāpat kā tas pieaug jūsos kopš tās dienas, kad dzirdējāt un aptvērāt Dieva žēlastību patiesībā. To visu jūs iemācījāties, pateicoties Epafram, mūsu mīļotajam darbabiedram, kas ir uzticams Kristus kalpotājs jūsu labā. Viņš arī mums pastāstīja par jūsu mīlestību Garā.</p><p class='paragr'>Tādēļ arī mēs kopš tās dienas, kad to dzirdējām, nemitējāmies par jums aizlūgt un lūgt, lai jūs tiktu piepildīti ar Viņa gribas atziņu visā gudrībā un garīgā izpratnē, lai jūs dzīvotu Kunga cienīgi un vienmēr Viņu iepriecinātu, ikvienā labā darbā nesdami augļus un augdami Dieva atziņā, tādējādi tapdami spēcīgāki Viņa godības spēkā, pieaugot izturībā un pacietībā. Mēs ar prieku pateicamies Tēvam, kas mūs dara cienīgus saņemt savu daļu svēto mantojuma gaismā un kas mūs izrāva no tumsas varas un ieveda sava mīļotā Dēla valstībā – Viņā mums ir izpirkšana un grēku piedošana.</p>",
+				"atbildesReference": "Kol 1, 12.13; Jk 1, 17",
+				"vers1": "Pateiksimies Dievam Tēvam.",
+				"resp": "Viņš mūs izrāva no tumsības varas un pārcēla sava mīļotā Dēla valstībā.",
+				"vers2": "Viss labais, ko mēs saņemam, un visas pilnīgās dāvanas nāk no augšienes, tās nolaižas no gaismas Tēva."
+			},
+			2: {
+				"lasijumstitle": "No svētā Bernarda, abata, sprediķiem",
+				"lasijumaRef": "(Sermo 1 in Epiphania Domini, 1-2: PL 133, 141-143)" + ai('no latīņu val.'),
+				"lasijumsNos": "Laika pilnībā atnāca arī dievišķības pilnība",
+				"lasijumstext": "<p class='paragr'>„Atklājās mūsu Pestītāja Dieva labestība un mīlestība pret cilvēkiem.” Pateicība Dievam, caur kuru mums tik bagātīgi tiek dāvāts mierinājums šajā svētceļojumā, šajā trimdā, šajā postā.</p><p class='paragr'>Pirms atklājās Viņa mīlestība pret cilvēkiem, Viņa labestība palika apslēpta. Tomēr tā pastāvēja jau iepriekš, jo arī Kunga žēlsirdība ir no mūžības. Bet kā gan varēja iepazīt tik lielu labestību? Tā tika apsolīta, bet vēl nebija pieredzēta, tādēļ daudzi tai neticēja. Jo „daudzkārt un dažādos veidos Kungs runāja caur praviešiem.” Viņš sacīja: „Es domāju miera, nevis posta domas.” Bet ko atbildēja cilvēks, kurš pieredzēja postu un nepazina mieru? Cik ilgi jūs atkārtosiet: „Miers, miers, bet miera nav?” Tādēļ „miera vēstneši rūgti raudāja,” sacīdami: „Kungs, kas ir ticējis tam, ko esam dzirdējuši?” Bet tagad lai cilvēki tic vismaz savām acīm, jo „Dieva liecības ir kļuvušas ļoti ticamas.” Lai tas nepaliktu apslēpts pat aptumšotam skatienam, „Viņš saulē uzcēla savu telti.”</p><p class='paragr'>Lūk, miers – nevis apsolīts, bet atsūtīts; nevis atlikts, bet dots; nevis pravietots, bet jau klātesošs. Lūk, Dievs Tēvs ir sūtījis uz zemi it kā maisu, pilnu ar savu žēlsirdību; maisu, kas, es saku, ciešanu laikā tiks pārplēsts, lai izplūstu tajā apslēptā mūsu izpirkšanas maksa; maisu, kas, kaut arī mazs, tomēr ir pilns. Patiesi, „mazs bērns mums ir dots,” taču Viņā „mājo visa dievišķības pilnība.” Jo, kad pienāca laika pilnība, atnāca arī dievišķības pilnība. Viņš nāca miesā, lai tādējādi kļūtu redzams miesīgiem cilvēkiem un, Viņam parādoties cilvēka veidolā, tiktu iepazīta Viņa labestība. Jo tur, kur kļūst pazīstama Dieva cilvēcība, Viņa labestība vairs nevar palikt apslēpta. Kā gan Viņš būtu varējis vēl vairāk atklāt savu labestību, ja ne pieņemdams manu miesu? Es saku – manu miesu, nevis Ādama miesu, proti, ne tādu, kāda tā bija Ādamam pirms grēkā krišanas.</p><p class='paragr'>Kas gan vēl skaidrāk atklāj Viņa žēlsirdību kā tas, ka Viņš uzņēmās mūsu postu? Kas gan pauž lielāku mīlestību kā tas, ka Dieva Vārds mūsu dēļ ir tapis par sienu? „Kungs, kas ir cilvēks, ka Tu viņu ievēro? Kādēļ Tu pievērs viņam savu sirdi?” No tā lai cilvēks saprot, cik ļoti Dievs par viņu rūpējas; lai viņš zina, ko Dievs par viņu domā un ko pret viņu izjūt. Ak, cilvēk, nejautā par to, ko tu ciet, bet gan par to, ko Viņš ir izcietis. No tā, par ko Viņš tevis dēļ ir kļuvis, atzīsti, cik dārgs tu Viņam esi, lai Viņa cilvēcībā tev atklātos Viņa labestība. Jo mazāks Viņš kļuva savā cilvēcībā, jo lielāku labestību Viņš parādīja; un, jo zemāks Viņš kļuva manis dēļ, jo dārgāks Viņš man ir. „Atklājās mūsu Pestītāja Dieva labestība un mīlestība pret cilvēkiem,” saka apustulis. Patiesi liela un acīmredzama ir Dieva labestība un mīlestība pret cilvēkiem! Un lielu labestības zīmi ir atklājis tas, kurš gādāja, lai cilvēkmīlestībai tiktu pievienots arī Dieva vārds.</p>",
+				"atbildesReference": "Ef 1, 5-6a; Rom 8, 29",
+				"vers1": "Dievs jau iepriekš nolēma mūs pieņemt par saviem bērniem caur Jēzu Kristu.",
+				"resp": "Saskaņā ar savas gribas lēmumu, lai tiktu slavēta Viņa godības pilnā žēlastība.",
+				"vers2": "Tos, kurus Viņš iepriekš pazina, tos arī nozīmēja kļūt līdzīgiem sava Dēla attēlam."
+			}
+		},
+        30: {
+			"himna": officiumHimnaZiemassvetki,
+			"ant1": "Patiesība ir uzdīgusi no zemes, un taisnība raudzījusies no debesīm.",
+			"ant2": "Žēlsirdība un patiesība ies Tavā priekšā, Kungs. ",
+			"ant3": "Viņš piesauks mani: Tu esi mans Tēvs, alleluja.",
+			"ps1": "psalms85",
+			"ps2": "psalms89I",
+			"ps3": "psalms89I",
+			"atb1": "Kungs ir darījis zināmu, alleluja.",
+			"atb2": "Savu pestīšanu, alleluja.",
+			1: {
+				"lasijumstitle": "No svētā apustuļa Pāvila vēstules kolosiešiem",
+				"lasijumaRef": "Kol 1, 15 – 2, 3",
+				"lasijumsNos": "Kristus – Baznīcas galva; Pāvils – tās kalps",
+				"lasijumstext": "<p class='paragr'>Brāļi! Kristus Jēzus ir neredzamā Dieva attēls, visas radības pirmdzimtais, jo Viņā ir radīts viss debesīs un virs zemes – redzamais un neredzamais – ķēniņu troņi, valdīšanas, valdības un varas. Visas lietas ir radītas caur un uz Viņu. Viņš ir pirms visa, un viss ir dibināts Viņā – Viņš ir savas miesas, Baznīcas, galva. Viņš ir sākums, pirmdzimtais no mirušajiem, lai visā Viņš būtu pirmais, jo visai pilnībai labpatika iemājot Viņā. Caur Viņu visam ir izlīgums Viņā; caur Viņa krusta asinīm ir samierināts viss, kas uz zemes un debesīs.</p><p class='paragr'>Arī jūs reiz bijāt atsvešināti un naidīgi noskaņoti, ļaunajos darbos iegrimuši; bet tagad Viņš ir devis izlīgumu caur savu nāvi cilvēciskajā miesā, lai jūs nostādītu savā priekšā svētumam izredzētus, neaptraipītus un nevainojamus, ja vien jūs paliksiet ticībā – likti uz droša pamata un neizkustināmi no cerības, kas ir evaņģēlijā, ko jūs esat dzirdējuši. Tas ir pasludināts visai radībai zem debess. Un es, Pāvils, nu esmu kļuvis šā evaņģēlija kalps.</p><p class='paragr'>Tagad es priecājos savās ciešanās par jums, savā miesā vēl papildinādams to, kas atlicis no Kristus ciešanām par Viņa miesu, kas ir Baznīca. Par tās kalpotāju es esmu kļuvis pēc Dieva uzdevuma, kas man ir uzticēts jūsu dēļ, lai jūsos piepildītos Dieva vārds – noslēpums, kas no laiku laikiem paaudžu paaudzēs bijis apslēpts, bet tagad atklāts Viņa svētajiem. Dievs ir gribējis tiem darīt zināmu, cik bagātīga ir šā noslēpuma godība starp pagāniem. Šis noslēpums ir Kristus jūsu vidū, godības cerība, ko mēs pasludinām, mudinot un mācot cilvēkus visā gudrībā, lai ikvienu cilvēku darītu pilnīgu Kristū. Šā mērķa dēļ es pūlos un cīnos tik spēcīgi, cik Viņš manī darbojas ar savu spēku.</p><p class='paragr'>Es gribu, lai jūs zinātu, cik liela cīņa man ir jāizcīna par jums un par tiem, kas ir Lāodikejā, un par pārējiem, kas mani nepazīst pēc izskata; lai viņu sirdis tiktu iepriecinātas, vienotas mīlestībā un visā atziņas bagātībā, ka izprastu Dieva noslēpumu – Kristu; Viņā ir apslēpti visi gudrības un atziņas krājumi.</p>",
+				"atbildesReference": "Kol 1, 18.17",
+				"vers1": "Kristus ir miesas, Baznīcas, galva, pirmdzimtais no mirušajiem.",
+				"resp": "Lai visā Viņš būtu pirmais.",
+				"vers2": "Viņš ir pirms visa, un viss ir dibināts Viņā."
+			},
+			2: {
+				"lasijumstitle": "No svētā Hipolīta, priestera, traktāta “Par visu herēžu atspēkošanu”",
+				"lasijumaRef": "(Cap. 10, 33-34: PG 16, 3452-3453)" + ai('no latīņu val.'),
+				"lasijumsNos": "Vārds, kas tapa miesa, mūs dievišķo",
+				"lasijumstext": "<p class='paragr'>Mēs neticam tukšiem vārdiem, mūs neaizrauj pēkšņi sirds saviļņojumi un nevaldzina daiļrunības pievilcība, bet mēs ticam vārdiem, kas izteikti dievišķā spēkā.</p><p class='paragr'>Šos vārdus Dievs pavēlēja Vārdam izteikt, un Vārds tos pasludināja, ar tiem novērsdams cilvēku no nepaklausības, nevis ar varu pakļaudams viņu verdzībai, bet aicinādams viņu brīvi un pēc paša gribas izvēlēties.</p><p class='paragr'>Šo Vārdu Tēvs sūtīja laiku beigās, nevēlēdamies, lai Viņš vairs runātu caur pravieti, nedz lai Viņu nāktos iepazīt no neskaidra pasludinājuma, bet pavēlēdams Viņam parādīties acīm redzamā veidā, lai pasaule, Viņu redzot, tiktu izglābta.</p><p class='paragr'>Mēs zinām, ka šis Vārds pieņēma miesu no Jaunavas un jaunā veidolā nesa sevī veco cilvēku. Mēs zinām, ka šis cilvēks tika veidots no tā paša māla kā mēs, jo, ja Viņš nebūtu veidots no tā paša māla, veltīgi Viņš mums pavēlētu sekot Viņam kā Skolotājam. Ja šim cilvēkam būtu cita būtība, kādēļ Viņš no manis, kas esmu piedzimis vājš, prasa to pašu, un kā gan Viņš tad būtu labs un taisnīgs?</p><p class='paragr'>Lai Viņu neuzskatītu par atšķirīgu no mums, Viņš panesa arī darba grūtības, vēlējās piedzīvot izsalkumu, neatteicās ciest slāpes, atpūtās miegā, nepretojās ciešanām, pakļāvās nāvei un atklāja savu augšāmcelšanos, visā tajā kā pirmos augļus upurēdams savu cilvēcību, lai tu ciešanās nezaudētu drosmi, bet, atzīdams sevi par cilvēku, arī tu gaidītu to, ko Dievs Viņam ir dāvājis.</p><p class='paragr'>Kad būsi iepazinis patieso Dievu, tev būs nemirstīga un neiznīcīga miesa līdz ar dvēseli, un tu, kas esi dzīvojis virs zemes un iepazinis debesu Karali, iegūsi debesu valstību. Tu būsi līdzdalīgs Dievā un Kristus līdzmantinieks, tevi vairs nesaistīs iekāres, kaislības un slimības, jo tu esi kļuvis par dievu.</p><p class='paragr'>Visu ļaunumu, ko tu kā cilvēks esi pārcietis, Dievs tev deva, jo tu esi cilvēks; bet to, kas piederas Dievam, Dievs ir apsolījis tev dāvāt, kad būsi dievišķots un kļuvis nemirstīgs. Tātad „iepazīsti pats sevi,” iepazīdams Dievu, kas tevi radījis, jo tam, kuru Viņš ir aicinājis, ir dots iepazīt un tikt iepazītam.</p><p class='paragr'>Tādēļ nestrīdieties savā starpā un nevilcinieties atgriezties. Jo Kristus „ir Dievs pār visu,” kurš nolēma nomazgāt cilvēku grēku, darīdams veco cilvēku par jaunu. Jau no iesākuma Viņš cilvēku nosauca par savu attēlu un, pieņemdams cilvēka veidolu, parādīja, cik ļoti Viņš tevi mīl. Kad būsi paklausījis Viņa stingrajiem baušļiem un kļuvis par labu Labā atdarinātāju, tu kļūsi Viņam līdzīgs un Viņš tevi pagodinās. Jo Dievs nav nabags – Viņš arī tevi ir darījis par dievu savai godībai.</p>",
+				"atbildesReference": "Jņ 1, 14; Bar 3, 38",
+				"vers1": "Vārds tapa miesa un mājoja mūsu vidū.",
+				"resp": "Un mēs skatījām Viņa godību, tādu godību kā Tēva Viendzimušajam, kas pilns žēlastības un patiesības.",
+				"vers2": "Viņš parādījās virs zemes un dzīvoja starp cilvēkiem."
+			}
+		},
+        31: {
+			"himna": officiumHimnaZiemassvetki,
+			"ant1": "Lai līksmo debesis un gavilē zeme Kunga priekšā, jo Viņš nāk.",
+			"ant2": "Gaisma ir uzaususi taisnīgajam un prieks tiem, kam skaidra sirds, alleluja.",
+			"ant3": "Kungs ir darījis zināmu savu pestīšanu, alleluja. ",
+			"ps1": "psalms96",
+			"ps2": "psalms97",
+			"ps3": "psalms98",
+			"atb1": "Šajās pēdējās dienās Dievs ir runājis uz mums caur Dēlu.",
+			"atb2": "Caur kuru Viņš arī radījis visu pasauli.",
+			1: {
+				"lasijumstitle": "No svētā apustuļa Pāvila vēstules kolosiešiem",
+				"lasijumaRef": "Kol 2, 4-15",
+				"lasijumsNos": "Mūsu ticība Kristum",
+				"lasijumstext": "<p class='paragr'>Brāļi! To es jums saku, lai neviens, pārliecinoši runādams, jūs nepieviltu. Ja arī pats neesmu klāt, tomēr garā es esmu kopā ar jums, vērodams ar prieku, ka jūs stipri un nelokāmi stāvat savā ticībā uz Kristu.</p><p class='paragr'>Kā jūs esat pieņēmuši Kristu Jēzu par Kungu, tā Viņā arī dzīvojiet, iesakņojieties, topiet kā nams, kas uz Viņa būvēts, esiet ticībā stipri, kā esat mācīti, pāri plūzdami pateicībā.</p><p class='paragr'>Raugieties, ka neviens jūs nesagūsta ar prātošanu un tukšu maldināšanu, kas pamatojas cilvēku iedibinātās tradīcijās un pasaules pirmspēkos, bet ne Kristū. Viņā mājo visa Dieva pilnība miesā, un jums ir dota pilnība Viņā, kas ir galva ikvienai valdīšanai un varai. Viņā jūs esat saņēmuši arī apgraizīšanu – ne to, kas rokām veikta, bet, atbrīvoti no miesas dabas, jūs esat saņēmuši apgraizīšanu Kristū: jūs esat līdz ar Viņu apbedīti Kristībā, kurā arī jūs caur ticību esat augšāmcelti Dieva spēkā, Tā spēkā, kas Viņu atmodināja no mirušajiem. Jūs, kas bijāt miruši savos grēkos un miesā neapgraizīti, Dievs darīja dzīvus līdz ar Kristu, dāvādams mums visu grēku piedošanu. Dievs izdzēsa parādrakstu ar tiem noteikumiem, kas bija vērsti pret mums, un to iznīcināja, pienaglodams pie krusta, – Viņš atbruņoja visas valdīšanas un varas un, tās atklāti kaunā likdams, svinēja pār tām uzvaru Kristū.</p>",
+				"atbildesReference": "Kol 2, 9.10.12",
+				"vers1": "Kristū mājo visa dievišķības pilnība miesā.",
+				"resp": "Viņš ir ikvienas valdīšanas un varas galva.",
+				"vers2": "Kristībā mēs esam kopā ar Viņu apbedīti un tajā arī kopā ar Viņu augšāmcelti ticībā Dieva spēkam."
+			},
+			2: {
+				"lasijumstitle": "No svētā pāvesta Leona Lielā sprediķiem",
+				"lasijumaRef": "(Sermo 6 in Nativitate Domini, 2-3, 5: PL 54, 213-216)" + ai('no latīņu val.'),
+				"lasijumsNos": "Kunga dzimšana ir miera dzimšana",
+				"lasijumstext": "<p class='paragr'>Lai gan Bērns, par kuru Dieva Dēls visā savā majestātē nenicināja kļūt, gadiem ritot, izauga par nobriedušu vīru un līdz ar ciešanu un augšāmcelšanās triumfu noslēdzās viss, ko Viņš mūsu dēļ pazemībā bija uzņēmies, tomēr šodienas svētki mums no jauna ļauj piedzīvot svēto sākumu – Jēzus piedzimšanu no Jaunavas Marijas. Un, pielūgdami mūsu Pestītāju Viņa dzimšanā, mēs atklājam, ka svinam paši savu sākumu.</p><p class='paragr'>Jo Kristus dzimšana ir kristīgās tautas sākums, un Galvas dzimšana ir arī miesas dzimšana.</p><p class='paragr'>Lai gan ikvienam no aicinātajiem ir sava vieta un visus Baznīcas bērnus citu no cita šķir laikmetu ritējums, tomēr visi ticīgie, kas dzimuši no Kristības avota, tāpat kā līdz ar Kristu Viņa ciešanās ir krustā sisti, Viņa augšāmcelšanās brīdī augšāmcelti un Viņa debesīs kāpšanā nosēdināti pie Tēva labās rokas, tā arī šajā dzimšanā ir dzimuši līdz ar Viņu.</p><p class='paragr'>Jo ikviens ticīgais, lai kurā pasaules malā viņš atdzimtu Kristū, saraujot saikni ar no pirmsākumiem mantoto veco cilvēku, atdzimstot kļūst par jaunu cilvēku. Viņš vairs netiek pieskaitīts sava miesīgā tēva pēcnācējiem, bet gan Pestītāja atvasēm – Pestītāja, kurš tādēļ kļuva par Cilvēka Dēlu, lai mēs varētu kļūt par Dieva bērniem.</p><p class='paragr'>Jo, ja Viņš tādā pazemībā nebūtu nonācis pie mums, neviens ar saviem nopelniem nespētu nonākt pie Viņa.</p><p class='paragr'>Tādēļ jau pats mums piešķirtās dāvanas diženums prasa no mums tās spožuma cienīgu godbijību. Jo, kā māca svētlaimīgais apustulis, „mēs neesam saņēmuši šīs pasaules garu, bet Garu, kas nāk no Dieva, lai spētu zināt to, kas mums dāvināts no Dieva.” Un Dievu varam dievbijīgi godināt vienīgi tad, ja upurējam Viņam to, ko Viņš pats mums ir devis.</p><p class='paragr'>Bet ko gan Kunga devības dārgumu krātuvē mēs varētu atrast šo svētku godam piemērotāku par mieru, ko Kunga dzimšanas brīdī pirmo reizi pasludināja eņģeļu koris?</p><p class='paragr'>Jo miers dzemdina Dieva bērnus, tas ir mīlestības aukle un vienotības māte, svētlaimīgo atdusa un mūžības mājoklis. Tā īpašais uzdevums un izcilā dāvana ir vienot ar Dievu tos, kurus tas nošķir no pasaules.</p><p class='paragr'>Tādēļ lai tie, „kas nav dzimuši ne no asinīm, nedz no miesas iegribas, nedz pēc cilvēka iegribas, bet no Dieva”, upurē Tēvam miermīlīgu bērnu saskaņu un lai visi, kas pieņemti par Dieva bērniem, vienojas jaunās radības Pirmdzimtajā, kurš nāca pildīt nevis savu gribu, bet Tā gribu, kurš Viņu sūtījis. Jo Tēvs savā žēlastībā par mantiniekiem ir pieņēmis nevis tos, kas dzīvo nesaskaņās un ir cits citam sveši, bet gan tos, kas ir vienprātīgi un mīl vienu un to pašu. Tiem, kas no jauna veidoti pēc viena un tā paša attēla, jābūt vienotiem arī dvēselē.</p><p class='paragr'>Kunga dzimšana ir miera dzimšana. Tā saka apustulis: „Viņš ir mūsu miers, kas abus darījis par vienu.” Jo, vai esam jūdi vai pagāni, „caur Viņu mums ir pieeja pie Tēva vienā Garā.”</p>",
+				"atbildesReference": "Ef 2, 13-14.17",
+				"vers1": "Jūs, kas reiz bijāt tālu, Kristus asinīs esat kļuvuši tuvi.",
+				"resp": "Jo Viņš ir mūsu miers, kas abus darījis par vienu.",
+				"vers2": "Viņš atnāca un pasludināja mieru jums, kas bijāt tālu, un mieru tiem, kas bija tuvu."
+			}
+		}
     },
     1: { // Janvāra dienas līdz Epifānijai
         1: {}, // Marija, Dieva Māte

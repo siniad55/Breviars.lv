@@ -1405,17 +1405,7 @@ const lasijumastunda = function(){
 			: officium.ziemassvetki[0][zsDiena])
 		: null;
 	
-	Banner(stunda); // liturģiskā krāsa un svētku nosaukums
-	//pagaidām Aizsardzība pret neaizpildītām dienām
-if (zsOktava && (
-    !zsLS?.ps1 ||
-    !zsLS?.[1] ||
-    !zsLS?.[2]
-)) {
-    lugsana.innerHTML = "<p>Lasījumu stundas teksti vēl nav pieejami.</p>";
-    return;
-}
-	
+	Banner(stunda); // liturģiskā krāsa un svētku nosaukums	
 	
 if (gads[d]?.lieldienas === undefined) {
 	lugsana.innerHTML = lasijums_template; // izsauc liturģijas pamatu
