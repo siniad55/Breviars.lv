@@ -1,36 +1,36 @@
 var officium_zs_test = { // "UZMANĪBU! Teksts tulkots ar mašīntulku ChatGPT." + svētdienās un svinībās Te Deum </p><p class='paragr'>
 /* Struktūra </p><p class='paragr'> <span class='Lieldienas'>, alleluja</span>
-	25: { // Kristus dzimšana
-		"himna": "",
-		"ant1": "",
-		"ps1": "",
-		"ant2": "",
-		"ps2": "",
-		"ant3": "",
-		"ps3": "",
-		"atb1": "",
-		"atb2": "",
-		1: {
-			"lasijumstitle": "",
-			"lasijumaRef": "",
-			"lasijumsNos": "",
-			"lasijumstext": "<p class='paragr'></p>",
-			"atbildesReference": "",
-			"vers1": "",
-			"resp": "",
-			"vers2": ""
+		25: { // Kristus dzimšana
+			"himna": "",
+			"ant1": "",
+			"ps1": "",
+			"ant2": "",
+			"ps2": "",
+			"ant3": "",
+			"ps3": "",
+			"atb1": "",
+			"atb2": "",
+			1: {
+				"lasijumstitle": "",
+				"lasijumaRef": "",
+				"lasijumsNos": "",
+				"lasijumstext": "<p class='paragr'></p>",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			},
+			2: {
+				"lasijumstitle": "",
+				"lasijumaRef": "" + ai('no latīņu val.'),
+				"lasijumsNos": "",
+				"lasijumstext": "<p class='paragr'></p>",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			}
 		},
-		2: {
-			"lasijumstitle": "",
-			"lasijumaRef": "" + ai('no latīņu val.'),
-			"lasijumsNos": "",
-			"lasijumstext": "<p class='paragr'></p>",
-			"atbildesReference": "",
-			"vers1": "",
-			"resp": "",
-			"vers2": ""
-		}
-	},
 */
 }
 // lasījumi
@@ -111,7 +111,35 @@ officium.ziemassvetki = {
 			}
 		},
         27: {// Sv. Jānis
-			
+			"himna": officiumHimnaJanis,
+			"ant1": "Jānis liecināja par Dieva Vārdu un par Jēzu Kristu – par visu, ko viņš redzēja.",
+			"ps1": apustuliem.ps1,
+			"ant2": "Šis ir māceklis, kuru Jēzus mīlēja.",
+			"ps2": apustuliem.ps2,
+			"ant3": "Šis ir Jānis, kas vakariņu laikā atbalstījās pret Kunga krūtīm, svētīgais apustulis, kuram tika atklāti debesu noslēpumi.",
+			"ps3": "psalms99",
+			"atb1": apustuliem.atb1,
+			"atb2": apustuliem.atb2,
+			1: {
+				"lasijumstitle": "No svētā apustuļa Jāņa pirmās vēstules",
+				"lasijumaRef": "1, 1 – 2, 3",
+				"lasijumsNos": "Dzīvības Vārds un Dieva gaisma",
+				"lasijumstext": "<p class='paragr'>Kas bija no iesākuma, ko esam dzirdējuši, ko savām acīm esam redzējuši, ko esam skatījuši un kam mūsu rokas ir pieskārušās – par dzīvības Vārdu. Dzīvība ir atklājusies, un mēs to esam redzējuši, par to liecinām un pasludinām jums mūžīgo dzīvību, kas bija pie Tēva un ir atklājusies mums. Ko esam redzējuši un dzirdējuši, to pasludinām arī jums, lai arī jums būtu sadraudzība ar mums. Un mūsu sadraudzība ir ar Tēvu un Viņa Dēlu Jēzu Kristu. Un mēs jums to rakstām, lai mūsu prieks būtu pilnīgs.</p><p class='paragr'>Un šī ir vēsts, ko esam dzirdējuši no Viņa un ko jums pasludinām: Dievs ir gaisma, un Viņā nav nekādas tumsas. Ja mēs sakām, ka mums ir sadraudzība ar Viņu, bet staigājam tumsā, tad mēs melojam un nedarām patiesību. Bet, ja mēs staigājam gaismā, kā Viņš ir gaismā, tad mums ir sadraudzība citam ar citu, un Viņa Dēla Jēzus asinis mūs šķīstī no ikviena grēka.</p><p class='paragr'>Ja sakām, ka mums nav grēka, tad maldinām sevi un patiesības nav mūsos. Ja atzīstam savus grēkus, tad Viņš ir uzticīgs un taisnīgs, piedod mums grēkus un šķīstī mūs no visas netaisnības. Ja mēs sakām, ka neesam grēkojuši, tad darām Viņu par meli, un Viņa vārda nav mūsos.</p><p class='paragr'>Mani bērniņi, to es jums rakstu, lai jūs negrēkotu. Bet, ja kāds grēko, tad mums ir Aizstāvis pie Tēva – taisnīgais Jēzus Kristus. Viņš ir izlīguma upuris ne tikai par mūsu, bet arī par visas pasaules grēkiem.</p><p class='paragr'>No tā mēs zinām, ka esam Viņu iepazinuši, – ja ievērojam Viņa baušļus.</p>",
+				"atbildesReference": "1 Jņ 1, 2. 4; Jņ 20, 31",
+				"vers1": "Mēs pasludinām jums mūžīgo dzīvību, kas bija pie Tēva un ir atklājusies mums. Un mēs jums to rakstām.",
+				"resp": "Lai jūsu prieks būtu pilnīgs.",
+				"vers2": "Tas ir rakstīts, lai jūs ticētu, ka Jēzus ir Kristus, Dieva Dēls, un lai ticēdami jūs iegūtu dzīvību Viņa vārdā."
+			},
+			2: {
+				"lasijumstitle": "No svētā Augustīna, bīskapa, traktātiem par Jāņa vēstuli",
+				"lasijumaRef": "(Tract. 1, 1.3: PL 35, 1978.1980)" + ai('no latīņu val.'),
+				"lasijumsNos": "Pati Dzīvība ir atklājusies miesā",
+				"lasijumstext": "<p class='paragr'>„Kas bija no iesākuma, ko esam dzirdējuši, ko savām acīm esam redzējuši un ko mūsu rokas aptaustīja – par dzīvības Vārdu.” Kurš gan varētu ar rokām aptaustīt Vārdu, ja Vārds nebūtu tapis miesa un mājojis mūsu vidū?</p><p class='paragr'>Šis Vārds, kas tapa miesa, lai Viņam varētu pieskarties ar rokām, kļuva par miesu no Jaunavas Marijas. Taču Vārds nesāka pastāvēt tikai tad, jo Jānis sacīja: „Kas bija no iesākuma.” Redziet, kā viņa vēstule apliecina to, ko tikko dzirdējāt viņa Evaņģēlijā: „Iesākumā bija Vārds, un Vārds bija pie Dieva.”</p><p class='paragr'>Varbūt kāds dzīvības Vārdu saprot tikai kā kādu izteikumu par Kristu, nevis pašu Kristus miesu, kurai pieskārās ar rokām. Redziet, kas seko: „Un pati dzīvība ir atklājusies.” Tātad Kristus ir dzīvības Vārds.</p><p class='paragr'>Un kā tā ir atklājusies? Dzīvība bija no iesākuma, bet cilvēkiem tā vēl nebija atklājusies. Tā bija atklājusies eņģeļiem, kuri to skatīja un ar to barojās kā ar savu maizi. Bet ko saka Raksti? „Cilvēks ēda eņģeļu maizi.”</p><p class='paragr'>Tātad pati Dzīvība ir atklājusies miesā, lai tas, ko iespējams redzēt vienīgi ar sirdi, kļūtu redzams arī acīm un tādējādi dziedinātu sirdis. Vārds ir redzams vienīgi ar sirdi, bet miesa ir redzama arī ar miesīgajām acīm. Mums bija ar ko redzēt miesu, bet nebija ar ko redzēt Vārdu. Tādēļ Vārds tapa miesa, kuru mēs varētu redzēt, lai mūsos tiktu dziedināts tas, ar ko mēs varam redzēt Vārdu.</p><p class='paragr'>„Un mēs esam liecinieki,” viņš saka, „un pasludinām jums mūžīgo dzīvību, kas bija pie Tēva un atklājās mūsos,” tas ir – atklājās mūsu vidū. Skaidrāk sakot – atklājās mums.</p><p class='paragr'>„Tātad, ko esam redzējuši un dzirdējuši, to pasludinām jums.” Ieklausieties, mīļotie: „Ko esam redzējuši un dzirdējuši, to pasludinām jums.” Viņi redzēja pašu Kungu, kas bija klātesošs miesā, dzirdēja vārdus no Kunga mutes un pasludināja tos mums. Tātad arī mēs esam dzirdējuši, bet neesam redzējuši.</p><p class='paragr'>Vai tādēļ mēs esam mazāk svētlaimīgi nekā tie, kuri redzēja un dzirdēja? Un kā gan viņš turpina? „Lai arī jums būtu sadraudzība ar mums.” Viņi redzēja, mēs neesam redzējuši, un tomēr esam vienoti sadraudzībā, jo apliecinām vienu un to pašu ticību.</p><p class='paragr'>„Un mūsu sadraudzība lai ir ar Dievu Tēvu un Viņa Dēlu Jēzu Kristu. Un mēs jums to rakstām,” viņš saka, „lai jūsu prieks būtu pilnīgs.” Par pilnīgu prieku viņš sauc prieku pašā sadraudzībā, pašā mīlestībā, pašā vienotībā.</p>",
+				"atbildesReference": "",//nav
+				"vers1": "Šis ir Jānis, kurš vakariņās atgūlās pie Kunga krūtīm.",
+				"resp": "Svētlaimīgais apustulis, kuram tika atklāti debesu noslēpumi.",
+				"vers2": "Viņš dzēra Evaņģēlija straumes no paša avota – no Kunga svētajām krūtīm."
+			}
 		}, 
         28: {// Sv. Nevainīgie bērniņi, mocekļi, svētki
 			"himna": officiumHimnaBernini,

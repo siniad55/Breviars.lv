@@ -564,7 +564,7 @@ officium.advents = {
 			}
 		}
 	},
-	3: {
+	3: {// nav 4 un 5
 		0:{
 			1:{
 					"lasijumstitle": "No pravieša Isaja grāmatas",
@@ -653,7 +653,7 @@ officium.advents = {
 				"vers2": "Es sūtīšu savu mīļoto Dēlu. Tas patiesi ir pravietis, kam jāatnāk uz pasauli."
 			}
 		},
-		4:{
+		4:{//nav
 			1:{
 					"lasijumstitle": "",
 					"lasijumaRef": "",
@@ -675,17 +675,17 @@ officium.advents = {
 				"vers2": ""
 			}
 		},
-		5:{
-				1:{
-					"lasijumstitle": "",
-					"lasijumaRef": "",
-					"lasijumsNos": "",
-					"lasijumstext": "<p class='paragr'></p>",
-					"atbildesReference":"",
-					"vers1": "",
-					"resp": "",
-					"vers2": ""
-				},
+		5:{//nav
+			1:{
+				"lasijumstitle": "",
+				"lasijumaRef": "",
+				"lasijumsNos": "",
+				"lasijumstext": "<p class='paragr'></p>",
+				"atbildesReference":"",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			},
 			2:{
 				"lasijumstitle": "",
 				"lasijumaRef": "" + ai(),
