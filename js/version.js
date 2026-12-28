@@ -1,1 +1,1 @@
-self.BREVIARS_VERSION = "2.344";
+self.BREVIARS_VERSION = "2.345";

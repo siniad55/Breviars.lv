@@ -110,8 +110,40 @@ officium.ziemassvetki = {
 				"vers2": "Vakar mūsu Ķēniņš, tērpies miesas ķēnišķīgajā tērpā, iznāca no Jaunavas klēpja un labpatika Viņam apmeklēt pasauli."
 			}
 		},
-        27: {}, // Sv. Jānis
-        28: {}, // Sv. Nevainīgie bērniņi
+        27: {// Sv. Jānis
+			
+		}, 
+        28: {// Sv. Nevainīgie bērniņi, mocekļi, svētki
+			"himna": officiumHimnaBernini,
+			"ant1": "Tavi bērni uzgavilēja kā jēri, slavēdami Tevi, Kungs, kas viņus atbrīvoji.",
+			"ps1": "psalms2",
+			"ant2": "Viņi ir atpirkti kā pirmie no cilvēku vidus Dievam un Jēram; viņi ir bez traipa Dieva troņa priekšā.",
+			"ps2": "psalms33I",
+			"ant3": "Pār viņu galvām būs mūžīgs prieks; viņus pārņems prieks un līksme, bet sāpes un bēdas atkāpsies.",
+			"ps3": "psalms33II",
+			"atb1": "Svētie dziedāja jaunu dziesmu Dieva un Jēra troņa priekšā.",
+			"atb2": "Un uz zemes atbalsojās viņu balsis.",
+			1: {
+				"lasijumstitle": "No Izceļošanas grāmatas",
+				"lasijumaRef": "1, 8-16.22",
+				"lasijumsNos": "Ebreju bērnu nonāvēšana Ēģiptē",
+				"lasijumstext": "<p class='paragr'>Tajās dienās Ēģiptē pie varas nāca jauns ķēniņš, kurš nezināja par Jāzepu. Viņš teica savai tautai: „Redzi, Izraēļa dēlu tauta ir daudzskaitlīga un spēcīgāka par mums! Rīkosimies gudri pret viņiem, kamēr tie nav savairojušies, jo, ja izcelsies karš, viņi apvienosies ar mūsu ienaidniekiem, cīnīsies pret mums un tad aizies no šīs zemes!”</p><p class='paragr'>Un viņi iecēla pār tiem vagarus, lai apspiestu viņus ar klaušām, un tie cēla faraonam noliktavu pilsētas – Pitomu un Raamsēsu. Bet, jo vairāk viņus apspieda, jo vairāk tie vairojās un izplatījās. No Izraēļa dēliem baidījās. Un ēģiptieši nežēlīgi paverdzināja Izraēļa dēlus un darīja viņu dzīvi rūgtu ar smagu darbu – lika tiem mīcīt mālus, taisīt ķieģeļus un darīt visus lauka darbus, nežēlīgi piespiežot viņus strādāt.</p><p class='paragr'>Tad Ēģiptes ķēniņš teica ebreju vecmātēm, no kurām vienai vārds bija Šifra, bet otrai – Pūa. Viņš teica: „Kad jūs palīdzēsiet dzemdēt ebreju sievietēm un uz dzemdību sola ieraudzīsiet zēnu, tad nonāvējiet viņu, bet, ja meiteni, tad lai viņa dzīvo!”</p><p class='paragr'>Un faraons pavēlēja visai savai tautai: „Visus viņu dēlus, kas piedzims, iemetiet Nīlā, bet meitas atstājiet dzīvas!”</p>",
+				"atbildesReference": "Is 65, 19; Atkl 21, 4.5",
+				"vers1": "Es priecāšos par savu tautu.",
+				"resp": "Tajā vairs nebūs dzirdama ne raudu, ne vaimanu balss.",
+				"vers2": "Nāves vairs nebūs, nedz sēru, nedz vaimanu, nedz sāpju. Lūk, es visu daru jaunu."
+			},
+			2: {
+				"lasijumstitle": "No svētā Kvodvultdeja, bīskapa, sprediķiem",
+				"lasijumaRef": "(Sermo 2 de Symbolo: PL 40, 655)" + ai('no latīņu val.'),
+				"lasijumsNos": "Viņi vēl nerunā, bet jau apliecina Kristu",
+				"lasijumstext": "<p class='paragr'>Piedzimst mazs bērniņš, dižens Ķēniņš. No tālienes ierodas gudrie, kas nāk pielūgt Viņu, kurš vēl guļ silītē, bet jau valda debesīs un virs zemes. Kad gudrie pavēsta par Ķēniņa piedzimšanu, Herods satraucas un, lai nezaudētu savu valstību, vēlas nonāvēt To, kuram ticēdams, viņš varētu gan šeit valdīt bez bailēm, gan nākamajā dzīvē valdīt mūžīgi.</p><p class='paragr'>Kāpēc tu baidies, Herod, dzirdēdams, ka piedzimis Ķēniņš? Viņš nav nācis, lai gāztu tevi no troņa, bet lai uzvarētu velnu. Taču tu, to nesaprazdams, satraucies un trako; gribēdams nonāvēt vienu, kuru tu meklē, tu nežēlīgi nonāvē tik daudz bērniņu.</p><p class='paragr'>Tevi neattur nedz raudošo māšu mīlestība, nedz tēvu sēras par savu dēlu nāvi, nedz bērniņu kliedzieni un vaidi. Tu nonāvē mazo bērnu miesas, jo tevi nonāvē bailes tavā sirdī. Tu domā, ka, piepildījis savu vēlēšanos, varēsi ilgi dzīvot, kaut gan centies nonāvēt pašu Dzīvību.</p><p class='paragr'>Bet Viņš, žēlastības Avots, mazs un reizē dižens, kas guļ silītē, liek tavam tronim drebēt. Tev pašam to neapzinoties, Viņš ar tavu starpniecību īsteno savus nodomus un atbrīvo dvēseles no velna gūsta. Viņš ir uzņēmis ienaidnieku bērnus savu pieņemto bērnu pulkā.</p><p class='paragr'>Bērniņi mirst par Kristu, paši to nezinādami, vecāki apraud mirušos mocekļus, bet Viņš tos, kuri vēl neprot runāt, dara par cienīgiem saviem lieciniekiem. Lūk, kā valda Tas, kurš bija nācis šādi valdīt. Lūk, Atbrīvotājs jau atbrīvo un Pestītājs dāvā pestīšanu.</p><p class='paragr'>Taču tu, Herod, to neapzinādamies, satraucies un trako, un, vērsdams savas dusmas pret bērniņu, tu jau kalpo Viņam, pats to nezinādams.</p><p class='paragr'>Ak, cik liela ir žēlastības dāvana! Ar kādiem nopelniem šie bērniņi ir iemantojuši šādu uzvaru? Viņi vēl neprot runāt, bet jau apliecina Kristu. Viņi vēl nespēj ar saviem locekļiem iesaistīties cīņā, bet jau nes uzvaras palmas zaru.</p>",
+				"atbildesReference": "sal. Atkl 5, 14; 4, 10; 7, 11",
+				"vers1": "Viņi pielūdza To, kurš dzīvo mūžu mūžos.",
+				"resp": "Nolikdami savus vainagus Kunga, sava Dieva, troņa priekšā.",
+				"vers2": "Viņi krita uz sava vaiga troņa priekšā un slavēja To, kurš dzīvo mūžu mūžos."
+			}
+		}, 
         29: {},
         30: {},
         31: {}

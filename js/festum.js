@@ -1654,7 +1654,7 @@ var festum = { // fiksētu datumu – piemiņas dienas M-mēnesis : D-diena liel
 				"lasijumstext": "Godā savu tēvu un savu māti, kā Kungs, tavs Dievs, tev to ir pavēlējis, lai tu ilgi dzīvotu un lai tev labi klātos tajā zemē, ko Kungs, tavs Dievs, tev dos.",
 				"atbilde": "responsorijs",
 				"atb1": "Kristu, dzīvā Dieva Dēls,* apžēlojies par mums.",
-				"atb2": "Kas biji uzticēts Marijai un Jāzepam.*",
+				"atb2": "Tu biji uzticēts Marijai un Jāzepam.*",
 				"atb3": "Apžēlojies par mums.",
 				"magbenant": "<span class='A'>Lūk, Kunga eņģelis parādījās Jāzepam sapnī Ēģiptē, sacīdams: “Celies, ņem Bērnu un Viņa Māti un ej uz Izraēļa zemi, jo tie ir nomiruši, kas tīkoja pēc Bērna dzīvības!”</span><span class='B'>Viņa tēvs un Māte brīnījās par to, kas tika sacīts par Viņu, alleluja.</span><span class='C'>Dēls, kāpēc tu mums tā izdarīji? Lūk, tavs tēvs un es ar sāpēm tevi meklējām. Kāpēc jūs mani meklējāt? Vai jūs nezinājāt, ka man vajag būt pie tā, kas attiecas uz manu Tēvu?</span>",
 				"lugumi": "Pielūgsim dzīvā Dieva Dēlu, kas vēlējās piedzimt cilvēku ģimenē, saucot:",

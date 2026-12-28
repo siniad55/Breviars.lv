@@ -2794,7 +2794,7 @@ var pd = {
         "vesperesI": false,
         "liturgija": "", //   "ziemassvetki-0-26",
         "Name": "SV. STEFANS, PIRMMOCEKLIS, svētki",
-		"lugsana": "",//"Uzklausi mūs, Kungs Dievs, lai svinot Baznīcas pirmā mocekļa svētā Stefana dienu un sekojot viņa piemēram, kurš lūdzās par saviem vajātājiem, mēs būtu gatavi mīlēt arī savus ienaidniekus. " + noslegums1,
+		"lugsana": "Uzklausi mūs, Kungs Dievs, lai svinot Baznīcas pirmā mocekļa svētā Stefana dienu un sekojot viņa piemēram, kurš lūdzās par saviem vajātājiem, mēs būtu gatavi mīlēt arī savus ienaidniekus. " + noslegums1,
 		"N" : "SV. STEFANS",
 		"G" : "",
 		"Dat" : ""
@@ -2822,7 +2822,7 @@ var pd = {
         "vesperesI": false,
         "liturgija": "",//"ziemassvetki-0-28",
         "Name": "SV. NEVAINĪGIE BĒRNIŅI, MOCEKĻI, svētki",
-		"lugsana": "Kungs Dievs, kura Viendzimušo Dēlu nevainīgie bērniņi pagodināja ar mocekļa nāvi, dāvā mums žēlastību apliecināt Tevi, kā savos vārdos, tā arī darbos. " + noslegums1,
+		"lugsana": "Kungs Dievs, Tavu Viendzimušo Dēlu nevainīgie bērniņi pagodināja ar mocekļa nāvi, dāvā mums žēlastību apliecināt Tevi, kā savos vārdos, tā arī darbos. " + noslegums1,
 		"N" : "SV. NEVAINĪGIE BĒRNIŅI",
 		"G" : "",
 		"Dat" : ""

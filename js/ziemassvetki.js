@@ -4,6 +4,9 @@
 <span id='gara'>Kas ar Tevi dzīvo un valda Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valda mūžu mūžos.</span>
 <span id='gara'>Kas dzīvo un valdi ar Dievu Tēvu Svētā Gara vienībā, Dievs visos mūžu mūžos.</span><span id='dienas' style='display: none;'>Kas dzīvo un valdi mūžu mūžos.</span>
 */
+
+const zsSvetkuLugsana = (diena) => pd.dienas.find(p => p.M === "12" && p.D === String(diena)).lugsana;
+
 var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 	"ievdant": "Mums ir dzimis Kristus, nāciet, Viņu pielūgsim!", //LĪDZ PAT KUNGA PARĀDĪŠANĀS SVĒTKIEM
 	"ievadant6": "Mums ir parādījies Kristus, nāciet Viņu pielūgsim!",
@@ -191,7 +194,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums3": "Ar Tavu mocekļu starpniecību, kas, uzņemoties krustu, sekoja Tev, dod, Kungs, mums žēlastību, drosmīgi uzņemties ikdienas rūpes.",
 					"lugums4": "Ar Tavu mocekļu starpniecību, kas savas drānas mazgāja Jēra asinīs, dod, Kungs, mums žēlastību, uzveikt visas miesas un pasaules viltības."
 				},
-				"lugsimies": "Uzklausi mūs, Kungs, lai svinot Baznīcas pirmā mocekļa svētā Stefana dienu un sekojot viņa piemēram, kurš lūdzās par saviem vajātājiem, mēs būtu gatavi mīlēt arī savus ienaidniekus. " + noslegums1,
+				"lugsimies": zsSvetkuLugsana(26),
 			},
 			"dienas" : { // dienas psalmi
 				"title": "sv. Stefans, Dienas vidus",
@@ -240,7 +243,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Uzklausi mūs, Kungs, lai svinot Baznīcas pirmā mocekļa svētā Stefana dienu un sekojot viņa piemēram, kurš lūdzās par saviem vajātājiem, mēs būtu gatavi mīlēt arī savus ienaidniekus. " + noslegums1,
+				"lugsimies": zsSvetkuLugsana(26),
 			},
 			"vesperes": { // oktāva
 				"title": "26. decembris, VESPERES",
@@ -295,7 +298,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums3": "Tēvs, Tu sūtīji savu Dēlu sēt Vārda sēklu, dari, lai mēs, sējot Vārdu ar grūtībām, pļautu ražu ar gavilēm.",
 					"lugums4": "Tēvs, Tu sūtīji savu Dēlu, lai ar Viņa asinīm samierinātu pasauli ar sevi, liec, lai mēs visi līdzdarbotos šajā samierināšanās darbā."
 				},
-				"lugsimies": "Kungs Dievs, kas caur svēto apustuli un evaņģēlistu Jāni esi mums atklājis sava mūžīgā Vārda noslēpumu, ļauj mums ar gaišu prātu un atvērtu sirdi saprast to, ko viņš ir rakstījis un sludinājis. " + noslegums1
+				"lugsimies": zsSvetkuLugsana(27),
 			},
 			"dienas" : { // dienas psalmi
 				"title": "sv. Jānis, Dienas vidus",
@@ -344,7 +347,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Kungs Dievs, kas caur svēto apustuli un evaņģēlistu Jāni esi mums atklājis sava mūžīgā Vārda noslēpumu, ļauj mums ar gaišu prātu un atvērtu sirdi saprast to, ko viņš ir rakstījis un sludinājis. " + noslegums1
+				"lugsimies": zsSvetkuLugsana(27),
 			},
 			"vesperes": {
 				"title": "27. decembris, VESPERES",
@@ -400,7 +403,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums4": "Tu bērniņus, kas mira mocekļa nāvē, kā pirmos uzņēmi debesu valstībā, neļauj mums kļūt mūžīgās līksmības necienīgiem.",
 					"lugums5": "Tu savā bērnībā piedzīvoji vajāšanas un trimdu, sargā bērnus, kuriem draud nabadzība, karš vai citas nelaimes."
 				},
-				"lugsimies": "Kungs Dievs, kura Viendzimušo Dēlu Nevainīgie bērniņi pagodināja ar mocekļa nāvi, dāvā mums žēlastību apliecināt Tevi, kā vārdos, tā arī darbos. " + noslegums1
+				"lugsimies": zsSvetkuLugsana(28),
 			},
 			"dienas" : { // dienas psalmi
 				"title": "SV. NEVAINĪGIE BĒRNIŅI, Dienas vidus",
@@ -449,7 +452,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Kungs Dievs, kura Viendzimušo Dēlu Nevainīgie bērniņi pagodināja ar mocekļa nāvi, dāvā mums žēlastību apliecināt Tevi, kā vārdos, tā arī darbos. " + noslegums1
+				"lugsimies": zsSvetkuLugsana(28),
 			},
 			"vesperes": {
 				"title": "28. decembris, VESPERES",
