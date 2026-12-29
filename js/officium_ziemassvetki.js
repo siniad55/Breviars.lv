@@ -175,8 +175,8 @@ officium.ziemassvetki = {
         29: {
 			"himna": officiumHimnaZiemassvetki,
 			"ant1": "Debespulku Kungs ir ar mums, Jēkaba Dievs ir mums aizstāvis.",
-			"ant3": "Kunga dienās uzplauks pilnīgs miers, un Viņš valdīs.",	
-			"ant2": "Kungs izglābs dzīvību nabagiem.",	
+			"ant2": "Kunga dienās uzplauks pilnīgs miers, un Viņš valdīs.",	
+			"ant3": "Kungs izglābs dzīvību nabagiem.",	
 			"ps1": "psalms46",
 			"ps2": "psalms72I",
 			"ps3": "psalms72II",
@@ -184,7 +184,7 @@ officium.ziemassvetki = {
 			"atb2": "Kas viņiem bija sacīts par Bērnu.",
 			1: {
 				"lasijumstitle": "Svētā apustuļa Pāvila vēstules kolosiešiem sākums",
-				"lasijumaRef": "Kol 1, 1-14",
+				"lasijumaRef": "1, 1-14",
 				"lasijumsNos": "Pateicība un lūgšana",
 				"lasijumstext": "<p class='paragr'>Pāvils, pēc Dieva gribas Jēzus Kristus apustulis, un Timotejs, mūsu brālis, sūta sveicienu Kolosās dzīvojošiem svētajiem un uzticamajiem brāļiem Kristū: žēlastība jums un miers no Dieva, mūsu Tēva!</p><p class='paragr'>Mēs pateicamies Dievam, mūsu Kunga Jēzus Kristus Tēvam, un lūdzam par jums bez mitas, jo dzirdējām par jūsu ticību Kristū Jēzū un par jūsu mīlestību pret visiem svētajiem tās cerības dēļ, kas jums noglabāta debesīs. Par to jūs jau agrāk esat dzirdējuši evaņģēlija patiesajā vārdā, kas ir pie jums un nes augļus un pieaug spēkā visā pasaulē – tāpat kā tas pieaug jūsos kopš tās dienas, kad dzirdējāt un aptvērāt Dieva žēlastību patiesībā. To visu jūs iemācījāties, pateicoties Epafram, mūsu mīļotajam darbabiedram, kas ir uzticams Kristus kalpotājs jūsu labā. Viņš arī mums pastāstīja par jūsu mīlestību Garā.</p><p class='paragr'>Tādēļ arī mēs kopš tās dienas, kad to dzirdējām, nemitējāmies par jums aizlūgt un lūgt, lai jūs tiktu piepildīti ar Viņa gribas atziņu visā gudrībā un garīgā izpratnē, lai jūs dzīvotu Kunga cienīgi un vienmēr Viņu iepriecinātu, ikvienā labā darbā nesdami augļus un augdami Dieva atziņā, tādējādi tapdami spēcīgāki Viņa godības spēkā, pieaugot izturībā un pacietībā. Mēs ar prieku pateicamies Tēvam, kas mūs dara cienīgus saņemt savu daļu svēto mantojuma gaismā un kas mūs izrāva no tumsas varas un ieveda sava mīļotā Dēla valstībā – Viņā mums ir izpirkšana un grēku piedošana.</p>",
 				"atbildesReference": "Kol 1, 12.13; Jk 1, 17",
@@ -210,28 +210,28 @@ officium.ziemassvetki = {
 			"ant3": "Viņš piesauks mani: Tu esi mans Tēvs, alleluja.",
 			"ps1": "psalms85",
 			"ps2": "psalms89I",
-			"ps3": "psalms89I",
+			"ps3": "psalms89II",
 			"atb1": "Kungs ir darījis zināmu, alleluja.",
 			"atb2": "Savu pestīšanu, alleluja.",
 			1: {
 				"lasijumstitle": "No svētā apustuļa Pāvila vēstules kolosiešiem",
-				"lasijumaRef": "Kol 1, 15 – 2, 3",
+				"lasijumaRef": "1, 15 – 2, 3",
 				"lasijumsNos": "Kristus – Baznīcas galva; Pāvils – tās kalps",
 				"lasijumstext": "<p class='paragr'>Brāļi! Kristus Jēzus ir neredzamā Dieva attēls, visas radības pirmdzimtais, jo Viņā ir radīts viss debesīs un virs zemes – redzamais un neredzamais – ķēniņu troņi, valdīšanas, valdības un varas. Visas lietas ir radītas caur un uz Viņu. Viņš ir pirms visa, un viss ir dibināts Viņā – Viņš ir savas miesas, Baznīcas, galva. Viņš ir sākums, pirmdzimtais no mirušajiem, lai visā Viņš būtu pirmais, jo visai pilnībai labpatika iemājot Viņā. Caur Viņu visam ir izlīgums Viņā; caur Viņa krusta asinīm ir samierināts viss, kas uz zemes un debesīs.</p><p class='paragr'>Arī jūs reiz bijāt atsvešināti un naidīgi noskaņoti, ļaunajos darbos iegrimuši; bet tagad Viņš ir devis izlīgumu caur savu nāvi cilvēciskajā miesā, lai jūs nostādītu savā priekšā svētumam izredzētus, neaptraipītus un nevainojamus, ja vien jūs paliksiet ticībā – likti uz droša pamata un neizkustināmi no cerības, kas ir evaņģēlijā, ko jūs esat dzirdējuši. Tas ir pasludināts visai radībai zem debess. Un es, Pāvils, nu esmu kļuvis šā evaņģēlija kalps.</p><p class='paragr'>Tagad es priecājos savās ciešanās par jums, savā miesā vēl papildinādams to, kas atlicis no Kristus ciešanām par Viņa miesu, kas ir Baznīca. Par tās kalpotāju es esmu kļuvis pēc Dieva uzdevuma, kas man ir uzticēts jūsu dēļ, lai jūsos piepildītos Dieva vārds – noslēpums, kas no laiku laikiem paaudžu paaudzēs bijis apslēpts, bet tagad atklāts Viņa svētajiem. Dievs ir gribējis tiem darīt zināmu, cik bagātīga ir šā noslēpuma godība starp pagāniem. Šis noslēpums ir Kristus jūsu vidū, godības cerība, ko mēs pasludinām, mudinot un mācot cilvēkus visā gudrībā, lai ikvienu cilvēku darītu pilnīgu Kristū. Šā mērķa dēļ es pūlos un cīnos tik spēcīgi, cik Viņš manī darbojas ar savu spēku.</p><p class='paragr'>Es gribu, lai jūs zinātu, cik liela cīņa man ir jāizcīna par jums un par tiem, kas ir Lāodikejā, un par pārējiem, kas mani nepazīst pēc izskata; lai viņu sirdis tiktu iepriecinātas, vienotas mīlestībā un visā atziņas bagātībā, ka izprastu Dieva noslēpumu – Kristu; Viņā ir apslēpti visi gudrības un atziņas krājumi.</p>",
 				"atbildesReference": "Kol 1, 18.17",
-				"vers1": "Kristus ir miesas, Baznīcas, galva, pirmdzimtais no mirušajiem.",
-				"resp": "Lai visā Viņš būtu pirmais.",
-				"vers2": "Viņš ir pirms visa, un viss ir dibināts Viņā."
+				"vers1": "Kristus ir Miesas – Baznīcas Galva, pirmdzimtais starp mirušajiem.",
+				"resp": "Lai pats būtu pirmais starp visiem.",
+				"vers2": "Viņš ir pirms visa, un viss pastāv Viņā."
 			},
 			2: {
-				"lasijumstitle": "No svētā Hipolīta, priestera, traktāta “Par visu herēžu atspēkošanu”",
+				"lasijumstitle": "No svētā Hipolīta, priestera, traktāta “Par visu herēziju atspēkošanu”",
 				"lasijumaRef": "(Cap. 10, 33-34: PG 16, 3452-3453)" + ai('no latīņu val.'),
-				"lasijumsNos": "Vārds, kas tapa miesa, mūs dievišķo",
+				"lasijumsNos": "Vārds, kas tapis miesa, dievišķo mūs",
 				"lasijumstext": "<p class='paragr'>Mēs neticam tukšiem vārdiem, mūs neaizrauj pēkšņi sirds saviļņojumi un nevaldzina daiļrunības pievilcība, bet mēs ticam vārdiem, kas izteikti dievišķā spēkā.</p><p class='paragr'>Šos vārdus Dievs pavēlēja Vārdam izteikt, un Vārds tos pasludināja, ar tiem novērsdams cilvēku no nepaklausības, nevis ar varu pakļaudams viņu verdzībai, bet aicinādams viņu brīvi un pēc paša gribas izvēlēties.</p><p class='paragr'>Šo Vārdu Tēvs sūtīja laiku beigās, nevēlēdamies, lai Viņš vairs runātu caur pravieti, nedz lai Viņu nāktos iepazīt no neskaidra pasludinājuma, bet pavēlēdams Viņam parādīties acīm redzamā veidā, lai pasaule, Viņu redzot, tiktu izglābta.</p><p class='paragr'>Mēs zinām, ka šis Vārds pieņēma miesu no Jaunavas un jaunā veidolā nesa sevī veco cilvēku. Mēs zinām, ka šis cilvēks tika veidots no tā paša māla kā mēs, jo, ja Viņš nebūtu veidots no tā paša māla, veltīgi Viņš mums pavēlētu sekot Viņam kā Skolotājam. Ja šim cilvēkam būtu cita būtība, kādēļ Viņš no manis, kas esmu piedzimis vājš, prasa to pašu, un kā gan Viņš tad būtu labs un taisnīgs?</p><p class='paragr'>Lai Viņu neuzskatītu par atšķirīgu no mums, Viņš panesa arī darba grūtības, vēlējās piedzīvot izsalkumu, neatteicās ciest slāpes, atpūtās miegā, nepretojās ciešanām, pakļāvās nāvei un atklāja savu augšāmcelšanos, visā tajā kā pirmos augļus upurēdams savu cilvēcību, lai tu ciešanās nezaudētu drosmi, bet, atzīdams sevi par cilvēku, arī tu gaidītu to, ko Dievs Viņam ir dāvājis.</p><p class='paragr'>Kad būsi iepazinis patieso Dievu, tev būs nemirstīga un neiznīcīga miesa līdz ar dvēseli, un tu, kas esi dzīvojis virs zemes un iepazinis debesu Karali, iegūsi debesu valstību. Tu būsi līdzdalīgs Dievā un Kristus līdzmantinieks, tevi vairs nesaistīs iekāres, kaislības un slimības, jo tu esi kļuvis par dievu.</p><p class='paragr'>Visu ļaunumu, ko tu kā cilvēks esi pārcietis, Dievs tev deva, jo tu esi cilvēks; bet to, kas piederas Dievam, Dievs ir apsolījis tev dāvāt, kad būsi dievišķots un kļuvis nemirstīgs. Tātad „iepazīsti pats sevi,” iepazīdams Dievu, kas tevi radījis, jo tam, kuru Viņš ir aicinājis, ir dots iepazīt un tikt iepazītam.</p><p class='paragr'>Tādēļ nestrīdieties savā starpā un nevilcinieties atgriezties. Jo Kristus „ir Dievs pār visu,” kurš nolēma nomazgāt cilvēku grēku, darīdams veco cilvēku par jaunu. Jau no iesākuma Viņš cilvēku nosauca par savu attēlu un, pieņemdams cilvēka veidolu, parādīja, cik ļoti Viņš tevi mīl. Kad būsi paklausījis Viņa stingrajiem baušļiem un kļuvis par labu Labā atdarinātāju, tu kļūsi Viņam līdzīgs un Viņš tevi pagodinās. Jo Dievs nav nabags – Viņš arī tevi ir darījis par dievu savai godībai.</p>",
 				"atbildesReference": "Jņ 1, 14; Bar 3, 38",
-				"vers1": "Vārds tapa miesa un mājoja mūsu vidū.",
-				"resp": "Un mēs skatījām Viņa godību, tādu godību kā Tēva Viendzimušajam, kas pilns žēlastības un patiesības.",
-				"vers2": "Viņš parādījās virs zemes un dzīvoja starp cilvēkiem."
+				"vers1": "Vārds ir tapis miesa un dzīvojis starp mums.",
+				"resp": "Un mēs redzējām Viņa godību, Viendzimušā godību, kas ir no Tēva, pilnu žēlastības un patiesības.",
+				"vers2": "Viņš kļuva redzams virs zemes un uzturējās starp cilvēkiem."
 			}
 		},
         31: {

@@ -68,7 +68,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums4": "Piedzimstot zemes dzīvei, Tu visiem atnesi no mūžības apsolīto prieku, ielīksmo mirstošo sirdis ar cerību par piedzimšanu debesīm.",
 					"lugums5": "Tu atnāci uz zemi, lai visus vestu uz debesīm, pieņem mirušos savā godībā."
 				},
-				"lugsimies": "Dievs, Tu ik gadu mūs iepriecini, dāvājot mums atpestīšanas gaidas. Dari, lai, kā tagad ar prieku sagaidām Tavu viendzimušo Dēlu, mūsu Pestītāju, tā mēs varētu viņu bez bailēm satikt, kad viņš nāks kā Tiesnesis. " + noslegums2
+				"lugsimies": "Dievs, Tu ik gadu mūs iepriecini, dāvājot mums atpestīšanas gaidas. Dari, lai, kā tagad ar prieku sagaidām Tavu viendzimušo Dēlu, mūsu Pestītāju, tā mēs varētu Viņu bez bailēm satikt, kad Viņš nāks kā Tiesnesis. " + noslegums2
 			}
 		},
 		25: { // Kristus dzimšana
@@ -137,7 +137,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 						"lugsimies": ""
 					}
 				},
-				"lugsimies": "Dievs, Tu esi brīnišķi radījis cilvēka dabu un vēl brīnumaināk to atjaunojis; dāvā, lūdzam, mums līdzdalību Tā dievišķībā, kurš ir labvēlējies pieņemt mūsu cilvēcisko dabu. " + noslegums2
+				"lugsimies": "Dievs, Tu brīnišķīgā veidā radīji cilvēku un vēl brīnišķīgāk atjaunoji viņa sākotnējo cieņu; dāvā, lūdzam, mums līdzdalību Tā dievišķībā, kurš ir labvēlējies pieņemt mūsu cilvēcisko dabu. " + noslegums2
 			},
 			"vesperes": {
 				"title": "Kristus dzimšana, II VESPERES",
@@ -164,7 +164,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums4": "Tu, izsenis gaidīts, atnāci laikiem piepildoties, atklāj savu klātbūtni tiem, kas vēl joprojām gaida Tavu atnākšanu.",
 					"lugums5": "Ar savu iemiesošanos Tu atjaunoji nāvei pakļauto cilvēka būtību, dāvā mirušajiem Tavas atjaunotnes pilnību."
 				},
-				"lugsimies": "Dievs, Tu esi brīnišķi radījis cilvēka dabu un vēl brīnumaināk to atjaunojis; dāvā, lūdzam, mums līdzdalību Tā dievišķībā, kurš ir labvēlējies pieņemt mūsu cilvēcisko dabu. " + noslegums2
+				"lugsimies": "Dievs, Tu brīnišķīgā veidā radīji cilvēku un vēl brīnišķīgāk atjaunoji viņa sākotnējo cieņu; dāvā, lūdzam, mums līdzdalību Tā dievišķībā, kurš ir labvēlējies pieņemt mūsu cilvēcisko dabu. " + noslegums2
 			}
 		},
 		// Sv. Ģimenes svētki festum-0-SvGimene
@@ -473,7 +473,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 				"lugumi": "Dievs sūtīja savu Dēlu, dzimušu no sievietes, padotu likumam, lai Viņš atpestītu tos, kas padoti likumam. Viņa cerības stiprināti ar paļāvību lūgsim:",
 				"resplugums": "- Kungs, lai Tava Dēla žēlastība ir ar mums!",
 				"lugums": {
-					"lugums1": "Mīlestības un miera Dievs, atjauno kristiešu ticību, Tava Dēla Iemiesošanās noslēpumam, lai viņi vienmēr paliktu Tev pateicīgi.",
+					"lugums1": "Mīlestības un miera Dievs, atjauno kristiešu ticību Tava Dēla Iemiesošanās noslēpumam, lai viņi vienmēr paliktu Tev pateicīgi.",
 					"lugums2": "Stiprini slimo un vājo paļāvību, steidzies palīgā nabagiem un vecajiem cilvēkiem, piecel nomāktos, dāvā cerību tiem, kuri to ir zaudējuši, mierini sērojošos.",
 					"lugums3": "Piemini tos, kuri ir cietumā, un tos, kas ir izsūtīti trimdā.",
 					"lugums4": "Piedzimstot Tavam Dēlam, Tu sūtīji eņģeļu pulkus Tevi slavēt, dāvā mirušajiem žēlastību kopā ar debesu pulkiem slavēt Tevi mūžībā."
