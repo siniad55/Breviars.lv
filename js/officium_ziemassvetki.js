@@ -269,33 +269,33 @@ officium.ziemassvetki = {
     1: { // Janvāra dienas līdz Epifānijai
         1: {// Marija, Dieva Māte
 			"himna": officiumHimnaDievaMate,
-			"ant1": "Pacelieties, mūžīgie vārti, un ienāks godības Karalis!",
+			"ant1": "Topiet augstākas, jūs, mūžsenās durvis, lai ieiet var godības Ķēniņš.",
 			"ant2": "Tajā ir dzimis cilvēks, un pats Visaugstais ir licis tās pamatus.",
 			"ant3": "Kungs, mūsu Pestītājs, kas dzemdināts pirms rīta zvaigznes un pirms visiem mūžiem, šodien ir vēlējies piedzimt.",
 			"ps1": "psalms24",
 			"ps2": "psalms87",
 			"ps3": "psalms99",
-			"atb1": "Vārds tapa miesa, alleluja.",
-			"atb2": "Un mājoja mūsu vidū, alleluja.",
+			"atb1": "Vārds ir tapis miesa, alleluja.",
+			"atb2": "Un dzīvojis starp mums, alleluja.",
 			1: {
 				"lasijumstitle": "No Vēstules ebrejiem",
 				"lasijumaRef": "2, 9-17",
-				"lasijumsNos": "Kristus visā līdzīgs saviem brāļiem",
+				"lasijumsNos": "Kristus visā līdzīgs brāļiem",
 				"lasijumstext": "<p class='paragr'>Brāļi! Mēs redzam Jēzu, kas uz īsu brīdi nolikts zemāk par eņģeļiem, nāves ciešanu dēļ vainagots ar godu un slavu, lai Dieva žēlastībā izciestu nāvi par visiem.</p><p class='paragr'>Jo Dievam, kura dēļ ir viss un caur kuru ir viss, labpatikās, ka, ievedot godībā daudzus dēlus, Viņš viņu pestīšanas vadoni caur ciešanām darīja pilnīgu. Tāpat kā Tas, kas svētī, arī tie, kurus svētī, visi ir no viena; un tādēļ Viņš arī nekaunas saukt tos par brāļiem, sacīdams: „Es pasludināšu Tavu vārdu savu brāļu vidū, es dziedāšu Tev slavu draudzē.” Un vēl Viņš saka: „Es paļaušos uz Viņu.” Un vēl: „Redzi, es un bērni, ko Dievs man devis.”</p><p class='paragr'>Tādēļ ka šiem bērniem ir miesa un asinis, arī Viņš tāpat ir pieņēmis miesu un asinis, lai caur nāvi iznīcinātu to, kam ir nāves vara, tas ir, velnu, un lai atbrīvotu tos, kas nāves baiļu dēļ visu savu mūžu bija pakļauti verdzībai. Viņam rūp nevis eņģeļi, bet gan Ābrahāma pēcnācēji. Tāpēc Viņam visās lietās bija jātop brāļiem līdzīgam, lai Viņš kļūtu žēlsirdīgs un uzticīgs Dieva augstais priesteris un kalpotu izlīgumam tautas grēku dēļ.</p>",
 				"atbildesReference": "sal. Lk 1, 28",
-				"vers1": "Svētīga esi Tu, Jaunava Marija, kas savās miesās nesi Kungu, pasaules Radītāju.",
-				"resp": "Tu dzemdēji To, kurš Tevi radīja, un mūžīgi paliec Jaunava.",
-				"vers2": "Tu dzemdēji To, kurš Tevi radīja, un mūžīgi paliec Jaunava."
+				"vers1": "Svētīga Tu esi, Jaunava Marija, kas savās miesās nesi Kungu, pasaules Radītāju.",
+				"resp": "Tu dzemdēji To, kurš Tevi radīja, un mūžīgi esi Jaunava.",
+				"vers2": "Esi sveicināta, Marija, žēlastības pilnā, Kungs ir ar Tevi."
 			},
 			2: {
 				"lasijumstitle": "No svētā Atanāzija, bīskapa, vēstulēm",
 				"lasijumaRef": "(Epist. ad Epictetum 5-9: PG 26, 1058.1062-1066)" + ai('no latīņu val.'),
-				"lasijumsNos": "Vārds no Marijas pieņēma mūsu miesu",
-				"lasijumstext": "<p class='paragr'>„Vārdam rūpēja Ābrahāma pēcnācēji,” kā saka apustulis, „tāpēc Viņam visās lietās bija jātop brāļiem līdzīgam” un jāpieņem mūsu miesai līdzīga miesa. Tādēļ patiesi bija vajadzīga Marija, lai Vārds no viņas pieņemtu miesu un kā savu upurētu to par mums. Vēstīdami par Viņa piedzimšanu, Raksti saka: „Viņa ietina Viņu autiņos.” Un par svētīgām tika atzītas krūtis, kas Viņu zīdīja, un tika pienests upuris kā par pirmdzimto, kas atvēris mātes klēpi. Arī Gabriels, pasludinādams viņai vēsti, runāja apdomīgi un gudri. Viņš neteica vienkārši – tas, kas dzims „Tevī”, lai nedomātu, ka miesa Viņam dota no ārienes, bet gan – „no Tevis”, lai ticētu, ka Tas, kurš piedzims, savu izcelsmi gūs no viņas.</p><p class='paragr'>Tas viss notika tādēļ, lai Vārds, pieņemdams to, kas ir mūsu, un pienesdams to par upuri, pilnīgi to iznīcinātu un savukārt, ietērpdams mūs tajā, kas ir Viņa, dotu apustulim pamatu sacīt: „Iznīcīgajam ir jātērpjas neiznīcīgajā un mirstīgajam ir jātērpjas nemirstīgajā.”</p><p class='paragr'>Tas viss nebūt nebija šķietamība, kā daži ir domājuši. Pasarg Dievs! Pestītājam patiesi kļūstot par cilvēku, tika izglābts viss cilvēks. Mūsu pestīšana nekādā ziņā nav šķietama, nedz arī tā attiecas vienīgi uz miesu. Pašā Vārdā patiesi ir īstenojusies visa cilvēka – gan dvēseles, gan miesas – pestīšana.</p><p class='paragr'>Tātad saskaņā ar Svētajiem Rakstiem tas, kas dzima no Marijas, pēc savas dabas bija cilvēcisks, un Kunga miesa bija patiesa. Patiesa, es saku, jo tā bija tāda pati kā mūsu miesa. Marija taču ir mūsu māsa, jo mēs visi esam cēlušies no Ādama.</p><p class='paragr'>Jāņa sacītajam „Vārds tapa miesa” ir tāda pati nozīme, kā to varam saprast no līdzīga izteikuma Pāvila rakstos: „Kristus mūsu dēļ tapa par lāstu.” Jo no kopības un vienības ar Vārdu cilvēka miesa ir guvusi neizmērojamu labumu – no mirstīgas tā kļuva nemirstīga, no dvēseliskas tā kļuva garīga un, lai gan bija veidota no zemes, tā iegāja pa debesu vārtiem.</p><p class='paragr'>Turklāt, arī Vārdam pieņemot miesu no Marijas, Trīsvienība vienmēr paliek Trīsvienība. Tai nekas netiek nedz pielikts, nedz atņemts. Tā vienmēr ir pilnīga, un Trīsvienībā tiek atzīta viena dievišķība. Tā Baznīcā tiek sludināts viens Dievs – Vārda Tēvs.</p>",
+				"lasijumsNos": "Vārds pieņēma mūsu dabu no Marijas",
+				"lasijumstext": "<p class='paragr'>„Vārdam rūpēja Ābrahāma pēcnācēji,” kā saka apustulis, „tāpēc Viņam visās lietās bija jātop brāļiem līdzīgam” un jāpieņem mūsu miesai līdzīga miesa. Tādēļ patiesi bija vajadzīga Marija, lai Vārds no viņas pieņemtu miesu un kā savu upurētu to par mums. Vēstīdami par Viņa piedzimšanu, Raksti saka: „Viņa ietina Viņu autiņos.” Un par svētīgām tika atzītas krūtis, kas Viņu zīdīja, un tika pienests upuris kā par pirmdzimto, kas atvēris mātes klēpi. Arī Gabriels, pasludinādams viņai vēsti, runāja apdomīgi un gudri. Viņš neteica vienkārši – tas, kas dzims „Tevī”, lai nedomātu, ka miesa Viņam dota no ārienes, bet gan – „no Tevis”, lai ticētu, ka Tas, kurš piedzims, savu izcelsmi gūs no viņas.</p><p class='paragr'>Tas viss notika tādēļ, lai Vārds, pieņemdams to, kas ir mūsu, un pienesdams to par upuri, pilnīgi to iznīcinātu un savukārt, ietērpdams mūs tajā, kas ir Viņa, dotu apustulim pamatu sacīt: „Iznīcīgajam ir jātērpjas neiznīcīgajā un mirstīgajam ir jātērpjas nemirstīgajā.”</p><p class='paragr'>Tas viss nebūt nebija šķietamība, kā daži ir domājuši. Pasarg Dievs! Pestītājam patiesi kļūstot par cilvēku, tika izglābts viss cilvēks. Mūsu pestīšana nekādā ziņā nav šķietama, nedz arī tā attiecas vienīgi uz miesu. Pašā Vārdā patiesi ir īstenojusies visa cilvēka – gan dvēseles, gan miesas – pestīšana.</p><p class='paragr'>Tātad saskaņā ar Svētajiem Rakstiem tas, kas dzima no Marijas, pēc savas dabas bija cilvēcisks, un Kunga miesa bija patiesa. Patiesa, es saku, jo tā bija tāda pati kā mūsu miesa. Marija taču ir mūsu māsa, jo mēs visi esam cēlušies no Ādama.</p><p class='paragr'>Jāņa sacītajam „Vārds ir tapis miesa” ir tāda pati nozīme, kā to varam saprast no līdzīga izteikuma Pāvila rakstos: „Kristus mūsu dēļ ir kļuvis par lāstu.” Jo no kopības un vienības ar Vārdu cilvēka miesa ir guvusi neizmērojamu labumu – no mirstīgas tā kļuva nemirstīga, no dzīvnieciskas tā kļuva garīga un, lai gan bija veidota no zemes, tā iegāja pa debesu vārtiem.</p><p class='paragr'>Turklāt, arī Vārdam pieņemot miesu no Marijas, Trīsvienība vienmēr paliek Trīsvienība. Tai nekas netiek nedz pielikts, nedz atņemts. Tā vienmēr ir pilnīga, un Trīsvienībā tiek atzīta viena dievišķība. Tā Baznīcā tiek sludināts viens Dievs – Vārda Tēvs.</p>",
 				"atbildesReference": "sal. Lk 1, 42",
-				"vers1": "Ak, svētā un bezvainīgā Jaunava, es nezinu, ar kādiem slavas vārdiem lai Tevi cildinu.",
+				"vers1": "Svētā un bezvainīgā Jaunava, es nezinu, ar kādiem slavas vārdiem lai Tevi cildinu.",
 				"resp": "Jo Tu savā klēpī nesi To, kuru debesis nespēja aptvert.",
-				"vers2": "Tu esi svētīta starp sievietēm, un svētīts ir Tavas miesas auglis."
+				"vers2": "Tu esi svētīta starp sievietēm, un svētīts ir Tavas miesas Auglis."
 			}
 		}, 
         2: {},
