@@ -1397,15 +1397,16 @@ const lasijumastunda = function(){
 	
 	const zsDiena = gads[d].datums.getDate();
 	const zsMenesis = gads[d].datums.getMonth() == 11 ? 0 : 1;
+
 	const zsOktava = (
 		(gads[d].datums.getMonth() == 11 && zsDiena >= 25) ||
 		(gads[d].datums.getMonth() == 0 && zsDiena == 1)
 	);
-	const zsDiena = gads[d].datums.getDate();
-	const zsMenesis = gads[d].datums.getMonth() == 11 ? 0 : 1;
-	
+
 	const irSvGimene = gads[d].liturgija == 'festum-0-SvGimene';
+
 	if (zsOktava) var liturgiskaislaiks = 'ziemassvetki';
+
 	const zsLS = zsOktava
 		? (irSvGimene
 			? officium.festum[0].SvGimene
