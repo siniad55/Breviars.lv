@@ -1396,13 +1396,13 @@ const lasijumastunda = function(){
 	const adventaDiena = gads[d].datums.getDate(); //turpmāk kodā trijās vietās tiek izmantots mainīgais adventaDiena
 	
 	const zsOktava = gads[d].litlaiks == 'zokt';
-	const zsDiena = gads[d].datums.getDate();
+	const zsDiena = gads[d].datums.getDate();const zsMenesis = gads[d].datums.getMonth() == 11 ? 0 : 1;
 	const irSvGimene = gads[d].liturgija == 'festum-0-SvGimene';
 	if (zsOktava) var liturgiskaislaiks = 'ziemassvetki';
 	const zsLS = zsOktava
 		? (irSvGimene
 			? officium.festum[0].SvGimene
-			: officium.ziemassvetki[0][zsDiena])
+			: officium.ziemassvetki[zsMenesis][zsDiena])
 		: null;
 	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums	
@@ -1434,7 +1434,7 @@ if (gads[d]?.lieldienas === undefined) {
 			? festum[0].SvGimene.laudes.lugsimies
 			: zsDiena == 25
 				? ziemassvetki[0][25].vesperes.lugsimies
-				: ziemassvetki[0][zsDiena].laudes.lugsimies;
+				: ziemassvetki[zsMenesis][zsDiena].laudes.lugsimies;
 	}
 	if ( liturgiskaislaiks == 'gavenis') lasijumaNoslegLugsana = gavenis[psn0][nd].laudes.lugsimies;
 	if ( liturgiskaislaiks == 'lieldienas') lasijumaNoslegLugsana = lieldienas[psn0][nd].laudes.lugsimies;
@@ -1731,7 +1731,7 @@ console.log("LS svētku teksti:", mm, dd);
 			lasijums(i, "festum", mm, dd);
 		}
 		else if (zsOktava) {
-			lasijums(i, "ziemassvetki", 0, zsDiena);
+			lasijums(i, "ziemassvetki", zsMenesis, zsDiena);
 		}
 		else if (velaisAdvents) {
 			lasijums(i, "advents", "advents", adventaDiena);
