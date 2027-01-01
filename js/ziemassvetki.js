@@ -797,7 +797,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums4": "Dzimstot no Jaunavas Marijas, Tu kļuvi par mūsu brāli, māci cilvēkiem savstarpējā brālībā citam citu mīlēt.",
 					"lugums5": "Tu atklājies pasaulei kā uzlecošā saule, dāvā mirušajiem žēlastību skatīt savām acīm Tava vaiga gaismu."
 				},
-			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz Viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
+			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
 			},		
 			"laudes": {
 				"title": "VISSV. J. MARIJA, DIEVA MĀTE,<br>LAUDES",
@@ -824,7 +824,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums3": "Tu kļuvi līdzīgs mums, dāvā mums žēlastību, kļūt līdzīgiem Tev.",
 					"lugums4": "Tu kļuvi mūsu sabiedrības pilsonis, padari mūs par Tavas debesu valstības pilsoņiem."
 				},
-			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz Viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
+			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
 			},
 			"dienas": { // antifonas visai oktāvai
 				"title": "VISSV. J. MARIJA, DIEVA MĀTE,<br>Dienas vidus",
@@ -873,7 +873,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 						"lugsimies": ""
 					}
 				},
-			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz Viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
+			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
 			},
 			"vesperes": {
 				"title": "VISSV. J. MARIJA, DIEVA MĀTE,<br> II VESPERES",
@@ -891,7 +891,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 				"atb2": "Un dzīvojis starp mums.*",
 				"atb3": "Alleluja, alleluja.",
 				"magbenant": "Svētīgas miesas, kas Tevi nēsāja, un krūtis, kas Tevi zīdīja, Kungs un pasaules Pestītāj, alleluja!",
-				"lugumi": "Slavēsim Kristu Emanuēlu, kuru Jaunava ieņēma un dzemdēja. Pazemīgi lūgsim Viņu:",
+				"lugumi": "Slavēsim Kristu –  Emanuēlu, kuru Jaunava ieņēma un dzemdēja. Pazemīgi lūgsim Viņu:",
 				"resplugums": "- Jaunavas Marijas Dēls, uzklausi mūs!",
 				"lugums": {
 					"lugums1": "Tu Jaunavai Marijai dāvāji mātes prieku, dāvā vecākiem žēlastību priecāties par saviem bērniem.",
@@ -900,7 +900,7 @@ var ziemassvetki = { // dienas vidus psalmi no PLL, ja nav speciāli norādīti
 					"lugums4": "Tu piedzimstot padarīji ciešākas ģimenes saites, stiprini ģimeņu vienotību.",
 					"lugums5": "Tu vēlējies piedzimt šīs pasaules gaismā, dāvā mirušajiem žēlastību piedzimt mūžīgajai gaismai."
 				},
-			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz Viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
+			 "lugsimies": "Dievs, Tu ar svētās Marijas jaunavīgo auglību esi devis pasaulei mūžīgās pestīšanas žēlastību: Tevi lūdzam, ļauj mums piedzīvot, ka par mums aizlūdz viņa, caur kuru esam saņēmuši mūžīgās dzīvības Devēju – Tavu Dēlu. " + noslegums2
 			}
 		},
 		2: {  // Sv. Bazīlijs Lielais un sv. Gregors no Naziansas, bīskapi un Baznīcas doktori, piemiņas diena

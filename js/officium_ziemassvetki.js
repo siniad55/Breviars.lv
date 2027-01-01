@@ -304,6 +304,26 @@ officium.ziemassvetki = {
 				"atb1": "...",
 				"atb2": "..."
 			}),
+			1: {
+				"lasijumstitle": "",
+				"lasijumaRef": "",
+				"lasijumsNos": "",
+				"lasijumstext": "<p class='paragr'></p>",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			},
+			2: {
+				"lasijumstitle": "",
+				"lasijumaRef": "" + ai('no latīņu val.'),
+				"lasijumsNos": "",
+				"lasijumstext": "<p class='paragr'></p>",
+				"atbildesReference": "",
+				"vers1": "",
+				"resp": "",
+				"vers2": ""
+			}
 		},
         3: {},
         4: {},

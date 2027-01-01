@@ -1405,7 +1405,7 @@ const lasijumastunda = function(){
 
 	const irSvGimene = gads[d].liturgija == 'festum-0-SvGimene';
 
-	if (zsOktava) var liturgiskaislaiks = 'ziemassvetki';
+	if (zsOktava || gads[d].litlaiks == 'zsl') var liturgiskaislaiks = 'ziemassvetki';
 
 	const zsLS = zsOktava
 		? (irSvGimene
@@ -1749,7 +1749,7 @@ console.log("LS svētku teksti:", mm, dd);
 			console.log(i, mm, dd, officium.festum[mm][dd][i].lasijumstitle);
 			lasijums(i, "festum", mm, dd);
 		}
-		else if (zsOktava || zsPecOktavas) {
+		else if (zsOktava || zsDati) {
 			lasijums(i, "ziemassvetki", zsMenesis, zsDiena);
 		}
 		else if (velaisAdvents) {
