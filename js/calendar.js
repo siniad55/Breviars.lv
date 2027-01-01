@@ -1697,9 +1697,9 @@ console.log("LS svētku teksti:", mm, dd);
 		if (festumHimna !== undefined) { //console.log("Speciala himna", festumHimna);
 			sel.innerHTML = festumHimna;
 		} 
-		else if (zsOktava) {
-				sel.innerHTML = zsLS.himna;
-			}
+		else if (liturgiskaislaiks == 'ziemassvetki') {
+			sel.innerHTML = zsLS?.himna ?? officiumHimnaZiemassvetki;
+		}
 		else if (liturgiskaislaiks == 'advents') {
 				sel.innerHTML = velaisAdvents ? officiumHimnaAdvents16 : officiumHimnaAdvents;
 			}

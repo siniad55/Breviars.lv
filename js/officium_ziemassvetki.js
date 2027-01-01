@@ -45,11 +45,15 @@ var officiumHimnaJanis = '<p class="psalms1">Jaunavai svētai sargs tu jaunavīg
 var officiumHimnaBernini = '<p class="psalms1">Šo himnu dziedot slavējam<br>mēs Nevainīgos mocekļus,<br>ko zeme raudot zaudēja,<br>bet debess priekā uzņēma;</p><p class="psalms2">Tos ļaunais ķēniņš nokāva,<br>pie sevis labais Radītājs<br>tos svētlaimīgus pieņēma<br>uz mūžiem debess valstībā.</p><p class="psalms1">Ir Kristus acīs vērtīga<br>šo bērnu asins kristība,<br>un eņģeļi uz debesīm<br>nes nogalētos mazuļus.</p><p class="psalms2">Ak, svētlaimīgā pilsēta,<br>kur Atpestītājs piedzimis<br>un bērni, pirmie mocekļi,<br>ir izlējuši asinis.</p><p class="psalms1">Un tērpos spoži mirdzošos<br>pie Jēra troņa stāv jau tie,<br>kas savas drānas mazgāja<br>ar Viņa svētām asinīm.</p><p class="psalms2">Tev, Jēzu, vienmēr gods lai skan,<br>no Jaunavas Tu piedzimis,<br>un Tēvam, Garam Svētajam<br>uz visiem laikiem mūžīgi. Āmen.</p>';
 }
 
+const zsPsalmodijs = (atb1, atb2) => (psn, nd) => ({
+    ...officium.advents.psalmodijs[psn][nd],
+    atb1,
+    atb2
+});
 
 officium.ziemassvetki = {
     0: { // Ziemassvētku oktāva decembrī
         25: {// Kristus dzimšana
-			"himna": officiumHimnaZiemassvetki,
 			"ant1": "Kungs sacīja man: “Tu esi mans dēls, šodien es tevi dzemdināju.”",
 			"ps1": "psalms2",
 			"ant2": "Kā līgavainis Kungs iziet no sava mājokļa.",
@@ -173,7 +177,6 @@ officium.ziemassvetki = {
 			}
 		}, 
         29: {
-			"himna": officiumHimnaZiemassvetki,
 			"ant1": "Debespulku Kungs ir ar mums, Jēkaba Dievs ir mums aizstāvis.",
 			"ant2": "Kunga dienās uzplauks pilnīgs miers, un Viņš valdīs.",	
 			"ant3": "Kungs izglābs dzīvību nabagiem.",	
@@ -204,7 +207,6 @@ officium.ziemassvetki = {
 			}
 		},
         30: {
-			"himna": officiumHimnaZiemassvetki,
 			"ant1": "Patiesība ir uzdīgusi no zemes, un taisnība raudzījusies no debesīm.",
 			"ant2": "Žēlsirdība un patiesība ies Tavā priekšā, Kungs. ",
 			"ant3": "Viņš piesauks mani: Tu esi mans Tēvs, alleluja.",
@@ -235,7 +237,6 @@ officium.ziemassvetki = {
 			}
 		},
         31: {
-			"himna": officiumHimnaZiemassvetki,
 			"ant1": "Lai līksmo debesis un gavilē zeme Kunga vaiga priekšā, jo Viņš nāk.",
 			"ant2": "Taisnīgajam uzaust gaisma un sirdī skaidrajiem – līksmība, alleluja.",
 			"ant3": "Savu pestīšanu Kungs ir darījis zināmu, alleluja.",
@@ -299,30 +300,29 @@ officium.ziemassvetki = {
 			}
 		}, 
         2: {
-			"psalmodijs": (psn, nd) => ({
-				...officium.psalmodijs[psn][nd],
-				"atb1": "...",
-				"atb2": "..."
-			}),
+			"psalmodijs": zsPsalmodijs(
+				"Dziediet Kungam, teiciet Viņa vārdu.",
+				"Viņa pestīšanu sludiniet no dienas dienā."
+			),
 			1: {
-				"lasijumstitle": "",
-				"lasijumaRef": "",
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No Vēstules kolosiešiem",
+				"lasijumaRef": "2, 16 – 3, 4",
+				"lasijumsNos": "Jaunā dzīve Kristū",
+				"lasijumstext": "<p class='paragr'>Brāļi! Lai neviens jūs netiesā par ēdienu un dzērienu un par attieksmi pret svinamām dienām vai jaunmēness svētkiem, vai sabatu – tas viss ir nākamības – Kristus miesas – ēna. Neviens lai jums nenolaupa uzvaras balvu, tīksminoties ar pazemību un eņģeļu pielūgšanu, aizraujoties ar redzējumiem un tukši uzpūzdamies savā miesas prātā, tāds nepatur saikni ar Galvu, no kuras viss ķermenis, muskuļu un dzīslu savienots un uzturēts, aug dievišķā augšanas spēkā.</p><p class='paragr'>Ja jau līdz ar Kristu esat miruši pasaulīgajiem pirmspēkiem, kādēļ tad jūs, it kā vēl pasaulē dzīvodami, pakļaujaties tās noteikumiem – „Neņem! Neēd! Nepieskaries!” –, kas lemti iznīcībai un nolietojas, – tas viss ir pēc cilvēku izdomātiem priekšrakstiem un mācībām. Tas viss gan izskatās gudri viņu pašizdomātajā dievkalpošanā ar visu viņu pazemību un miesas mērdēšanu, kam gan nav nekādas vērtības cīņā pret izdabāšanu miesai.</p><p class='paragr'>Ja nu jūs esat augšāmcelti līdz ar Kristu, tiecieties pēc tā, kas augšā, kur Kristus sēž pie Dieva labās rokas. Savu prātu virziet uz to, kas augšā, ne uz zemes lietām, jo jūs esat miruši un jūsu dzīvība līdz ar Kristu ir apslēpta Dievā. Kad Kristus – jūsu dzīvība – parādīsies, arī jūs līdz ar Viņu tiksiet atklāti godībā.</p>",
+				"atbildesReference": "sal. Kol 3, 1-2; Lk 12, 34",
+				"vers1": "Ja jūs kopā ar Kristu esat augšāmcelušies, tad meklējiet to, kas ir augšā, kur Kristus sēž pie Dieva labās rokas.",
+				"resp": "Domājiet par to, kas ir augšā, nevis par to, kas virs zemes.",
+				"vers2": "Kur ir jūsu manta, tur būs arī jūsu sirds."
 			},
 			2: {
-				"lasijumstitle": "",
-				"lasijumaRef": "" + ai('no latīņu val.'),
-				"lasijumsNos": "",
-				"lasijumstext": "<p class='paragr'></p>",
-				"atbildesReference": "",
-				"vers1": "",
-				"resp": "",
-				"vers2": ""
+				"lasijumstitle": "No svētā Gregora no Nazianzas, bīskapa, runām",
+				"lasijumaRef": "(Oratio 43, in laudem Basilii Magni, 15, 16-17, 19-21: PG 36, 514-523)" + ai('no latīņu val.'),
+				"lasijumsNos": "Kā viena dvēsele, kas dzīvina divas miesas",
+				"lasijumstext": "<p class='paragr'>Mēs abi bijām Atēnās. Kā upes straumes, kas izplūst no viena un tā paša avota, tā arī mēs, cēlušies no vienas dzimtenes, zināšanu slāpju dzīti, bijām devušies katrs uz savu pusi un tagad atkal sastapāmies – it kā iepriekš norunājuši, bet patiesībā Dieva vadīti.</p><p class='paragr'>Toreiz es ne vien pats turēju lielā godā savu dižo Baziliju, redzēdams viņa izturēšanās nopietnību, runas briedumu un apdomību, bet arī citus, kas viņu vēl tik labi nepazina, mudināju darīt tāpat. Daudzi viņu jau uzreiz turēja godā, jo slava un nostāsti par viņu bija tos sasnieguši pirms viņa paša.</p><p class='paragr'>Un kas no tā iznāca? Viņš bija gandrīz vienīgais no visiem, kas ieradās Atēnās studēt, kurš tika atbrīvots no visiem jaunpienācējiem obligātās uzņemšanas paražas un izpelnījās daudz lielāku godu, nekā jaunpienācējam pienāktos. Tā aizsākās mūsu draudzība, tā uzšķīlās mūsu tuvības dzirksts, tā mūs abus ievainoja savstarpējā mīlestība.</p><p class='paragr'>Kad ar laiku viens otram atklājām savas ilgas un atzinām, ka abi tiecamies pēc filozofijas, tad patiesi kļuvām viens otram par visu. Dzīvojām zem viena jumta, dalījāmies maltītēs, bijām vienprātīgi, tiecāmies uz vienu un to pašu mērķi un ar katru dienu arvien dedzīgāk un ciešāk vienojāmies savās ilgās.</p><p class='paragr'>Mūs abus vadīja vienāda tieksme pēc zināšanām – pēc tā, kas visvairāk mēdz izraisīt skaudību. Tomēr mūsu starpā nebija skaudības, bet sāncensību gan turējām godā. Mēs abi sacentāmies, kurš otram atvēlēs pirmo vietu, nevis kurš to iegūs, jo katrs otra godu uzskatīja par savējo.</p><p class='paragr'>Šķita, ka mums abiem ir viena dvēsele, kas dzīvina divas miesas. Un, lai gan nebūt nav jātic tiem, kas apgalvo, ka viss ir visā, mums gan var ticēt, jo mēs patiesi bijām viens otrā un viens pie otra.</p><p class='paragr'>Mums abiem bija viens uzdevums un viena tiekšanās – sasniegt tikumu, dzīvot cerībā uz nākamajiem labumiem un tā sagatavoties, lai vēl pirms aiziešanas no šīs dzīves mēs jau būtu pārcēlušies uz nākamo. Paturot šo mērķi acu priekšā, mēs tam pakārtojām visu savu dzīvi un rīcību, gan sekodami Dieva baušļa vadībai, gan viens otrā iededzinādami arvien lielāku dedzību pēc tikuma. Un, ja vien tas neizklausās pārāk augstprātīgi, mēs viens otram bijām mēraukla, pēc kuras atšķirt labo no ļaunā.</p><p class='paragr'>Citiem ir dažādas pievārdes, ko tie vai nu mantojuši no vecākiem, vai arī paši ieguvuši ar savu nodarbošanos un dzīvesveidu. Mums turpretī liela lieta un dižens vārds bija – būt un saukties par kristiešiem.</p>",
+				"atbildesReference": "Dan 2, 21-22; 1 Kor 12, 11",
+				"vers1": "Kungs dod gudrību gudrajiem un zināšanas saprātīgajiem!",
+				"resp": "Viņš atklāj dzīlēs apslēpto, Viņš zina, kas ir tumsā, gaisma mājo pie Viņa.",
+				"vers2": "Bet to visu dara viens un tas pats Gars, dalīdams katram, kā Viņš grib."
 			}
 		},
         3: {},
