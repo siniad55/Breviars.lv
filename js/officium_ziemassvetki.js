@@ -298,7 +298,13 @@ officium.ziemassvetki = {
 				"vers2": "Tu esi svētīta starp sievietēm, un svētīts ir Tavas miesas Auglis."
 			}
 		}, 
-        2: {},
+        2: {
+			"psalmodijs": (psn, nd) => ({
+				...officium.psalmodijs[psn][nd],
+				"atb1": "...",
+				"atb2": "..."
+			}),
+		},
         3: {},
         4: {},
         5: {},

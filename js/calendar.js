@@ -1413,6 +1413,15 @@ const lasijumastunda = function(){
 			: officium.ziemassvetki[zsMenesis][zsDiena])
 		: null;
 	
+	const zsPecOktavas = (
+		liturgiskaislaiks == 'ziemassvetki' &&
+		!zsOktava
+	);
+
+	const zsDati = zsPecOktavas
+		? officium.ziemassvetki[zsMenesis]?.[zsDiena]
+		: null;
+	
 	Banner(stunda); // liturģiskā krāsa un svētku nosaukums	
 	
 if (gads[d]?.lieldienas === undefined) {
@@ -1492,12 +1501,14 @@ console.log("LS svētku teksti:", mm, dd);
 	//console.log(officium.psalmodijs[2][2].ps1);  	
 	function Psalmi(psalmodijs, psn, nd){ // psalmodija un atbilžu ielasīšana
 // Adventa psalmodija
-		if (liturgiskaislaiks == 'advents' || zsOktava) {
+		if (liturgiskaislaiks == 'advents' || zsOktava || zsDati?.psalmodijs) {
 			const src = (psalmodijs == 'festum')
 				? officium.festum[mm][dd]
 				: zsOktava
 					? zsLS
-					: officium.advents.psalmodijs[psn0][nd];
+					: zsDati?.psalmodijs
+						? zsDati.psalmodijs(getPsalmWeek(psn0), nd0)
+						: officium.advents.psalmodijs[psn0][nd];
 	
 			for (let i = 1; i <= 3; i++) {
 				document.querySelector('#psalms' + i).innerHTML =  window[src['ps' + i]];
@@ -1738,7 +1749,7 @@ console.log("LS svētku teksti:", mm, dd);
 			console.log(i, mm, dd, officium.festum[mm][dd][i].lasijumstitle);
 			lasijums(i, "festum", mm, dd);
 		}
-		else if (zsOktava) {
+		else if (zsOktava || zsPecOktavas) {
 			lasijums(i, "ziemassvetki", zsMenesis, zsDiena);
 		}
 		else if (velaisAdvents) {
